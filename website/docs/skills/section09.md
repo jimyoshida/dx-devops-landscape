@@ -324,6 +324,7 @@
 
 - [Semaphore](https://en.wikipedia.org/wiki/Semaphore_(programming)) - A variable or abstract data type used to control access to a common resource by multiple threads in a concurrent system
 - [Mutex](https://en.wikipedia.org/wiki/Lock_(computer_science)) - A synchronization primitive that prevents state from being modified or accessed by multiple threads of execution at the same time
+  - [Global interpreter lock](https://en.wikipedia.org/wiki/Global_interpreter_lock) - A mechanism used in computer-language interpreters to synchronize the execution of threads so that only one native thread (per process) can execute basic operations at a time
 - [Thread safety](https://en.wikipedia.org/wiki/Thread_safety) - A property of computer code applicable in multi-threaded environments, ensuring correct manipulation of shared data structures
 - [Deadlock](https://en.wikipedia.org/wiki/Deadlock) - A situation in concurrent computing where no member of a group of entities can proceed because each waits for another member to take action
 
@@ -422,6 +423,8 @@
 - [Node.js](https://nodejs.org/) - A free, open-source, cross-platform JavaScript runtime environment
   - [libuv](https://libuv.org/) - A multi-platform support library with a focus on asynchronous I/O
   - [PM2](https://pm2.keymetrics.io/) - A daemon process manager that will help you manage and keep your application online
+  - [Single executable applications](https://nodejs.org/api/single-executable-applications.html) - A feature that allows the distribution of a Node.js application conveniently to a system that does not have Node.js installed
+    - [caxa](https://github.com/cdxgen/caxa) - A tool that packages Node.js applications into executable binaries
 - [Deno](https://deno.com/) - A modern runtime for TypeScript and JavaScript
 - [Bun](https://bun.sh/) - A fast, all-in-one toolkit for running, building, testing, and debugging JavaScript and TypeScript
 - [WinterJS](https://github.com/wasmerio/winterjs) - A blazingly fast JavaScript runtime built on Rust, using the SpiderMonkey engine and the Tokio runtime
@@ -429,12 +432,12 @@
 ### Scripting Language Runtimes
 
 - Python
-  - CPython (default)
-    - [Global interpreter lock](https://en.wikipedia.org/wiki/Global_interpreter_lock) - A mutex that protects access to Python objects, preventing multiple threads from executing Python bytecodes at the same time
+  - [CPython](https://en.wikipedia.org/wiki/CPython) - The reference implementation of the Python programming language, which is the default and most widely used implementation of the language
   - [pypy](https://www.pypy.org/) - A fast, compliant alternative implementation of Python
   - [Pyodide](https://pyodide.org/en/stable/) - A Python distribution for the browser and Node.js based on WebAssembly
+  - [PyInstaller](https://pyinstaller.org/) - A tool that bundles a Python application and all its dependencies into a single package
 - Ruby
-  - CRuby (default)
+  - [Ruby MRI (CRuby)](https://en.wikipedia.org/wiki/Ruby_MRI) - An implementation of the Ruby programming language named after Ruby creator Yukihiro Matsumoto ("Matz"), considered the de facto reference
     - [RubyInstaller for Windows](https://rubyinstaller.org/) - A self-contained Windows-based installer that includes the Ruby language, an execution environment, important documentation, and more
   - [JRuby](https://www.jruby.org/) - An implementation of the Ruby programming language atop the Java Virtual Machine
   - [PyCall](https://github.com/mrkn/pycall.rb) - A Ruby library that allows you to call Python functions from Ruby

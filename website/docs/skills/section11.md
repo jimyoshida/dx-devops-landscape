@@ -248,6 +248,9 @@
 - Javascript
   - [yargs](https://yargs.js.org/) - A library for building interactive command line tools by parsing arguments and generating an elegant user interface
   - [minimist](https://github.com/minimistjs/minimist) - A tool to parse argument options
+  - [cac](https://github.com/cacjs/cac) - A simple yet powerful framework for building command-line apps
+  - [Clipanion](https://mael.dev/clipanion/) - A type-safe CLI library with no runtime dependencies
+  - [cmd-ts](https://github.com/Schniz/cmd-ts) - A type-driven command line argument parser, with awesome error reporting
 - Go
   - [Fang](https://github.com/charmbracelet/fang) - The CLI starter kit. A small, experimental library for batteries-included Cobra applications
   - [pflag](https://github.com/spf13/pflag) - A drop-in replacement for Go's flag package, implementing POSIX/GNU-style --flags
@@ -356,7 +359,6 @@
 - [xa11y](https://xa11y.dev/) - A Playwright-style library for driving native desktop apps on macOS, Windows, and Linux
 - [NSIS](https://nsis.sourceforge.io/Main_Page) - A professional open source system to create Windows installers
 - [Windows App CLI (winapp)](https://learn.microsoft.com/en-us/windows/apps/dev-tools/winapp-cli/) - A command-line interface for managing Windows SDKs, packaging apps with MSIX, generating app identity, manifests, and certificates for cross-platform frameworks
-- [PyInstaller](https://pyinstaller.org/) - A tool that bundles a Python application and all its dependencies into a single package
 
 ## Mobile App Development
 

@@ -324,6 +324,7 @@
 
 - [Semaphore](https://en.wikipedia.org/wiki/Semaphore_(programming)) - 並行システムにおいて複数のスレッドによる共通リソースへのアクセスを制御するために使用される変数または抽象データ型です
 - [Mutex](https://en.wikipedia.org/wiki/Lock_(computer_science)) - 複数の実行スレッドによって状態が同時に変更またはアクセスされることを防ぐ、同期プリミティブです
+  - [Global interpreter lock](https://en.wikipedia.org/wiki/Global_interpreter_lock) - コンピュータ言語のインタプリタにおいて、プロセスごとに 1 つのネイティブスレッドだけが基本的な操作を実行できるようにスレッドの実行を同期させる仕組みです
 - [Thread safety](https://en.wikipedia.org/wiki/Thread_safety) - マルチスレッド環境に適用可能なコンピュータコードの性質で、共有データ構造の正しい操作を保証するものです
 - [Deadlock](https://en.wikipedia.org/wiki/Deadlock) - あるグループのエンティティの各メンバーが、他のメンバーが行動を起こすのを待っているために誰も先に進めなくなる、並行計算における状況です
 
@@ -422,6 +423,8 @@
 - [Node.js](https://nodejs.org/) - 無料でオープンソースのクロスプラットフォーム JavaScript ランタイム環境です
   - [libuv](https://libuv.org/) - 非同期 I/O に重点を置いたマルチプラットフォーム対応サポートライブラリです
   - [PM2](https://pm2.keymetrics.io/) - アプリケーションをオンラインに保つ管理を助けるデーモンプロセスマネージャです
+  - [Single executable applications](https://nodejs.org/api/single-executable-applications.html) - Node.js がインストールされていないシステムへ Node.js アプリケーションを手軽に配布できるようにする機能です
+    - [caxa](https://github.com/cdxgen/caxa) - Node.js アプリケーションを実行可能バイナリにパッケージ化するツールです
 - [Deno](https://deno.com/) - TypeScript と JavaScript のためのモダンなランタイムです
 - [Bun](https://bun.sh/) - JavaScript と TypeScript の実行、ビルド、テスト、デバッグのための高速なオールインワンツールキットです
 - [WinterJS](https://github.com/wasmerio/winterjs) - SpiderMonkey エンジンと Tokio ランタイムを使用して Rust 上に構築された、非常に高速な JavaScript ランタイムです
@@ -429,12 +432,12 @@
 ### スクリプト言語のランタイム
 
 - Python
-  - CPython (default)
-    - [Global interpreter lock](https://en.wikipedia.org/wiki/Global_interpreter_lock) - Python オブジェクトへのアクセスを保護し、複数のスレッドが同時に Python バイトコードを実行するのを防ぐミューテックスです
+  - [CPython](https://en.wikipedia.org/wiki/CPython) - Python プログラミング言語のリファレンス実装で、最も広く使われているデフォルトの実装です
   - [pypy](https://www.pypy.org/) - Python の高速で準拠したオルタナティブ実装です
   - [Pyodide](https://pyodide.org/en/stable/) - WebAssembly をベースとした、ブラウザと Node.js のための Python ディストリビューションです
+  - [PyInstaller](https://pyinstaller.org/) - Python アプリケーションとその依存関係すべてを 1 つのパッケージにまとめるツールです
 - Ruby
-  - CRuby (default)
+  - [Ruby MRI (CRuby)](https://en.wikipedia.org/wiki/Ruby_MRI) - Ruby の作者まつもとゆきひろ（"Matz"）にちなんで名付けられた、Ruby プログラミング言語の実装で、事実上のリファレンス実装とされています
     - [RubyInstaller for Windows](https://rubyinstaller.org/) - Ruby 言語、実行環境、重要なドキュメントなどを含む、自己完結型の Windows 向けインストーラーです
   - [JRuby](https://www.jruby.org/) - Java Virtual Machine 上で動作する Ruby プログラミング言語の実装です
   - [PyCall](https://github.com/mrkn/pycall.rb) - Ruby から Python の関数を呼び出せるようにする Ruby ライブラリです

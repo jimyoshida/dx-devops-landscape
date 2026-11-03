@@ -77,7 +77,7 @@
 ### UI フレームワークとコアライブラリ
 
 - コア SPA フレームワーク
-  - [React](https://reactjs.org/) - ウェブとネイティブのユーザーインターフェースのためのライブラリです
+  - [React](https://react.dev/) - ウェブとネイティブのユーザーインターフェースのためのライブラリです
     - 基本概念
       - [Component](https://react.dev/learn/your-first-component) - ユーザーインターフェースを組み立てるための基本的な構成要素です
       - [Props](https://react.dev/learn/passing-props-to-a-component) - 親コンポーネントから子コンポーネントへデータを渡すための仕組みです
@@ -157,9 +157,10 @@
 - 開発環境
   - [Storybook](https://storybook.js.org/) - UI コンポーネントやページを分離した状態で構築するためのフロントエンドワークショップです
 - バンドラー
-  - [Vite](https://vitejs.dev/) - モダンなウェブプロジェクトに対してより高速で無駄のない開発体験を提供することを目指すビルドツールです
+  - [Vite](https://vite.dev/) - モダンなウェブプロジェクトに対してより高速で無駄のない開発体験を提供することを目指すビルドツールです
   - [Parcel](https://parceljs.org/) - 設定不要のビルドツールです
   - [webpack](https://webpack.js.org/) - モダンな JavaScript アプリケーションのための静的モジュールバンドラーです
+  - [esbuild](https://esbuild.github.io/) - Web 向けの非常に高速なバンドラーです
   - [Rspack](https://rspack.rs/) - Rust で書かれた高性能な JavaScript バンドラーです
   - [Rsbuild](https://rsbuild.rs/) - Rspack をベースにしたウェブビルドツールです
 - トランスパイラー
@@ -201,8 +202,6 @@
 - [Jekyll](https://jekyllrb.com/) - 個人サイト、プロジェクトサイト、組織サイトに最適な、シンプルでブログに対応した静的サイトジェネレーターです
 - [Eleventy](https://www.11ty.dev/) - JavaScript で書かれたよりシンプルな静的サイトジェネレーターです
 - [Sphinx](http://www.sphinx-doc.org/en/master/) - 知的で美しいドキュメントを簡単に作成できるツールです
-- [MkDocs](https://www.mkdocs.org/) - プロジェクトドキュメントの構築に特化した、高速でシンプル、そして見た目にも美しい静的サイトジェネレーターです
-  - 🔒 [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) - MkDocs 静的サイトジェネレーターのための強力で美しいテーマです
 - [Nanoc](https://nanoc.app/) - 小さな個人ブログから大規模な企業サイトまで何でも構築できる静的サイトジェネレーターです
 - [gitmal](https://github.com/antonmedv/gitmal) - Git リポジトリ向けに設計された静的ページジェネレーターです
 
@@ -264,7 +263,7 @@
 ### バックエンドフレームワーク
 
 - JS/TS バックエンドフレームワーク
-  - [Fastify](https://www.fastify.io/) - 最適なパフォーマンスと開発者体験のために設計された、Node.js 向けの高速で低オーバーヘッドなウェブフレームワークです
+  - [Fastify](https://fastify.dev/) - 最適なパフォーマンスと開発者体験のために設計された、Node.js 向けの高速で低オーバーヘッドなウェブフレームワークです
   - [Express.js](https://expressjs.com/) - 最小限で柔軟な Node.js のウェブアプリケーションフレームワークです
   - [Koa](https://koajs.com/) - Express の開発チームが設計した新しいウェブフレームワークです
   - [Nest.js](https://nestjs.com/) - 効率的で信頼性が高くスケーラブルなサーバーサイドアプリケーションを構築するための先進的な Node.js フレームワークです
@@ -273,11 +272,11 @@
   - [Echo](https://echo.labstack.com/) - 高性能で拡張性のあるミニマリストな Go のウェブフレームワークです
   - [Fiber](https://gofiber.io/) - Go 向けで最速の HTTP エンジンである Fasthttp の上に構築された、Express に着想を得たウェブフレームワークで、パフォーマンスを意識した開発を容易にするよう設計されています
   - [Gin Web Framework](https://gin-gonic.com/) - Go で書かれたウェブフレームワークです
-  - [Gorilla web toolkit](https://www.gorillatoolkit.org/) - HTTP ベースのアプリケーションを書くための便利で組み合わせ可能なパッケージ群を提供するツールキットです
+  - [Gorilla web toolkit](https://gorilla.github.io/) - HTTP ベースのアプリケーションを書くための便利で組み合わせ可能なパッケージ群を提供するツールキットです
   - [Yokai](https://ankorstore.github.io/yokai/) - バックエンドアプリケーションのためのシンプルでモジュール式、可観測性を備えた Go フレームワークです
   - [Kratos](https://github.com/go-kratos/kratos) - トランスポート、ミドルウェア、レジストリ、設定、ロギング、コード生成のための API を備えた、クラウドネイティブなマイクロサービスを構築するための軽量な Go フレームワークです
 - Python バックエンドフレームワーク
-  - [Flask](https://palletsprojects.com/p/flask/) - 軽量な WSGI ウェブアプリケーションフレームワークです
+  - [Flask](https://palletsprojects.com/projects/flask/) - 軽量な WSGI ウェブアプリケーションフレームワークです
   - [FastAPI](https://fastapi.tiangolo.com/) - 標準的な Python の型ヒントに基づいて Python で API を構築するための、モダンで高速 (高性能) なウェブフレームワークです
     - [SlowAPI](https://github.com/laurents/slowapi) - ASGI アプリケーションにレート制限をかけるための小さなライブラリです
 - Ruby バックエンドフレームワーク
@@ -307,7 +306,7 @@
 ### ウェブサーバーとプロキシ
 
 - ウェブサーバーとリバースプロキシサーバー
-  - [NGINX](https://www.nginx.com/) - ウェブ配信、リバースプロキシ、キャッシング、ロードバランシング、メディアストリーミングなどのためのオープンソースソフトウェアです
+  - [NGINX](https://nginx.org/) - ウェブ配信、リバースプロキシ、キャッシング、ロードバランシング、メディアストリーミングなどのためのオープンソースソフトウェアです
   - [Apache HTTP Server](https://httpd.apache.org/) - UNIX や Windows を含むモダンなオペレーティングシステム向けのオープンソース HTTP サーバーを開発・保守するプロジェクトです
   - [Caddy](https://caddyserver.com/) - サイトやサービス、アプリを配信するための強力で拡張可能なプラットフォームで、Go で書かれています
   - [HAProxy](https://www.haproxy.org/) - TCP や HTTP ベースのアプリケーションに高可用性、ロードバランシング、プロキシを提供する、無料で非常に高速かつ信頼性の高いリバースプロキシです
@@ -395,7 +394,7 @@
   - [AT Protocol](https://atproto.com/) - ユーザーが自分のアイデンティティを所有し、コンテンツが相互にリンクした JSON レコードとして表現される、ソーシャルアプリケーション構築のためのオープンなデータネットワークです
   - [Nostr](https://nostr.com/) - 暗号署名を用いることで、リレーと呼ばれる複数の独立したサーバーにまたがる検閲耐性のある通信を可能にする、オープンな分散型ソーシャルプロトコルです
   - [Matrix](https://en.wikipedia.org/wiki/Matrix_(protocol)) - 異なるサービスプロバイダー間でシームレスな通信を可能にする、リアルタイム通信のためのオープン標準かつ通信プロトコルです
-  - [Secure Scuttlebutt](https://scuttlebutt.nz/) - 企業によるデータ収集から解放された、地域コミュニティの発展を可能にする分散型ソーシャルネットワークプラットフォームです
+  - [Secure Scuttlebutt (legacy)](https://scuttlebutt.nz/) - 企業によるデータ収集から解放された、地域コミュニティの発展を可能にする分散型ソーシャルネットワークプラットフォームです
 - ソーシャルネットワークとプラットフォーム
   - [Fediverse](https://en.wikipedia.org/wiki/Fediverse) - ウェブ公開やファイルホスティングに使われつつ、互いに通信できる相互接続されたサーバー群の集合です
   - [Mastodon](https://joinmastodon.org/) - アルゴリズムや広告に頼ることなくユーザーが自分のフィードを管理でき、独立したサーバー同士が ActivityPub プロトコルを通じて相互運用できるようにする、無料でオープンソースの分散型ソーシャルメディアプラットフォームです
@@ -421,7 +420,7 @@
 ### ウェブ/HTTP クライアント
 
 - HTTP CLI ツール
-  - [cURL](https://curl.haxx.se/) - URL を使ってデータを転送するためのコマンドラインツールおよびライブラリです
+  - [cURL](https://curl.se/) - URL を使ってデータを転送するためのコマンドラインツールおよびライブラリです
   - [Wget](https://www.gnu.org/software/wget/) - HTTP、HTTPS、FTP、FTPS を使ってファイルを取得するための無料のソフトウェアパッケージです
   - [curlie](https://github.com/rs/curlie) - curl のパワーと httpie の使いやすさを兼ね備えたツールです
   - [hurl](https://hurl.dev/) - シンプルなプレーンテキスト形式で定義された HTTP リクエストを実行するコマンドラインツールです
@@ -437,7 +436,7 @@
   - [httpx](https://gitlab.com/os85/httpx) - Ruby 言語のための HTTP クライアントライブラリです
   - [Rust reqwest](https://docs.rs/reqwest/latest/reqwest/) - 扱いやすい非同期 HTTP クライアントです
 - GraphQL クライアント
-  - [URQL](https://commerce.nearform.com/open-source/urql/) - React、Svelte、Vue、あるいは素の JavaScript 向けの、高度にカスタマイズ可能で汎用性の高い GraphQL クライアントです
+  - [URQL](https://urql.dev/) - React、Svelte、Vue、あるいは素の JavaScript 向けの、高度にカスタマイズ可能で汎用性の高い GraphQL クライアントです
 - API テストプラットフォーム
   - 🪙 [Bruno](https://www.usebruno.com/) - Git と統合された、完全オフラインで動作するオープンソースの API クライアントです
   - 🪙 [Postman/Newman](https://www.postman.com/) - API の構築と利用のための API プラットフォームです

@@ -248,6 +248,9 @@
 - Javascript
   - [yargs](https://yargs.js.org/) - 引数を解析し、洗練されたユーザーインターフェースを生成することでインタラクティブなコマンドラインツールを構築するライブラリです
   - [minimist](https://github.com/minimistjs/minimist) - 引数オプションを解析するツールです
+  - [cac](https://github.com/cacjs/cac) - コマンドラインアプリを構築するための、シンプルかつ強力なフレームワークです
+  - [Clipanion](https://mael.dev/clipanion/) - ランタイム依存関係のない、型安全な CLI ライブラリです
+  - [cmd-ts](https://github.com/Schniz/cmd-ts) - 優れたエラー報告を備えた、型駆動のコマンドライン引数パーサーです
 - Go
   - [Fang](https://github.com/charmbracelet/fang) - CLI スターターキットです。バッテリー同梱の Cobra アプリケーション向けの小さな実験的ライブラリです
   - [pflag](https://github.com/spf13/pflag) - POSIX/GNU スタイルの --flags を実装した、Go の flag パッケージの代替です
@@ -356,7 +359,6 @@
 - [xa11y](https://xa11y.dev/) - macOS、Windows、Linux でネイティブデスクトップアプリを操作する、Playwright スタイルのライブラリです
 - [NSIS](https://nsis.sourceforge.io/Main_Page) - Windows インストーラーを作成するためのプロフェッショナルなオープンソースシステムです
 - [Windows App CLI (winapp)](https://learn.microsoft.com/en-us/windows/apps/dev-tools/winapp-cli/) - Windows SDK の管理、MSIX を用いたアプリのパッケージング、クロスプラットフォームフレームワーク向けのアプリ ID、マニフェスト、証明書の生成を行うコマンドラインインターフェースです
-- [PyInstaller](https://pyinstaller.org/) - Python アプリケーションとその依存関係すべてを 1 つのパッケージにまとめるツールです
 
 ## モバイルアプリ開発
 

@@ -1,10 +1,10 @@
 ---
-name: check-end-of-life
-description: Use when the user asks to "check end-of-life", "check if software is maintained", "check lifecycle", or wants to review a section for outdated or unmaintained software/services.
+name: check-deprecation
+description: Use when the user asks to "check deprecation", "check end-of-life", "check if software is maintained", "check lifecycle", or wants to review a section for outdated or unmaintained software/services.
 version: 1.0.0
 ---
 
-# Check the end-of-life of software or services
+# Check the deprecation of software or services
 
 For the scope provided or inferred from context, check whether each listed software or service is still actively maintained.
 

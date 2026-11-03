@@ -77,7 +77,7 @@
 ### UI Frameworks & Core Libraries
 
 - Core SPA Frameworks
-  - [React](https://reactjs.org/) - The library for web and native user interfaces
+  - [React](https://react.dev/) - The library for web and native user interfaces
     - Core Concepts
       - [Component](https://react.dev/learn/your-first-component) - A fundamental building block used to create user interfaces
       - [Props](https://react.dev/learn/passing-props-to-a-component) - A mechanism for passing data from a parent component to a child component
@@ -157,9 +157,10 @@
 - Development Environments
   - [Storybook](https://storybook.js.org/) - A frontend workshop for building UI components and pages in isolation
 - Bundlers
-  - [Vite](https://vitejs.dev/) - A build tool that aims to provide a faster and leaner development experience for modern web projects
+  - [Vite](https://vite.dev/) - A build tool that aims to provide a faster and leaner development experience for modern web projects
   - [Parcel](https://parceljs.org/) - The zero configuration build tool
   - [webpack](https://webpack.js.org/) - A static module bundler for modern JavaScript applications
+  - [esbuild](https://esbuild.github.io/) - An extremely fast bundler for the web
   - [Rspack](https://rspack.rs/) - A high performance JavaScript bundler written in Rust
   - [Rsbuild](https://rsbuild.rs/) - The Rspack-based web build tool
 - Transpilers
@@ -201,8 +202,6 @@
 - [Jekyll](https://jekyllrb.com/) - A simple, blog-aware, static site generator perfect for personal, project, or organization sites
 - [Eleventy](https://www.11ty.dev/) - A simpler static site generator written in JavaScript
 - [Sphinx](http://www.sphinx-doc.org/en/master/) - A tool that makes it easy to create intelligent and beautiful documentation
-- [MkDocs](https://www.mkdocs.org/) - A fast, simple and downright gorgeous static site generator that's geared towards building project documentation
-  - 🔒 [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) - A powerful and beautiful theme for the MkDocs static site generator
 - [Nanoc](https://nanoc.app/) - A static-site generator, fit for building anything from a small personal blog to a large corporate website
 - [gitmal](https://github.com/antonmedv/gitmal) - A static page generator designed for Git repositories
 
@@ -264,7 +263,7 @@
 ### Backend Frameworks
 
 - JS/TS Backend Frameworks
-  - [Fastify](https://www.fastify.io/) - A fast and low-overhead web framework for Node.js, designed for optimal performance and developer experience
+  - [Fastify](https://fastify.dev/) - A fast and low-overhead web framework for Node.js, designed for optimal performance and developer experience
   - [Express.js](https://expressjs.com/) - A minimal and flexible Node.js web application framework
   - [Koa](https://koajs.com/) - A new web framework designed by the team behind Express
   - [Nest.js](https://nestjs.com/) - A progressive Node.js framework for building efficient, reliable and scalable server-side applications
@@ -273,11 +272,11 @@
   - [Echo](https://echo.labstack.com/) - A high performance, extensible, minimalist Go web framework
   - [Fiber](https://gofiber.io/) - An Express inspired web framework built on top of Fasthttp, the fastest HTTP engine for Go, designed to ease development with performance in mind
   - [Gin Web Framework](https://gin-gonic.com/) - A web framework written in Go
-  - [Gorilla web toolkit](https://www.gorillatoolkit.org/) - A helpful toolkit that provides useful, composable packages for writing HTTP-based applications
+  - [Gorilla web toolkit](https://gorilla.github.io/) - A helpful toolkit that provides useful, composable packages for writing HTTP-based applications
   - [Yokai](https://ankorstore.github.io/yokai/) - A simple, modular and observable Go framework for backend applications
   - [Kratos](https://github.com/go-kratos/kratos) - A lightweight Go framework for building cloud-native microservices, with APIs for transport, middleware, registry, configuration, logging, and code generation
 - Python Backend Frameworks
-  - [Flask](https://palletsprojects.com/p/flask/) - A lightweight WSGI web application framework
+  - [Flask](https://palletsprojects.com/projects/flask/) - A lightweight WSGI web application framework
   - [FastAPI](https://fastapi.tiangolo.com/) - A modern, fast (high-performance), web framework for building APIs with Python based on standard Python type hints
     - [SlowAPI](https://github.com/laurents/slowapi) - A small library to rate limit your ASGI applications
 - Ruby Backend Frameworks
@@ -307,7 +306,7 @@
 ### Web Server & Proxy
 
 - Web Servers & Reverse Proxy Servers
-  - [NGINX](https://www.nginx.com/) - An open source software for web serving, reverse proxying, caching, load balancing, media streaming, and more
+  - [NGINX](https://nginx.org/) - An open source software for web serving, reverse proxying, caching, load balancing, media streaming, and more
   - [Apache HTTP Server](https://httpd.apache.org/) - A project to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows
   - [Caddy](https://caddyserver.com/) - A powerful, extensible platform to serve your sites, services, and apps, written in Go
   - [HAProxy](https://www.haproxy.org/) - A free, very fast and reliable reverse-proxy offering high availability, load balancing, and proxying for TCP and HTTP-based applications
@@ -395,7 +394,7 @@
   - [AT Protocol](https://atproto.com/) - An open data network for building social applications where users own their identities and content is represented as interlinked JSON records
   - [Nostr](https://nostr.com/) - An open, decentralized social protocol that uses cryptographic signatures to enable censorship-resistant communication across multiple independent servers called relays
   - [Matrix](https://en.wikipedia.org/wiki/Matrix_(protocol)) - An open standard and communication protocol for real-time communication that enables seamless communication between different service providers
-  - [Secure Scuttlebutt](https://scuttlebutt.nz/) - A decentralized social network platform that enables local community development free from corporate data harvesting
+  - [Secure Scuttlebutt (legacy)](https://scuttlebutt.nz/) - A decentralized social network platform that enables local community development free from corporate data harvesting
 - Social Networks & Platforms
   - [Fediverse](https://en.wikipedia.org/wiki/Fediverse) - An ensemble of interconnected servers that are used for web publishing and file hosting, but which can communicate with each other
   - [Mastodon](https://joinmastodon.org/) - A free, open-source, decentralized social media platform that puts users in control of their feeds without algorithms or ads, allowing independent servers to interoperate through the ActivityPub protocol
@@ -421,7 +420,7 @@
 ### Web/HTTP Clients
 
 - HTTP CLI Tools
-  - [cURL](https://curl.haxx.se/) - A command line tool and library for transferring data with URLs
+  - [cURL](https://curl.se/) - A command line tool and library for transferring data with URLs
   - [Wget](https://www.gnu.org/software/wget/) - A free software package for retrieving files using HTTP, HTTPS, FTP and FTPS
   - [curlie](https://github.com/rs/curlie) - The power of curl, the ease of use of httpie
   - [hurl](https://hurl.dev/) - A command line tool that runs HTTP requests defined in a simple plain text format
@@ -437,7 +436,7 @@
   - [httpx](https://gitlab.com/os85/httpx) - An HTTP client library for the Ruby programming language
   - [Rust reqwest](https://docs.rs/reqwest/latest/reqwest/) - An ergonomic, async HTTP client
 - GraphQL Clients
-  - [URQL](https://commerce.nearform.com/open-source/urql/) - The highly customizable and versatile GraphQL client for React, Svelte, Vue, or plain JavaScript
+  - [URQL](https://urql.dev/) - The highly customizable and versatile GraphQL client for React, Svelte, Vue, or plain JavaScript
 - API Testing Platforms
   - 🪙 [Bruno](https://www.usebruno.com/) - A Git-integrated, fully offline, and open-source API client
   - 🪙 [Postman/Newman](https://www.postman.com/) - An API platform for building and using APIs

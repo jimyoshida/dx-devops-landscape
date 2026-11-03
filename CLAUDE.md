@@ -203,7 +203,7 @@ The following model-invocable skills are available for maintaining this reposito
 - `insert-items` — Find the proper subsection and insert new skill items with verified URLs
 - `suggest-items-for` — Suggest missing items for a given subsection
 - `check-classification` — Review and suggest improvements to section classification
-- `check-end-of-life` — Check if listed software/services are still actively maintained
+- `check-deprecation` — Check if listed software/services are still actively maintained
 - `research-timeline` — Research history and timeline events for a technology item
 - `docusaurus-i18n` — Handle i18n/translation workflow for the Docusaurus site
 
