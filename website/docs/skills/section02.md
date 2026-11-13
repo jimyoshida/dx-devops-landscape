@@ -18,6 +18,9 @@
 - Core Web Protocols & Languages
   - [HTTP](https://en.wikipedia.org/wiki/HTTP) - An application protocol for distributed, collaborative, hypermedia information systems
     - [HTTP cookie](https://en.wikipedia.org/wiki/HTTP_cookie) - A small piece of data that a server sends to a user's web browser
+    - [Retry-After header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After) - An HTTP response header that indicates how long the user agent should wait before making a follow-up request
+    - [Content negotiation](https://en.wikipedia.org/wiki/Content_negotiation) - A set of mechanisms defined as a part of HTTP that make it possible to serve different versions of a document at the same URI, so that user agents can specify which version fits their capabilities the best
+    - [X-Forwarded-For](https://en.wikipedia.org/wiki/X-Forwarded-For) - A common method for identifying the originating IP address of a client connecting to a web server through an HTTP proxy or load balancer
   - [HTML](https://html.spec.whatwg.org/) - The World Wide Web's core markup language
   - [CSS](https://www.w3.org/Style/CSS/) - A simple mechanism for adding style (e.g., fonts, colors, spacing) to Web documents
     - [CSS Transforms 1](https://www.w3.org/TR/css-transforms-1/) - A CSS module that allows elements to be transformed in two-dimensional space
@@ -101,9 +104,11 @@
   - [Angular](https://angular.dev/) - A web framework that empowers developers to build fast, reliable applications
   - [Svelte](https://svelte.dev/) - A UI framework that uses a compiler to let you write breathtakingly concise components that do minimal work in the browser, using languages you already know — HTML, CSS and JavaScript
   - [Ember.js](https://emberjs.com/) - A framework for ambitious web developers
+  - [Backbone.js](https://backbonejs.org/) - A library that gives structure to web applications by providing models with key-value binding and custom events, collections with a rich API of enumerable functions, and views with declarative event handling
 - HTML-First Frameworks
   - [htmx](https://htmx.org/) - A library that allows you to access AJAX, CSS Transitions, WebSockets and Server Sent Events directly in HTML, using attributes
 - Framework-agnostic Core Libraries
+  - [jQuery](https://jquery.com/) - A fast, small, and feature-rich JavaScript library that makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers
   - [TanStack](https://tanstack.com/) - A collection of high-quality, framework-agnostic open-source libraries for web development
     - [TanStack Query](https://tanstack.com/query) - A powerful asynchronous state management for TS/JS, React, Solid, Vue, Svelte and Angular
     - [TanStack Router](https://tanstack.com/router) - A powerful, type-safe, and framework-agnostic router for building modern web applications
@@ -329,6 +334,8 @@
 
 - Concepts
   - [Web cache](https://en.wikipedia.org/wiki/Web_cache) - An information technology for the temporary storage (caching) of web documents, such as HTML pages and images, to reduce bandwidth usage, server load, and perceived lag
+    - [Cache-Control header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control) - An HTTP header that holds directives (instructions) in both requests and responses that control caching in browsers and shared caches (e.g., Proxies, CDNs)
+    - [HTTP ETag](https://en.wikipedia.org/wiki/HTTP_ETag) - A mechanism that HTTP provides for Web cache validation, which allows a client to make conditional requests
   - [Content delivery network](https://en.wikipedia.org/wiki/Content_delivery_network) - A geographically distributed network of proxy servers and their data centers
     - [Point of presence](https://en.wikipedia.org/wiki/Point_of_presence) - An artificial demarcation point or interface point between communicating entities
 - CDN Providers
@@ -483,18 +490,24 @@
 - Site Auditing
   - [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/) - An open-source, automated tool that helps improve web page quality by auditing performance, accessibility, SEO, and best practices
 - Web Performance Concepts
+  - [Link prefetching](https://en.wikipedia.org/wiki/Link_prefetching) - A mechanism that allows web browsers to pre-load resources, speeding up both the loading and rendering of web pages
   - [DNS Prefetching](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/dns-prefetch) - A mechanism to resolve domain names before a user tries to follow a link
+  - [Lazy loading](https://en.wikipedia.org/wiki/Lazy_loading) - A technique used in computer programming, especially web design and web development, to defer initialization of an object until it is needed
   - [Core Web Vitals](https://web.dev/articles/vitals#core-web-vitals) - The subset of Web Vitals that apply to all web pages, should be measured by all site owners, and will be surfaced across all Google tools
     - Largest Contentful Paint (LCP)
     - Interaction to Next Paint (INP)
     - Cumulative Layout Shift (CLS)
 - Accessibility Standards
+  - [WCAG (Web Content Accessibility Guidelines)](https://www.w3.org/WAI/standards-guidelines/wcag/) - The international standard that explains how to make web content more accessible to people with disabilities
   - [Accessibility Object Model (AOM)](https://wicg.github.io/aom/) - A JavaScript API to allow developers to modify (and eventually explore) the accessibility tree for an HTML page
   - [WAI-ARIA](https://www.w3.org/WAI/standards-guidelines/aria/) - The Accessible Rich Internet Applications suite of web standards
 - Accessibility Testing
   - [axe-core](https://github.com/dequelabs/axe-core) - An accessibility testing engine for websites and other HTML-based user interfaces
 - Crawler & Indexing Controls
+  - [Search engine optimization](https://en.wikipedia.org/wiki/Search_engine_optimization) - The practice of improving the visibility and overall performance of websites and web pages in search engine results pages (SERPs)
   - [robots.txt](https://en.wikipedia.org/wiki/Robots.txt) - A standard used by websites to indicate to visiting web crawlers and other web robots which portions of the website they are allowed to visit
+  - [Sitemaps](https://www.sitemaps.org/) - An easy way for webmasters to inform search engines about pages on their sites that are available for crawling
+  - [Schema.org](https://schema.org/) - A collaborative, community activity with a mission to create, maintain, and promote schemas for structured data on the Internet, on web pages, in email messages, and beyond
 
 ### Web Scraping & Crawling
 

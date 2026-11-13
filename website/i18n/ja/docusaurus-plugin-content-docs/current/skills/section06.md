@@ -360,6 +360,8 @@
   - Reason、Act、Thought、Observation
 - [Recursive Language Models](https://alexzhang13.github.io/blog/2025/rlm/) - 言語モデル(LM)が無制限の長さの入力コンテキストを分解し、再帰的に操作できるようにする推論戦略です
 - [Effective Context Engineering for AI Agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) - LLM の推論中に、プロンプト以外にコンテキストへ入り得るあらゆる情報も含めて、最適なトークン(情報)の集合をキュレーションし維持するための戦略群です
+- [Programmatic tool calling](https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling) - ツール呼び出しのたびにモデルとの往復を必要とする代わりに、Claude がコード実行コンテナ内でツールをプログラムから呼び出すコードを書けるようにする機能です
+- [Code Mode](https://developers.cloudflare.com/agents/tools/codemode/) - モデルが各操作を個別に要求する代わりにコードを書く、ツール利用のパターンです
 - メモリシステム
   - 🪙 [Mem0](https://mem0.ai/) - LLM アプリケーション向けの AI メモリレイヤーで、パーソナライズされた AI エクスペリエンスの提供を目指しています
   - [Graphiti](https://www.getzep.com/product/open-source/) - 時間を考慮したコンテキストグラフを構築するためのオープンソース Python フレームワークです

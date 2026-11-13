@@ -25,6 +25,7 @@
 - [Slack API in Go](https://pkg.go.dev/github.com/slack-go/slack) - Slack API 用の Go ライブラリです
 - [discord.js](https://discord.js.org/) - Discord API と非常に簡単にやり取りできる強力な Node.js モジュールです
 - [Microsoft Teams JavaScript client library](https://learn.microsoft.com/en-us/microsoftteams/platform/teams-sdk/) - アプリのコンテンツを iFrame 内でホストしながら、Teams、Microsoft 365 アプリ、Outlook 上でホスト型の体験を作成できるライブラリです
+- [Adaptive Cards](https://adaptivecards.microsoft.com/) - JSON で記述されたプラットフォーム非依存の UI スニペットをアプリやサービス間でオープンに交換し、ネイティブ UI として描画できるオープンなカード交換フォーマットです
 - [Notify](https://github.com/nikoksr/notify) - さまざまなメッセージングサービスへ通知を送る、非常にシンプルな Go ライブラリです
 - [Twilio Node.js SDK](https://github.com/twilio/twilio-node) - 開発者が Twilio の通信サービスを統合するためのツールを提供する、Twilio API 用の公式 Node.js ヘルパーライブラリです
 - [Zoom Meeting SDK](https://www.npmjs.com/package/@zoom/meetingsdk) - Angular、React、Vue.js に対応し、Zoom のミーティング・ウェビナー体験を Web アプリケーションへ組み込む WebAssembly ベースの SDK です
@@ -97,7 +98,7 @@
   - [PixiJS](https://pixijs.com/) - Web 上で素晴らしいビジュアル体験を作り出すために設計された、先進的なオープンソースの 2D レンダリングエンジンです
   - [Skia](https://skia.org/) - さまざまなハードウェアおよびソフトウェアプラットフォームで動作する共通 API を提供する、オープンソースの 2D グラフィックスライブラリです
 - アニメーション
-  - [GSAP](https://gsap.com/) - 開発者をアニメーションのスーパーヒーローに変える堅牢な JavaScript ツールセットです
+  - [GSAP](https://gsap.com/) - プロフェッショナル向けに作られた、非常に堅牢な JavaScript アニメーションライブラリです
 
 ### 画像・メディアフォーマット
 

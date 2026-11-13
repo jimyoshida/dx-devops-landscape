@@ -230,6 +230,7 @@
 - [JavaScript/ECMAScript](https://www.ecma-international.org/publications/standards/Ecma-262.htm) - The standard that defines the ECMAScript Language
   - Module System
     - [CommonJS](http://commonjs.org/) - A project with the goal of specifying an ecosystem for JavaScript outside the browser
+    - [RequireJS](https://requirejs.org/) - A JavaScript file and module loader optimized for in-browser use, but usable in other JavaScript environments, like Rhino and Node
     - [ES modules](https://nodejs.org/api/esm.html) - The official standard format to package JavaScript code for reuse
     - [UMD](https://github.com/umdjs/umd/) - The patterns for Universal Module Definition for use in the browser, and in AMD and CommonJS-based systems
   - Core Features
@@ -441,6 +442,8 @@
     - [RubyInstaller for Windows](https://rubyinstaller.org/) - A self-contained Windows-based installer that includes the Ruby language, an execution environment, important documentation, and more
   - [JRuby](https://www.jruby.org/) - An implementation of the Ruby programming language atop the Java Virtual Machine
   - [PyCall](https://github.com/mrkn/pycall.rb) - A Ruby library that allows you to call Python functions from Ruby
+  - [Tebako](https://www.tebako.org/) - A packaging and loading ecosystem that takes any runtime, any platform, and any payload, and stitches them into a single file, with Ruby as the first runtime instance
+  - [Kompo](https://github.com/ahogappa/kompo) - A tool to pack Ruby and Ruby scripts in one binary
 - Perl
   - [Strawberry Perl for Windows](https://strawberryperl.com/) - A perl environment for MS Windows containing all you need to run and develop perl applications
 

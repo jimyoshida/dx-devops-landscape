@@ -246,6 +246,7 @@
     - Resource server - 保護されたリソースをホストするサーバーです
     - Client - リソースオーナーに代わってリソースにアクセスしようとするアプリケーションやサービスです
     - Authorization server - クライアントにアクセストークンを発行するサーバーです
+    - [Proof Key for Code Exchange (PKCE)](https://oauth.net/2/pkce/) - Authorization Code フローにおける認可コードインジェクション攻撃と CSRF 攻撃を防ぐ拡張仕様で、パブリッククライアントに限らずすべての OAuth クライアントに推奨されています
 - プラットフォームとツール
   - [Permify](https://github.com/Permify/permify) - Golang API を用いてあらゆる種類の認可システムを構築できるオープンソースの認可サービスです
   - [Azure Shared Access Signature (SAS)](https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview) - 1 つ以上のストレージリソースを指す署名付き URI で、アクセスの権限と期間を指定するトークンを含みます
@@ -349,6 +350,7 @@
     - [Syft](https://github.com/anchore/syft) - コンテナイメージやファイルシステムから Software Bill of Materials (SBOM) を生成するための CLI ツールおよび Go ライブラリです
     - [OWASP CycloneDX format](https://cyclonedx.org) - アプリケーションセキュリティの文脈での使用を想定して設計された軽量な Software Bill of Materials (SBOM) 標準です
     - [SPDX format](https://spdx.dev/) - Software Bill of Materials (SBOM) 情報を伝達するためのオープン標準です
+    - [Package-URL (PURL)](https://packageurl.org/) - エコシステムや配布チャネルに依存せずにソフトウェアパッケージを識別するための、標準的な URL ベースの構文です
   - 脆弱性スキャン
     - [Grype](https://github.com/anchore/grype) - コンテナイメージとファイルシステム向けの脆弱性スキャナーです
     - [OSV-scanner](https://google.github.io/osv-scanner/) - OSV 公式の脆弱性スキャナーです
@@ -356,6 +358,7 @@
     - [Clair](https://github.com/quay/clair) - アプリケーションコンテナ内の脆弱性を静的解析するオープンソースプロジェクトです
     - 🪙 [GitLab Container Scanning](https://docs.gitlab.com/ee/user/application_security/container_scanning/) - Docker イメージ内の既知の脆弱性をチェックするツールです
     - 💲 [JFrog Xray](https://jfrog.com/xray/) - ソフトウェアサプライチェーン全体にわたって脆弱性とライセンスコンプライアンスの問題を特定するアプリケーションセキュリティツールです
+    - [OWASP Dependency-Track](https://dependencytrack.org/) - ソフトウェアサプライチェーン全体にわたってコンポーネントのインベントリ作成、脆弱性の発見、ポリシーの適用を行うために組織が利用するオープンソースプラットフォームです
   - ライセンスと依存関係の分析
     - [Feluda](https://github.com/anistark/feluda) - Python プロジェクト向けの非常に高速な依存関係グラフ生成ツールです
   - 依存関係の自動更新

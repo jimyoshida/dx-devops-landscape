@@ -199,6 +199,7 @@
   - [fd](https://github.com/sharkdp/fd) - A simple, fast and user-friendly alternative to find
   - [grep](https://www.gnu.org/software/grep/) - A command-line utility for searching plain-text data sets for lines that match a regular expression
   - [ripgrep](https://github.com/BurntSushi/ripgrep) - A line-oriented search tool that recursively searches the current directory for a regex pattern
+  - [ast-grep](https://ast-grep.github.io/) - A fast and polyglot tool for code structural search, lint, rewriting at large scale
 - Shell Tutorials
   - [LinuxCommand.com](https://www.linuxcommand.org/) - A site containing a book and other material designed to help you learn how to use the Linux command line
 
@@ -533,10 +534,11 @@
 - [Aider](https://aider.chat/) - An AI pair programming tool in your terminal that lets you start a new project or build on your existing codebase
 - [Letta Code](https://docs.letta.com/letta-code) - A memory-first coding agent that lives in your terminal
 - [Deep Agents CLI](https://docs.langchain.com/oss/python/deepagents/cli/overview) - A terminal coding agent built on the Deep Agents SDK
-- [OpenCode.ai](https://opencode.ai/) - An open-source AI coding agent for the terminal that provides an interactive TUI to help you understand, edit, and ship code within real repositories
+- [OpenCode](https://opencode.ai/) - An open-source AI coding agent for the terminal that provides an interactive TUI to help you understand, edit, and ship code within real repositories
 - 💲 [Kimi Code](https://www.kimi.com/code) - An AI coding agent by Moonshot AI available as a CLI, a VS Code extension, and a desktop client, supporting codebase analysis, file operations, web search, and parallel sub-agent task handling
 - [Crush](https://github.com/charmbracelet/crush) - The glamourous AI coding agent for your favourite terminal 💘
 - [ForgeCode](https://forgecode.dev/) - A ZSH-integrated coding harness with a multi-agent architecture for research, planning, and execution, supporting multiple LLM providers and ranking at the top of Terminal-Bench
+- [Pi](https://pi.dev/) - A minimal agent harness that you adapt to your workflows, not the other way around
 
 ### Autonomous & Desktop Coding Agents
 
@@ -572,5 +574,12 @@
   - [LeanCTX](https://leanctx.com/) - An open-source context compression tool that reduces AI coding assistant token usage by compressing file reads and shell output by up to 99%, working with 29+ AI tools like Cursor and Claude Code
   - [Context Mode](https://github.com/mksglu/context-mode) - Context window optimization for AI coding agents. Sandboxes tool output, 98% reduction
   - [RTK](https://github.com/rtk-ai/rtk) - A CLI proxy that reduces LLM token consumption by 60-90% on common dev commands
+  - [OpenWiki](https://github.com/langchain-ai/openwiki) - A CLI that writes and maintains agent documentation for your codebase
 - Semantic Code Retrieval
   - [Serena](https://github.com/oraios/serena) - A powerful coding agent toolkit providing semantic retrieval and editing capabilities
+- Code Search & Understanding
+  - 🪙 [Sourcebot](https://www.sourcebot.dev/) - A self-hosted tool that helps humans and agents search, navigate, and understand complex enterprise codebases
+- Agent Memory & Task Tracking
+  - [Beads](https://github.com/gastownhall/beads) - A distributed graph issue tracker for AI agents, powered by Dolt, that provides a persistent, structured memory for coding agents
+- Spec-Driven Development
+  - [OpenSpec](https://openspec.dev/) - A lightweight and configurable framework for creating and managing software specifications

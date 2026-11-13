@@ -360,6 +360,8 @@
   - Reason, Act, Thought, Observation
 - [Recursive Language Models](https://alexzhang13.github.io/blog/2025/rlm/) - An inference strategy where language models (LMs) can decompose and recursively interact with input context of unbounded length
 - [Effective Context Engineering for AI Agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) - The set of strategies for curating and maintaining the optimal set of tokens (information) during LLM inference, including all the other information that may land there outside of the prompts
+- [Programmatic tool calling](https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling) - A capability that allows Claude to write code that calls your tools programmatically within a code execution container, rather than requiring round trips through the model for each tool call
+- [Code Mode](https://developers.cloudflare.com/agents/tools/codemode/) - A tool-use pattern where a model writes code instead of requesting each operation separately
 - Memory Systems
   - 🪙 [Mem0](https://mem0.ai/) - An AI memory layer for LLM applications that aims to provide personalized AI experiences
   - [Graphiti](https://www.getzep.com/product/open-source/) - An open-source Python framework for building temporally-aware context graphs

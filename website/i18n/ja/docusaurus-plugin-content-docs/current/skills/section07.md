@@ -199,6 +199,7 @@
   - [fd](https://github.com/sharkdp/fd) - find に代わるシンプルで高速、かつユーザーフレンドリーなツールです
   - [grep](https://www.gnu.org/software/grep/) - 正規表現に一致する行をプレーンテキストデータセットから検索するコマンドラインユーティリティです
   - [ripgrep](https://github.com/BurntSushi/ripgrep) - 現在のディレクトリを再帰的に検索し、正規表現パターンを探す行指向の検索ツールです
+  - [ast-grep](https://ast-grep.github.io/) - コードの構造的な検索、リント、大規模な書き換えを行う、高速で多言語対応のツールです
 - シェルチュートリアル
   - [LinuxCommand.com](https://www.linuxcommand.org/) - Linux コマンドラインの使い方を学ぶのに役立つよう設計された、書籍やその他の資料を掲載したサイトです
 
@@ -533,10 +534,11 @@
 - [Aider](https://aider.chat/) - 新しいプロジェクトを始めたり、既存のコードベース上に構築したりできる、ターミナル内の AI ペアプログラミングツールです
 - [Letta Code](https://docs.letta.com/letta-code) - ターミナルに常駐する、メモリファーストのコーディングエージェントです
 - [Deep Agents CLI](https://docs.langchain.com/oss/python/deepagents/cli/overview) - Deep Agents SDK 上に構築されたターミナルコーディングエージェントです
-- [OpenCode.ai](https://opencode.ai/) - 実際のリポジトリ内でコードの理解、編集、出荷を支援する対話的な TUI を提供する、ターミナル向けのオープンソース AI コーディングエージェントです
+- [OpenCode](https://opencode.ai/) - 実際のリポジトリ内でコードの理解、編集、出荷を支援する対話的な TUI を提供する、ターミナル向けのオープンソース AI コーディングエージェントです
 - 💲 [Kimi Code](https://www.kimi.com/code) - CLI、VS Code 拡張機能、デスクトップクライアントとして提供される Moonshot AI 製の AI コーディングエージェントで、コードベース分析、ファイル操作、Web 検索、並列サブエージェントタスク処理をサポートしています
 - [Crush](https://github.com/charmbracelet/crush) - お気に入りのターミナル向けの華やかな AI コーディングエージェントです 💘
 - [ForgeCode](https://forgecode.dev/) - 調査、計画、実行のためのマルチエージェントアーキテクチャを備えた ZSH 統合コーディングハーネスで、複数の LLM プロバイダーをサポートし、Terminal-Bench で最上位にランクされています
+- [Pi](https://pi.dev/) - 自分のワークフローに合わせて適応させる、最小限のエージェントハーネスです
 
 ### 自律型とデスクトップのコーディングエージェント
 
@@ -572,5 +574,12 @@
   - [LeanCTX](https://leanctx.com/) - ファイル読み取りとシェル出力を最大 99% 圧縮することで AI コーディングアシスタントのトークン使用量を削減する、オープンソースのコンテキスト圧縮ツールで、Cursor や Claude Code など 29 以上の AI ツールで動作します
   - [Context Mode](https://github.com/mksglu/context-mode) - AI コーディングエージェント向けのコンテキストウィンドウ最適化です。ツール出力をサンドボックス化し、98% の削減を実現します
   - [RTK](https://github.com/rtk-ai/rtk) - 一般的な開発コマンドで LLM のトークン消費を 60〜90% 削減する CLI プロキシです
+  - [OpenWiki](https://github.com/langchain-ai/openwiki) - コードベース向けのエージェントドキュメントを作成および保守する CLI です
 - セマンティックコード検索
   - [Serena](https://github.com/oraios/serena) - セマンティック検索と編集機能を提供する強力なコーディングエージェントツールキットです
+- コード検索と理解
+  - 🪙 [Sourcebot](https://www.sourcebot.dev/) - 人間とエージェントが複雑なエンタープライズコードベースを検索、ナビゲート、理解するのを支援するセルフホスト型ツールです
+- エージェントメモリとタスク追跡
+  - [Beads](https://github.com/gastownhall/beads) - Dolt を基盤とする AI エージェント向けの分散型グラフイシュートラッカーで、コーディングエージェントに永続的で構造化されたメモリを提供します
+- 仕様駆動開発
+  - [OpenSpec](https://openspec.dev/) - ソフトウェア仕様を作成および管理するための、軽量で設定可能なフレームワークです

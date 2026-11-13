@@ -230,6 +230,7 @@
 - [JavaScript/ECMAScript](https://www.ecma-international.org/publications/standards/Ecma-262.htm) - ECMAScript 言語を定義する標準規格です
   - モジュールシステム
     - [CommonJS](http://commonjs.org/) - ブラウザ外での JavaScript のためのエコシステムを規定することを目標とするプロジェクトです
+    - [RequireJS](https://requirejs.org/) - ブラウザ内での利用に最適化されつつ、Rhino や Node などの他の JavaScript 環境でも利用できる、JavaScript のファイルおよびモジュールローダーです
     - [ES modules](https://nodejs.org/api/esm.html) - 再利用のために JavaScript コードをパッケージ化する公式の標準形式です
     - [UMD](https://github.com/umdjs/umd/) - ブラウザ、および AMD や CommonJS ベースのシステムで使用するための、Universal Module Definition のパターン群です
   - コア機能
@@ -441,6 +442,8 @@
     - [RubyInstaller for Windows](https://rubyinstaller.org/) - Ruby 言語、実行環境、重要なドキュメントなどを含む、自己完結型の Windows 向けインストーラーです
   - [JRuby](https://www.jruby.org/) - Java Virtual Machine 上で動作する Ruby プログラミング言語の実装です
   - [PyCall](https://github.com/mrkn/pycall.rb) - Ruby から Python の関数を呼び出せるようにする Ruby ライブラリです
+  - [Tebako](https://www.tebako.org/) - あらゆるランタイム、プラットフォーム、ペイロードを単一のファイルにまとめるパッケージングおよびローディングのエコシステムで、Ruby が最初のランタイムインスタンスです
+  - [Kompo](https://github.com/ahogappa/kompo) - Ruby と Ruby スクリプトを 1 つのバイナリにパックするツールです
 - Perl
   - [Strawberry Perl for Windows](https://strawberryperl.com/) - Perl アプリケーションの実行と開発に必要なものがすべて揃った、MS Windows 向けの Perl 環境です
 

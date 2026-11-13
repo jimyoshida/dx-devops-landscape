@@ -115,6 +115,7 @@
     - [apk-tools](https://gitlab.alpinelinux.org/alpine/apk-tools) - もともと Alpine Linux 向けに構築されたパッケージマネージャーです
   - [Fedora CoreOS](https://fedoraproject.org/coreos/) - コンテナ化されたワークロードを安全かつ大規模に実行するための、自動更新される最小限のオペレーティングシステムです
   - [Flatcar Container Linux](https://www.flatcar.org/) - コンテナ向けの不変な Linux ディストリビューションです
+  - [Talos Linux](https://www.siderolabs.com/talos-linux) - Kubernetes 専用に構築された、不変で API 駆動のオペレーティングシステムです
 - コンテナ内のユーティリティ
   - [busybox](https://busybox.net/about.html) - 多くの一般的な UNIX ユーティリティの小型版を組み合わせた、単一の小さな実行ファイルです
 - 標準規格
@@ -477,6 +478,8 @@
   - 🔒 [InfluxDB](https://www.influxdata.com/products/influxdb-overview/) - 高い書き込み・クエリ負荷を扱えるようゼロから構築された時系列データベースです
     - [InfluxQL](https://docs.influxdata.com/influxdb/v1/query_language/) - InfluxDB 内のデータとやり取りするための、SQL に似たクエリ言語です
     - [influx cli](https://docs.influxdata.com/influxdb/cloud/reference/cli/influx/) - InfluxDB 2.0 のコマンドラインインターフェースです
+  - [VictoriaMetrics](https://victoriametrics.com/) - 高性能な時系列データベースおよびモニタリングソリューションです
+  - [VictoriaLogs](https://docs.victoriametrics.com/VictoriaLogs/) - VictoriaMetrics が提供する、オープンソースで使いやすいログ向けデータベースです
   - [Grafana Mimir](https://grafana.com/oss/mimir/) - Prometheus のための、オープンソースで水平スケーラブル、高可用性、マルチテナントな長期ストレージです
     - [Mimir ruler](https://grafana.com/docs/mimir/latest/references/architecture/components/ruler/) - 記録ルールとアラートルールで定義された PromQL 式を評価するコンポーネントです
   - [Grafana Loki](https://grafana.com/oss/loki/) - Prometheus にインスパイアされた、水平スケーラブルで高可用性、マルチテナントなログ集約システムです

@@ -18,6 +18,9 @@
 - コアウェブプロトコルおよび言語
   - [HTTP](https://en.wikipedia.org/wiki/HTTP) - 分散協調型のハイパーメディア情報システムのためのアプリケーションプロトコルです
     - [HTTP cookie](https://en.wikipedia.org/wiki/HTTP_cookie) - サーバーがユーザーのウェブブラウザに送信する小さなデータです
+    - [Retry-After header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Retry-After) - ユーザーエージェントが次のリクエストを行うまでに待機すべき時間を示す HTTP レスポンスヘッダーです
+    - [Content negotiation](https://en.wikipedia.org/wiki/Content_negotiation) - 同じ URI でドキュメントの異なるバージョンを提供できるようにし、ユーザーエージェントが自身の能力に最も適したバージョンを指定できるようにする、HTTP の一部として定義された一連の仕組みです
+    - [X-Forwarded-For](https://en.wikipedia.org/wiki/X-Forwarded-For) - HTTP プロキシやロードバランサーを経由してウェブサーバーに接続するクライアントの送信元 IP アドレスを特定するための一般的な方法です
   - [HTML](https://html.spec.whatwg.org/) - World Wide Web の中核となるマークアップ言語です
   - [CSS](https://www.w3.org/Style/CSS/) - ウェブドキュメントにスタイル (フォント、色、間隔など) を付加するためのシンプルな仕組みです
     - [CSS Transforms 1](https://www.w3.org/TR/css-transforms-1/) - 要素を 2 次元空間で変形できるようにする CSS モジュールです
@@ -101,9 +104,11 @@
   - [Angular](https://angular.dev/) - 開発者が高速で信頼性の高いアプリケーションを構築できるようにするウェブフレームワークです
   - [Svelte](https://svelte.dev/) - コンパイラーを利用し、すでに知っている言語 (HTML、CSS、JavaScript) を使ってブラウザ上での処理を最小限に抑えた、驚くほど簡潔なコンポーネントを書けるようにする UI フレームワークです
   - [Ember.js](https://emberjs.com/) - 野心的なウェブ開発者のためのフレームワークです
+  - [Backbone.js](https://backbonejs.org/) - キーバリューバインディングとカスタムイベントを備えたモデル、列挙関数の豊富な API を備えたコレクション、宣言的なイベント処理を備えたビューを提供することで、ウェブアプリケーションに構造を与えるライブラリです
 - HTML ファーストなフレームワーク
   - [htmx](https://htmx.org/) - 属性を使うことで HTML から直接 AJAX、CSS Transitions、WebSockets、Server Sent Events にアクセスできるようにするライブラリです
 - フレームワーク非依存のコアライブラリ
+  - [jQuery](https://jquery.com/) - 多数のブラウザで動作する使いやすい API によって、HTML ドキュメントの走査と操作、イベント処理、アニメーション、Ajax などを格段にシンプルにする、高速・軽量で機能豊富な JavaScript ライブラリです
   - [TanStack](https://tanstack.com/) - ウェブ開発のための高品質でフレームワークに依存しないオープンソースライブラリ群です
     - [TanStack Query](https://tanstack.com/query) - TS/JS、React、Solid、Vue、Svelte、Angular 向けの強力な非同期状態管理ライブラリです
     - [TanStack Router](https://tanstack.com/router) - モダンなウェブアプリケーションを構築するための強力で型安全、かつフレームワークに依存しないルーターです
@@ -329,6 +334,8 @@
 
 - 概念
   - [Web cache](https://en.wikipedia.org/wiki/Web_cache) - 帯域幅の使用量やサーバー負荷、体感的な遅延を減らすために、HTML ページや画像などのウェブ文書を一時的に保存 (キャッシュ) する情報技術です
+    - [Cache-Control header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Cache-Control) - ブラウザや共有キャッシュ (プロキシ、CDN など) におけるキャッシュを制御するディレクティブ (指示) を、リクエストとレスポンスの両方で保持する HTTP ヘッダーです
+    - [HTTP ETag](https://en.wikipedia.org/wiki/HTTP_ETag) - クライアントが条件付きリクエストを行えるようにする、HTTP が提供するウェブキャッシュ検証の仕組みです
   - [Content delivery network](https://en.wikipedia.org/wiki/Content_delivery_network) - プロキシサーバーとそのデータセンターからなる地理的に分散したネットワークです
     - [Point of presence](https://en.wikipedia.org/wiki/Point_of_presence) - 通信を行う主体間の人為的な境界点、あるいはインターフェースとなる地点です
 - CDN プロバイダー
@@ -483,18 +490,24 @@
 - サイト監査
   - [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/) - パフォーマンス、アクセシビリティ、SEO、ベストプラクティスを監査することでウェブページの品質向上を助ける、オープンソースの自動化ツールです
 - ウェブパフォーマンスの概念
+  - [Link prefetching](https://en.wikipedia.org/wiki/Link_prefetching) - ウェブブラウザがリソースを事前に読み込めるようにし、ウェブページの読み込みとレンダリングの両方を高速化する仕組みです
   - [DNS Prefetching](https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/dns-prefetch) - ユーザーがリンクをたどろうとする前にドメイン名を解決しておく仕組みです
+  - [Lazy loading](https://en.wikipedia.org/wiki/Lazy_loading) - コンピュータプログラミング、特にウェブデザインやウェブ開発において、オブジェクトの初期化を必要になるまで遅延させるために用いられる技法です
   - [Core Web Vitals](https://web.dev/articles/vitals#core-web-vitals) - すべての Web ページに適用され、すべてのサイト所有者が測定すべきであり、すべての Google ツールで表示される、Web Vitals のサブセットです
     - Largest Contentful Paint (LCP)
     - Interaction to Next Paint (INP)
     - Cumulative Layout Shift (CLS)
 - アクセシビリティ標準
+  - [WCAG (Web Content Accessibility Guidelines)](https://www.w3.org/WAI/standards-guidelines/wcag/) - 障害のある人々にとってウェブコンテンツをよりアクセシブルにする方法を説明する国際標準です
   - [Accessibility Object Model (AOM)](https://wicg.github.io/aom/) - 開発者が HTML ページのアクセシビリティツリーを変更 (そして将来的には探索) できるようにする JavaScript API です
   - [WAI-ARIA](https://www.w3.org/WAI/standards-guidelines/aria/) - Accessible Rich Internet Applications と呼ばれる Web 標準のスイートです
 - アクセシビリティテスト
   - [axe-core](https://github.com/dequelabs/axe-core) - ウェブサイトやその他の HTML ベースのユーザーインターフェースのためのアクセシビリティテストエンジンです
 - クローラーとインデックスの制御
+  - [Search engine optimization](https://en.wikipedia.org/wiki/Search_engine_optimization) - 検索エンジンの結果ページ (SERP) におけるウェブサイトやウェブページの可視性と全体的なパフォーマンスを向上させる取り組みです
   - [robots.txt](https://en.wikipedia.org/wiki/Robots.txt) - ウェブサイトを訪問するウェブクローラーやその他のウェブロボットに対して、サイトのどの部分へのアクセスが許可されているかを示すために用いられる標準です
+  - [Sitemaps](https://www.sitemaps.org/) - ウェブマスターが、自サイト上のクロール可能なページを検索エンジンに知らせるための簡単な方法です
+  - [Schema.org](https://schema.org/) - インターネット上、ウェブページ、電子メールメッセージなどにおける構造化データのためのスキーマを作成、維持、推進することを使命とする、協調的なコミュニティ活動です
 
 ### ウェブスクレイピングとクローリング
 

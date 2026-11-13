@@ -25,6 +25,7 @@
 - [Slack API in Go](https://pkg.go.dev/github.com/slack-go/slack) - A Go library for the Slack API
 - [discord.js](https://discord.js.org/) - A powerful Node.js module that allows you to interact with the Discord API very easily
 - [Microsoft Teams JavaScript client library](https://learn.microsoft.com/en-us/microsoftteams/platform/teams-sdk/) - A library that helps you create hosted experiences in Teams, Microsoft 365 app, and Outlook, where your app content is hosted in an iFrame
+- [Adaptive Cards](https://adaptivecards.microsoft.com/) - An open card exchange format of platform-agnostic snippets of UI, authored in JSON, that apps and services can openly exchange and render as native UI
 - [Notify](https://github.com/nikoksr/notify) - A dead simple Go library for sending notifications to various messaging services
 - [Twilio Node.js SDK](https://github.com/twilio/twilio-node) - The official Node.js helper library for the Twilio API, providing developers with tools to integrate Twilio's communication services
 - [Zoom Meeting SDK](https://www.npmjs.com/package/@zoom/meetingsdk) - A WebAssembly-based SDK that embeds Zoom Meeting and Webinar experiences in web applications with support for Angular, React, and Vue.js
@@ -97,7 +98,7 @@
   - [PixiJS](https://pixijs.com/) - An advanced, open-source 2D rendering engine designed for creating stunning visual experiences on the web
   - [Skia](https://skia.org/) - An open source 2D graphics library which provides common APIs that work across a variety of hardware and software platforms
 - Animation
-  - [GSAP](https://gsap.com/) - A robust JavaScript toolset that turns developers into animation superheroes
+  - [GSAP](https://gsap.com/) - A wildly robust JavaScript animation library built for professionals
 
 ### Image & Media Formats
 

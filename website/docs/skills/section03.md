@@ -115,6 +115,7 @@
     - [apk-tools](https://gitlab.alpinelinux.org/alpine/apk-tools) - A package manager originally built for Alpine Linux
   - [Fedora CoreOS](https://fedoraproject.org/coreos/) - An automatically updating, minimal operating system for running containerized workloads securely and at scale
   - [Flatcar Container Linux](https://www.flatcar.org/) - An immutable Linux distribution for containers
+  - [Talos Linux](https://www.siderolabs.com/talos-linux) - The immutable, API-driven operating system purpose-built for Kubernetes
 - Utilities in Containers
   - [busybox](https://busybox.net/about.html) - A single small executable that combines tiny versions of many common UNIX utilities
 - Standards
@@ -477,6 +478,8 @@
   - 🔒 [InfluxDB](https://www.influxdata.com/products/influxdb-overview/) - A time series database built from the ground up to handle high write and query loads
     - [InfluxQL](https://docs.influxdata.com/influxdb/v1/query_language/) - An SQL-like query language for interacting with data in InfluxDB
     - [influx cli](https://docs.influxdata.com/influxdb/cloud/reference/cli/influx/) - The command line interface for InfluxDB 2.0
+  - [VictoriaMetrics](https://victoriametrics.com/) - A high-performance time series database and monitoring solution
+  - [VictoriaLogs](https://docs.victoriametrics.com/VictoriaLogs/) - An open source user-friendly database for logs from VictoriaMetrics
   - [Grafana Mimir](https://grafana.com/oss/mimir/) - An open source, horizontally scalable, highly available, multi-tenant, long-term storage for Prometheus
     - [Mimir ruler](https://grafana.com/docs/mimir/latest/references/architecture/components/ruler/) - The component that evaluates PromQL expressions defined in recording and alerting rules
   - [Grafana Loki](https://grafana.com/oss/loki/) - A horizontally-scalable, highly-available, multi-tenant log aggregation system inspired by Prometheus

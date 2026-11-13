@@ -246,6 +246,7 @@
     - Resource server - the server that hosts the protected resources
     - Client - an application or service that wants to access the resources on behalf of the resource owner
     - Authorization server - the server that issues access tokens to the client
+    - [Proof Key for Code Exchange (PKCE)](https://oauth.net/2/pkce/) - An extension that prevents authorization code injection and CSRF attacks in the Authorization Code flow, recommended for all OAuth clients — not just public clients
 - Platforms & Tools
   - [Permify](https://github.com/Permify/permify) - An open-source authorization service that helps you to create any kind of authorization system with its Golang API
   - [Azure Shared Access Signature (SAS)](https://learn.microsoft.com/en-us/azure/storage/common/storage-sas-overview) - A signed URI that points to one or more storage resources and includes a token that specifies the permissions and interval of access
@@ -349,6 +350,7 @@
     - [Syft](https://github.com/anchore/syft) - A CLI tool and Go library for generating a Software Bill of Materials (SBOM) from container images and filesystems
     - [OWASP CycloneDX format](https://cyclonedx.org) - A lightweight Software Bill of Materials (SBOM) standard designed for use in application security contexts
     - [SPDX format](https://spdx.dev/) - An open standard for communicating Software Bill of Materials (SBOM) information
+    - [Package-URL (PURL)](https://packageurl.org/) - A standard URL-based syntax to identify software packages, independent from their ecosystem or distribution channel
   - Vulnerability Scanning
     - [Grype](https://github.com/anchore/grype) - A vulnerability scanner for container images and filesystems
     - [OSV-scanner](https://google.github.io/osv-scanner/) - The official vulnerability scanner for OSV
@@ -356,6 +358,7 @@
     - [Clair](https://github.com/quay/clair) - An open-source project for the static analysis of vulnerabilities in application containers
     - 🪙 [GitLab Container Scanning](https://docs.gitlab.com/ee/user/application_security/container_scanning/) - A tool that checks your Docker images for known vulnerabilities
     - 💲 [JFrog Xray](https://jfrog.com/xray/) - An application security tool that identifies vulnerabilities and license compliance issues across the software supply chain
+    - [OWASP Dependency-Track](https://dependencytrack.org/) - The open source platform that organizations use to inventory components, find vulnerabilities, and enforce policy across the software supply chain
   - License & Dependency Analysis
     - [Feluda](https://github.com/anistark/feluda) - A blazing fast dependency graph generator for Python projects
   - Automated Dependency Updates
