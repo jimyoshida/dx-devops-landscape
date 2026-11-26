@@ -36,7 +36,7 @@ _Coverage: 70%_
 
 ### 1.3 Management of Transformation Activities
 
-_Coverage: 40%_
+_Coverage: 60%_
 
 | Skill Item | Description | Learning Items Example |
 | :--- | :--- | :--- |
@@ -50,7 +50,7 @@ _Coverage: 40%_
 
 ### 1.4 Design
 
-_Coverage: 20%_
+_Coverage: 70%_
 
 | Skill Item | Description | Learning Items Example |
 | :--- | :--- | :--- |
@@ -90,7 +90,7 @@ _Coverage: 100%_
 
 ### 2.3 Data Management
 
-_Coverage: 50%_
+_Coverage: 60%_
 
 | Skill Item | Description | Learning Items Example |
 | :--- | :--- | :--- |

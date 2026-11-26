@@ -525,6 +525,7 @@
   - [Subagents](https://code.claude.com/docs/en/sub-agents) - 特定の種類のタスクを処理する専門化された AI アシスタントで、独自のコンテキストの中でカスタムプロンプトとツールアクセスを備えて実行されます
   - [Sandboxing](https://code.claude.com/docs/en/sandboxing) - より安全で自律的なエージェント実行のためにファイルシステムとネットワークの分離を提供する機能で、OS レベルのプリミティブを使用してこれらの分離を実施し、絶え間ない権限プロンプトを削減します
   - [Auto-memory](https://code.claude.com/docs/en/memory#auto-memory) - ビルドコマンド、デバッグの知見、アーキテクチャに関するメモ、ユーザーの好みに関するノートを手動介入なしで保存することで、エージェントがセッションをまたいで自動的に知識を蓄積できるようにする機能です
+  - [Awesome Claude](https://awesomeclaude.ai/) - 開発者向けの優れた Claude AI ツール、インテグレーション、リソースを厳選したコレクションです
 - 💲 [OpenAI Codex](https://github.com/openai/codex) - ターミナルで動作する軽量なコーディングエージェントで、ローカルなコーディングアシスタントを提供します
 - 🪙 [Antigravity CLI](https://github.com/google-antigravity/antigravity-cli) - コードベースを理解し、許可を得て編集を行い、ターミナルから直接コマンドを実行する、ターミナルベースの AI コーディングエージェントです
   - [Conductor](https://github.com/gemini-cli-extensions/conductor) - 最新の AI コーディングエージェント全般に対応する、プロジェクト管理のためのエージェントプラグインです

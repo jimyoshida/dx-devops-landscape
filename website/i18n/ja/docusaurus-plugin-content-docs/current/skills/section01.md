@@ -346,7 +346,13 @@
 :::note[Relevant DSS-P Skills]
 
 - 1\. ビジネス変革 > 1\.4 デザイン > 顧客・ユーザー/ステークホルダー理解
+- 1\. ビジネス変革 > 1\.4 デザイン > 価値発見・定義
 - 1\. ビジネス変革 > 1\.4 デザイン > デジタルプロダクト設計
+- 1\. ビジネス変革 > 1\.4 デザイン > 検証（顧客・ユーザー視点）
+- 1\. ビジネス変革 > 1\.4 デザイン > デザイン制作実務
+- 1\. ビジネス変革 > 1\.4 デザイン > ファシリテーション（共創設計）
+- 1\. ビジネス変革 > 1\.4 デザイン > 体験価値ガバナンス
+- 1\. ビジネス変革 > 1\.4 デザイン > デザインプロセスマネジメント
 
 :::
 
@@ -358,6 +364,13 @@
 - [Design thinking](https://en.wikipedia.org/wiki/Design_thinking) - デザインコンセプトが開発される、認知的・戦略的・実践的なプロセスの集合です
 - [Accessibility](https://en.wikipedia.org/wiki/Accessibility) - 障害のある人のためのプロダクト、デバイス、サービス、環境の設計です
 - [Responsive web design](https://en.wikipedia.org/wiki/Responsive_web_design) - さまざまなデバイスやウィンドウ・画面サイズで Web ページが適切に表示されるようにすることを目指す、Web デザインへのアプローチです
+- [Information architecture](https://en.wikipedia.org/wiki/Information_architecture) - 共有された情報環境の構造設計であり、特にユーザビリティと見つけやすさを支えるための Web サイトやソフトウェアの組織化です
+- [Dark pattern](https://en.wikipedia.org/wiki/Dark_pattern) - 購入時に割高な保険を買わせたり、定期課金に登録させたりするなど、ユーザーを騙して行動させるために注意深く作り込まれたユーザーインターフェースです
+- デザインプロセスモデル
+  - [Double Diamond](https://en.wikipedia.org/wiki/Double_Diamond_(design_process_model)) - 2005 年に British Design Council によって広められたデザインプロセスモデルです
+  - [Design sprint](https://en.wikipedia.org/wiki/Design_sprint) - 新しいプロダクト、サービス、機能を市場に投入する際のリスクを低減することを目的として、デザイン思考を用いる、時間制約のある 5 フェーズのプロセスです
+  - [Service blueprint](https://en.wikipedia.org/wiki/Service_blueprint) - 内部の業務プロセスと顧客の行動を示しながら、サービス提供プロセスを表す応用プロセスチャートです
+  - [Design Operations (DesignOps)](https://www.nngroup.com/articles/design-operations-101/) - デザイナーが一貫性のある高品質なデザインを作成するのを支えるプロセスと施策に焦点を当てたプラクティスです
 - プロトタイピング
   - [Paper prototyping](https://en.wikipedia.org/wiki/Paper_prototyping) - ユーザー中心設計のプロセスで広く使用される手法で、開発者がユーザーの期待やニーズに合ったソフトウェアを作成するのに役立つプロセスです
   - [Website wireframe](https://en.wikipedia.org/wiki/Website_wireframe) - Web ページの骨格となる概要図です
@@ -369,11 +382,28 @@
   - [Card sorting](https://en.wikipedia.org/wiki/Card_sorting) - サイトの情報アーキテクチャの設計や評価を助けるために使用される手法です
   - [Diary studies](https://www.nngroup.com/articles/diary-studies/) - 人々が経験や活動を時間をかけて記録する調査手法です
   - [Persona](https://en.wikipedia.org/wiki/Persona_(user_experience)) - あるユーザータイプの関係性を表すために作り出された架空のキャラクターです
+  - [Contextual inquiry](https://en.wikipedia.org/wiki/Contextual_inquiry) - コンテクスチュアルデザイン方法論の一部である、ユーザー中心設計の調査手法です
+  - [Focus group](https://en.wikipedia.org/wiki/Focus_group) - 人口統計的に事前定義された少数の参加者によるグループインタビューです
+  - [Empathy map](https://en.wikipedia.org/wiki/Empathy_map) - ユーザーエクスペリエンスデザインとヒューマンコンピュータインタラクションの実践分野で広く使用される可視化ツールです
+  - [Journey Mapping](https://www.nngroup.com/articles/journey-mapping-101/) - 人がゴールを達成するためにたどるプロセスを可視化したものです
+  - [Participatory design](https://en.wikipedia.org/wiki/Participatory_design) - 成果物がニーズを満たし使いやすいものになるよう、さまざまなステークホルダーをデザインプロセスに巻き込もうとするデザインへのアプローチです
+  - [Stakeholder analysis](https://en.wikipedia.org/wiki/Stakeholder_analysis) - システムとその潜在的な変化を、影響を受ける関係者との関連において評価するプロセスです
+- ユーザビリティ評価
+  - [Usability testing](https://en.wikipedia.org/wiki/Usability_testing) - ユーザーに試してもらうことでプロダクトを評価する、ユーザー中心のインタラクションデザインで使用される技法です
+  - [Heuristic evaluation](https://en.wikipedia.org/wiki/Heuristic_evaluation) - ユーザーインターフェースデザインにおけるユーザビリティの問題を特定するのに役立つ、コンピュータソフトウェアのユーザビリティインスペクション手法です
+  - [System usability scale](https://en.wikipedia.org/wiki/System_usability_scale) - ユーザビリティの主観的評価を全体的に把握できる、シンプルな 10 項目のリッカート尺度です
+  - [Concept testing](https://en.wikipedia.org/wiki/Concept_testing) - プロダクトを市場に投入する前に、新しいプロダクトアイデアに対する消費者の受容度をアンケートを用いて評価するプロセスです
+  - [Microsoft Clarity](https://clarity.microsoft.com/) - セッションリプレイとヒートマップを通じて、ユーザーが Web サイトをどのように操作しているかを理解するのに役立つ、無料のユーザー行動分析ツールです
 - アイディエーション技法
   - [Affinity diagram](https://en.wikipedia.org/wiki/Affinity_diagram) - アイデアやデータを整理するために使用されるビジネスツールです
   - [Brainstorming](https://en.wikipedia.org/wiki/Brainstorming) - メンバーが自発的に出したアイデアのリストを集めることで、特定の問題の結論を見出そうとする、グループ創造性の技法です
   - [SCAMPER](https://en.wikipedia.org/wiki/SCAMPER) - 学生が既成概念にとらわれずに考え、ナレッジを高めるのを助ける、構造化された方法です
   - [How Might We (HMW)](https://ixdf.org/literature/topics/how-might-we) - デザイナーが問題ステートメントを再構成し、開かれたものにすることで、デザイン課題の解決に役立つ効率的で的を絞った革新的なアイディエーションセッションを可能にする、デザイン思考の手法です
+- ファシリテーション
+  - [Facilitation (organisational)](https://en.wikipedia.org/wiki/Facilitation_(organisational)) - 事前に合意された要件に従って会議を設計し運営するプロセスです
+  - [Lego Serious Play](https://en.wikipedia.org/wiki/Lego_Serious_Play) - Lego Group で開発されたファシリテーション方法論です
+  - 🪙 [Miro](https://miro.com/) - アイディエーションからローンチまでチームの足並みをそろえる、AI 駆動のビジュアルプラットフォームです
+  - [Excalidraw](https://excalidraw.com/) - 手描き風の図を簡単にスケッチできる、仮想的な協働ホワイトボードツールです
 
 ### 認知＆行動心理学
 
@@ -394,6 +424,9 @@
   - [Affordance](https://en.wikipedia.org/wiki/Affordance) - オブジェクトがどのように使用できるかを示す、そのオブジェクトの特性です
   - [Stroop effect](https://en.wikipedia.org/wiki/Stroop_effect) - タスクの反応時間における干渉を示す実例です
   - [Fitts's law](https://en.wikipedia.org/wiki/Fitts%27s_law) - 主にヒューマンコンピュータインタラクションとエルゴノミクスで使用される、人の動きの予測モデルです
+  - [Hick's law](https://en.wikipedia.org/wiki/Hick%27s_law) - 選択肢の数に応じて、人が意思決定にかかる時間を記述する法則です
+  - [Principles of grouping](https://en.wikipedia.org/wiki/Principles_of_grouping) - 人間が対象を自然に組織化されたパターンやオブジェクトとして知覚するという観察を説明するために、ゲシュタルト心理学者によって最初に提唱された心理学の原則の集合です
+  - [Laws of UX](https://lawsofux.com/) - デザイナーがユーザーインターフェースを構築する際に考慮できるベストプラクティスのコレクションです
 
 ### ビジュアルデザイン
 
@@ -431,6 +464,13 @@
 - ビジュアルデザインツール
   - 💲 [Claude Design](https://claude.ai/design) - 自然な会話と反復的な洗練を通じて、Claude と協働して洗練されたデザイン、プロトタイプ、スライド、マーケティング資料を作成できるようにする、ビジュアルデザインツールです
   - 🪙 [Figma Design](https://www.figma.com/) - チームのための、強力で協働的なデザインツールです
+  - [Penpot](https://penpot.app/) - デジタルプロダクトを大規模に構築するチームのための、オープンソースのデザインプラットフォームです
+- グラフィック・3D・映像制作ツール
+  - [Inkscape](https://inkscape.org/) - Linux、macOS、Windows のデスクトップコンピュータで動作する、プロフェッショナルなベクターグラフィックスソフトウェアです
+  - [GIMP](https://www.gimp.org/) - GNU Image Manipulation Program であり、フリーでオープンソースの画像エディタです
+  - [Krita](https://krita.org/) - プロフェッショナル向けの、フリーでオープンソースのペイントプログラムです
+  - [Blender](https://en.wikipedia.org/wiki/Blender_(software)) - 3D モデリング、アニメーション、デジタルスカルプト、視覚効果、レンダリング、コンポジット、モーショントラッキング、2D アニメーション、映像編集に使用される、フリーでオープンソースの 3D コンピュータグラフィックスソフトウェアスイートです
+  - 🪙 [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - 映像編集、カラーコレクション、視覚効果、オーディオポストプロダクションを備えたプロフェッショナル向けアプリケーションです
 - AI プロトタイピング＆アプリビルダー
   - 💲 [Figma Make](https://www.figma.com/make/) - アイデアを動作するプロトタイプ、アプリ、Web サイトへと変え、Figma のキャンバス上で直接磨き上げられる、AI 駆動のプロンプトからアプリを生成するツールです
   - 💲 [Uizard](https://uizard.io/) - テキストプロンプトからプロトタイプ、画面、テーマを生成できる、AI 駆動のデザインツールです
@@ -441,6 +481,9 @@
   - [Material Design](https://m3.material.io/) - 美しく使いやすいプロダクトを構築するための、Google のオープンソースデザインシステムです
   - [Apple HIG](https://developer.apple.com/design/human-interface-guidelines) - すべての Apple プラットフォームで一貫した見た目と動作をするアプリを作成するのに役立つ、推奨事項のセットです
   - [GNOME HIG](https://developer.gnome.org/hig/) - GNOME デスクトップ向けに高品質で一貫性があり使いやすいアプリケーションを作成するためのガイドです
+  - [Atomic Design](https://atomicdesign.bradfrost.com/) - より高品質で一貫性のある UI をこれまで以上に速く展開できるよう、デジタルデザインシステムを作成・維持するための方法論です
+  - [Design Tokens Community Group](https://www.designtokens.org/) - デザインシステムのスタイル要素を大規模に共有するために、プロダクトやデザインツールが依拠できる標準を提供する W3C コミュニティグループです
+  - [Style guide](https://en.wikipedia.org/wiki/Style_guide) - 文書の執筆、書式、デザインに関する標準の集合です
 
 ## 経済学、ゲーム理論＆ファイナンス
 

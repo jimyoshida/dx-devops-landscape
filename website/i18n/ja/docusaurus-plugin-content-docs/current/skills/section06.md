@@ -346,6 +346,7 @@
 - [AGENTS.md](https://agents.md/) - AI エージェントを定義して実行するためのオープン標準です
 - [Agent Skills](https://agentskills.io/home) - エージェントに新しい機能と専門知識を付与するためのシンプルでオープンな形式です
   - [Claude Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) - 指示、メタデータ、任意のリソースをパッケージ化することで、エージェントの機能を拡張するモジュール型の機能です
+- [Agent Plugins](https://agent-plugins.org/) - AI エージェントを拡張する再利用可能なコンポーネントのための、ポータブルなパッケージ形式です
 - [llms.txt](https://llmstxt.org/) - LLM が推論時に Web サイトを利用するのに役立つ情報を提供するため、/llms.txt ファイルの使用を標準化する提案です
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/docs/getting-started/intro) - AI アプリケーションを外部システムに接続し、データソース、ツール、ワークフローへのアクセスを可能にするためのオープンソース標準です
   - [FastMCP](https://github.com/jlowin/fastmcp) - Model Context Protocol(MCP)サーバーとクライアントを構築するための Pythonic なフレームワークです

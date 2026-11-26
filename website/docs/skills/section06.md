@@ -336,7 +336,7 @@
 
 :::note[Relevant DSS-P Skills]
 
-- 2\. Data Preparation & Utilization > 2\.1 Strategic Utilization of Data and AI > Data / AI Utilization Strategy Design
+- 2\. Data Preparation & Utilization > 2\.1 Strategic Utilization of Data and AI > Data/AI Utilization Strategy Design
 - 2\. Data Preparation & Utilization > 2\.1 Strategic Utilization of Data and AI > AI Implementation and Operation
 
 :::
@@ -346,6 +346,7 @@
 - [AGENTS.md](https://agents.md/) - An open standard for defining and running AI agents
 - [Agent Skills](https://agentskills.io/home) - A simple, open format for giving agents new capabilities and expertise
   - [Claude Agent Skills](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) - The modular capabilities that extend an agent's functionality by packaging instructions, metadata, and optional resources
+- [Agent Plugins](https://agent-plugins.org/) - A portable package format for reusable components that extend AI agents
 - [llms.txt](https://llmstxt.org/) - A proposal to standardise on using an /llms.txt file to provide information to help LLMs use a website at inference time
 - [Model Context Protocol (MCP)](https://modelcontextprotocol.io/docs/getting-started/intro) - An open-source standard for connecting AI applications to external systems, enabling them to access data sources, tools, and workflows
   - [FastMCP](https://github.com/jlowin/fastmcp) - A Pythonic framework for building Model Context Protocol (MCP) servers and clients

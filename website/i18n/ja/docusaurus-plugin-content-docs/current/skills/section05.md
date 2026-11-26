@@ -216,6 +216,7 @@
 
 - 💲 [Tableau](https://www.tableau.com/) - 問題解決のためにデータを見て、理解し、行動することを人々に助けるビジュアル分析プラットフォームです
 - 🔒 [Metabase](https://www.metabase.com/) - スタートアップの本番データベースから大規模なデータウェアハウスまで対応するように作られた、データベースのためのクエリおよび可視化レイヤーです
+- [Redash](https://redash.io/) - データソースに接続してクエリを実行し、データを可視化するダッシュボードを構築して社内で共有するためのツールです
 - 💲 [Power BI](https://www.microsoft.com/en-us/power-platform/products/power-bi/) - セルフサービスとエンタープライズのビジネスインテリジェンスのための、統合されたスケーラブルなプラットフォームです
   - [DAX](https://learn.microsoft.com/en-us/dax/) - 計算列、メジャー、カスタムテーブルを作成するために Microsoft Power BI 全体で使用されるプログラミング言語です
 - 🪙 [Looker Studio](https://cloud.google.com/looker-studio) - データをカスタマイズ可能で情報豊富なレポートやダッシュボードに変える、旧 Google Data Studio として知られるビジネスインテリジェンスおよびデータ可視化プラットフォームです
@@ -500,6 +501,7 @@
     - [mrjob](https://mrjob.readthedocs.io/en/latest/) - このフレームワーク上で動く Python プログラムを書く最も簡単な方法です
   - [Apache Spark](https://spark.apache.org/) - 大規模データ分析のための統合エンジンです
     - [PySpark](https://spark.apache.org/docs/latest/api/python/index.html) - このエンジン向けの Python API であり、Python でビッグデータ処理を行えるようにします
+    - [Spark SQL & DataFrames](https://spark.apache.org/docs/latest/sql-programming-guide.html) - 構造化データ処理のためのモジュールで、名前付きの列で構成された Dataset である DataFrame を扱う DataFrame API を提供します
   - [RAY](https://www.ray.io/) - AI や Python のワークロードを簡単にスケールできるようにする、オープンソースの統合コンピュートフレームワークです
   - [Joblib](https://joblib.readthedocs.io/en/stable/) - Python で軽量なパイプライン処理を提供する一連のツールです
 - ワークフローオーケストレーション & ETL ツール (ソフトウェア)
@@ -582,6 +584,8 @@
 - レイクハウスプラットフォーム
   - 💲 [Databricks](https://www.databricks.com/product/data-intelligence-platform) - 組織全体でデータと AI を活用できるようにするプラットフォームです
     - [Declarative Automation Bundles](https://docs.databricks.com/aws/en/dev-tools/bundles/) - データおよび AI プロジェクトにおいて、ソース管理、コードレビュー、テスト、継続的インテグレーション・デリバリー (CI/CD) といったソフトウェアエンジニアリングのベストプラクティスの採用を促進するツールであり、以前は Databricks Asset Bundles と呼ばれていました
+    - [Databricks SQL](https://www.databricks.com/product/databricks-sql) - 大規模環境でのコストを抑えるオープンなウェアハウス基盤上で、データと分析を統合するレイクハウスベースのデータウェアハウスです
+    - [Spark Declarative Pipelines on Lakeflow](https://docs.databricks.com/aws/en/dlt/) - SQL と Python でバッチおよびストリーミングのデータパイプラインを構築するための宣言型フレームワークであり、以前は Delta Live Tables と呼ばれていました
   - 💲 [Microsoft Fabric](https://www.microsoft.com/en-us/microsoft-fabric) - データ移動、データレイク、データエンジニアリング、データ統合、データサイエンス、リアルタイム分析、ビジネスインテリジェンスを含むフルサービスの機能を備えた、エンドツーエンドの分析ソリューションです
     - [Microsoft OneLake](https://learn.microsoft.com/en-us/fabric/onelake/) - 組織全体のための単一の統一された論理データレイクです
     - [Real-Time Intelligence](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/overview) - 取り込み、変換、保存、分析、可視化、時間ベースのイベントに対するリアルタイムアクションまでをエンドツーエンドでカバーするソリューションにより、動きのあるストリーミングデータからインサイトを抽出するサービスです

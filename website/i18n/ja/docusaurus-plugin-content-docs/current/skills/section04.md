@@ -276,6 +276,7 @@
 - [OWASP Security Champions](https://owasp.org/www-project-security-culture/v10/4-Security_Champions/) - 開発チーム内にセキュリティの専門知識と文化を根付かせるためのプログラムです
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) - 様々なセキュリティトピックに関する簡潔なチートシートのコレクションです
 - [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/) - 開発、デプロイ、管理のライフサイクル全体にわたって、生成 AI や大規模言語モデルアプリケーションを開発・保護するための上位 10 のリスク、脆弱性、対策のガイドです
+- [OWASP Agentic Skills Top 10](https://owasp.org/projects/agentic-skills-top-10) - AI エージェントスキルのための初の包括的なセキュリティフレームワークです
 - コーディング標準
   - [MISRA C](https://en.wikipedia.org/wiki/MISRA_C) - 安全性が重視される組み込みシステムにおける C 言語の使用に関するガイドライン群で、もともと自動車業界向けに開発されました
   - [CERT Secure Coding Standards](https://en.wikipedia.org/wiki/CERT_Secure_Coding_Standards) - Carnegie Mellon 大学の CERT が公開している C、C++、Java、Perl などの言語向けプログラミングセキュリティガイドライン集です

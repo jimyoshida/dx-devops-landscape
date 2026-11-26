@@ -525,6 +525,7 @@
   - [Subagents](https://code.claude.com/docs/en/sub-agents) - The specialized AI assistants that handle specific types of tasks, running in their own context with custom prompts and tool access
   - [Sandboxing](https://code.claude.com/docs/en/sandboxing) - A feature that provides filesystem and network isolation for safer, more autonomous agent execution, using OS-level primitives to enforce these isolations and reduce constant permission prompts
   - [Auto-memory](https://code.claude.com/docs/en/memory#auto-memory) - A feature that allows the agent to automatically accumulate knowledge across sessions by saving notes on build commands, debugging insights, architecture notes, and user preferences without manual intervention
+  - [Awesome Claude](https://awesomeclaude.ai/) - A curated collection of the best Claude AI tools, integrations, and resources for developers
 - 💲 [OpenAI Codex](https://github.com/openai/codex) - A lightweight coding agent that runs in your terminal, providing a local coding assistant
 - 🪙 [Antigravity CLI](https://github.com/google-antigravity/antigravity-cli) - A terminal-based AI coding agent that understands codebases, makes edits with permission, and executes commands directly from the terminal
   - [Conductor](https://github.com/gemini-cli-extensions/conductor) - A project management agent plugin, compatible across modern AI coding agents

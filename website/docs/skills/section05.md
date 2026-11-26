@@ -216,6 +216,7 @@
 
 - 💲 [Tableau](https://www.tableau.com/) - The visual analytics platform that helps people see, understand, and act on data to solve problems
 - 🔒 [Metabase](https://www.metabase.com/) - The querying and visualization layer for your database, made to fit startup's production DB to massive data warehouses
+- [Redash](https://redash.io/) - A tool to connect and query your data sources, build dashboards to visualize data and share them with your company
 - 💲 [Power BI](https://www.microsoft.com/en-us/power-platform/products/power-bi/) - A unified, scalable platform for self-service and enterprise business intelligence
   - [DAX](https://learn.microsoft.com/en-us/dax/) - A programming language that is used throughout Microsoft Power BI for creating calculated columns, measures, and custom tables
 - 🪙 [Looker Studio](https://cloud.google.com/looker-studio) - A business intelligence and data visualization platform, formerly known as Google Data Studio, that turns your data into customizable, informative reports and dashboards
@@ -500,6 +501,7 @@
     - [mrjob](https://mrjob.readthedocs.io/en/latest/) - The easiest route to writing Python programs that run on the framework
   - [Apache Spark](https://spark.apache.org/) - The unified engine for large-scale data analytics
     - [PySpark](https://spark.apache.org/docs/latest/api/python/index.html) - The Python API for the engine, allowing big data processing with the language
+    - [Spark SQL & DataFrames](https://spark.apache.org/docs/latest/sql-programming-guide.html) - The module for structured data processing, providing the DataFrame API where a DataFrame is a Dataset organized into named columns
   - [RAY](https://www.ray.io/) - An open-source unified compute framework that makes it easy to scale AI and Python workloads
   - [Joblib](https://joblib.readthedocs.io/en/stable/) - A set of tools to provide lightweight pipelining in Python
 - Workflow Orchestration & ETL Tools (Software)
@@ -582,6 +584,8 @@
 - Lakehouse Platforms
   - 💲 [Databricks](https://www.databricks.com/product/data-intelligence-platform) - The platform that allows your entire organization to use data and AI
     - [Declarative Automation Bundles](https://docs.databricks.com/aws/en/dev-tools/bundles/) - A tool to facilitate the adoption of software engineering best practices, including source control, code review, testing, and continuous integration and delivery (CI/CD), for data and AI projects, formerly known as Databricks Asset Bundles
+    - [Databricks SQL](https://www.databricks.com/product/databricks-sql) - The lakehouse-based data warehouse that unifies your data and analytics on an open warehouse foundation that lowers costs at scale
+    - [Spark Declarative Pipelines on Lakeflow](https://docs.databricks.com/aws/en/dlt/) - A declarative framework for building batch and streaming data pipelines in SQL and Python, formerly known as Delta Live Tables
   - 💲 [Microsoft Fabric](https://www.microsoft.com/en-us/microsoft-fabric) - An end-to-end analytics solution with full-service capabilities including data movement, data lakes, data engineering, data integration, data science, real-time analytics, and business intelligence
     - [Microsoft OneLake](https://learn.microsoft.com/en-us/fabric/onelake/) - A single, unified, logical data lake for your whole organization
     - [Real-Time Intelligence](https://learn.microsoft.com/en-us/fabric/real-time-intelligence/overview) - A service that extracts insights from streaming data in motion with end-to-end solutions for ingestion, transformation, storage, analytics, visualization, and real-time actions on time-based events

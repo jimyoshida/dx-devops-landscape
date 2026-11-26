@@ -276,6 +276,7 @@
 - [OWASP Security Champions](https://owasp.org/www-project-security-culture/v10/4-Security_Champions/) - A program to embed security expertise and culture within development teams
 - [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) - A collection of concise cheat sheets on various security topics
 - [OWASP LLM Top 10](https://genai.owasp.org/llm-top-10/) - A guide to the top 10 risks, vulnerabilities, and mitigations for developing and securing generative AI and large language model applications across the development, deployment, and management lifecycle
+- [OWASP Agentic Skills Top 10](https://owasp.org/projects/agentic-skills-top-10) - The first comprehensive security framework for AI agent skills
 - Coding Standards
   - [MISRA C](https://en.wikipedia.org/wiki/MISRA_C) - A set of guidelines for the use of the C programming language in safety-critical embedded systems, originally developed for the automotive industry
   - [CERT Secure Coding Standards](https://en.wikipedia.org/wiki/CERT_Secure_Coding_Standards) - A collection of programming security guidelines for C, C++, Java, Perl, and other languages published by Carnegie Mellon's CERT

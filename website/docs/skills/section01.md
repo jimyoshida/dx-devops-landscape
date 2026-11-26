@@ -306,7 +306,7 @@
 :::note[Relevant DSS-P Skills]
 
 - 2\. Data Preparation & Utilization > 2\.1 Strategic Utilization of Data and AI > Understanding and Utilization of Data and AI
-- 2\. Data Preparation & Utilization > 2\.1 Strategic Utilization of Data and AI > Data / AI Utilization Strategy Design
+- 2\. Data Preparation & Utilization > 2\.1 Strategic Utilization of Data and AI > Data/AI Utilization Strategy Design
 
 :::
 
@@ -346,7 +346,13 @@
 :::note[Relevant DSS-P Skills]
 
 - 1\. Business Transformation > 1\.4 Design > Customer / User / Stakeholder Understanding
+- 1\. Business Transformation > 1\.4 Design > Value Discovery and Definition
 - 1\. Business Transformation > 1\.4 Design > Digital Product Design
+- 1\. Business Transformation > 1\.4 Design > Verification (Customer / User Perspective)
+- 1\. Business Transformation > 1\.4 Design > Design Production Practice
+- 1\. Business Transformation > 1\.4 Design > Facilitation (Co-creation Design)
+- 1\. Business Transformation > 1\.4 Design > Experience Value Governance
+- 1\. Business Transformation > 1\.4 Design > Design Process Management
 
 :::
 
@@ -358,6 +364,13 @@
 - [Design thinking](https://en.wikipedia.org/wiki/Design_thinking) - The set of cognitive, strategic and practical processes by which design concepts are developed
 - [Accessibility](https://en.wikipedia.org/wiki/Accessibility) - The design of products, devices, services, or environments for people with disabilities
 - [Responsive web design](https://en.wikipedia.org/wiki/Responsive_web_design) - An approach to web design that aims to make web pages render well on a variety of devices and window or screen sizes
+- [Information architecture](https://en.wikipedia.org/wiki/Information_architecture) - The structural design of shared information environments, in particular the organisation of websites and software to support usability and findability
+- [Dark pattern](https://en.wikipedia.org/wiki/Dark_pattern) - A user interface that has been carefully crafted to trick users into doing things, such as buying overpriced insurance with their purchase or signing up for recurring bills
+- Design Process Models
+  - [Double Diamond](https://en.wikipedia.org/wiki/Double_Diamond_(design_process_model)) - A design process model popularized by the British Design Council in 2005
+  - [Design sprint](https://en.wikipedia.org/wiki/Design_sprint) - A time-constrained, five-phase process that uses design thinking with the aim of reducing the risk when bringing a new product, service or a feature to the market
+  - [Service blueprint](https://en.wikipedia.org/wiki/Service_blueprint) - An applied process chart which shows the service delivery process showcasing the internal operational processes and customers' actions
+  - [Design Operations (DesignOps)](https://www.nngroup.com/articles/design-operations-101/) - The practice that focuses on processes and measures that support designers in creating consistent, quality designs
 - Prototyping
   - [Paper prototyping](https://en.wikipedia.org/wiki/Paper_prototyping) - A widely used method in the user-centered design process, a process that helps developers to create software that meets the user's expectations and needs
   - [Website wireframe](https://en.wikipedia.org/wiki/Website_wireframe) - A skeletal outline of a webpage
@@ -369,11 +382,28 @@
   - [Card sorting](https://en.wikipedia.org/wiki/Card_sorting) - A method used to help design or evaluate the information architecture of a site
   - [Diary studies](https://www.nngroup.com/articles/diary-studies/) - A research method in which people record their experiences and activities over time
   - [Persona](https://en.wikipedia.org/wiki/Persona_(user_experience)) - A fictional character created to represent a user type relationship
+  - [Contextual inquiry](https://en.wikipedia.org/wiki/Contextual_inquiry) - A user-centered design research method, part of the contextual design methodology
+  - [Focus group](https://en.wikipedia.org/wiki/Focus_group) - A group interview involving a small number of demographically predefined participants
+  - [Empathy map](https://en.wikipedia.org/wiki/Empathy_map) - A widely used visualization tool within the field of user experience design and human–computer interaction practice
+  - [Journey Mapping](https://www.nngroup.com/articles/journey-mapping-101/) - A visualization of the process that a person goes through in order to accomplish a goal
+  - [Participatory design](https://en.wikipedia.org/wiki/Participatory_design) - An approach to design that attempts to involve a variety of stakeholders in the design process to help ensure the result meets their needs and is usable
+  - [Stakeholder analysis](https://en.wikipedia.org/wiki/Stakeholder_analysis) - A process of assessing a system and its potential changes in relation to the parties who are affected by it
+- Usability Evaluation
+  - [Usability testing](https://en.wikipedia.org/wiki/Usability_testing) - A technique used in user-centered interaction design to evaluate a product by testing it on users
+  - [Heuristic evaluation](https://en.wikipedia.org/wiki/Heuristic_evaluation) - A usability inspection method for computer software that helps to identify usability problems in the user interface design
+  - [System usability scale](https://en.wikipedia.org/wiki/System_usability_scale) - A simple, ten-item attitude Likert scale giving a global view of subjective assessments of usability
+  - [Concept testing](https://en.wikipedia.org/wiki/Concept_testing) - The process of using surveys to evaluate consumer acceptance of a new product idea prior to the introduction of a product to the market
+  - 🪙 [Microsoft Clarity](https://clarity.microsoft.com/) - A free user behavior analytics tool that helps you understand how users are interacting with your website through session replays and heatmaps
 - Ideation Techniques
   - [Affinity diagram](https://en.wikipedia.org/wiki/Affinity_diagram) - A business tool used to organize ideas and data
   - [Brainstorming](https://en.wikipedia.org/wiki/Brainstorming) - A group creativity technique by which efforts are made to find a conclusion for a specific problem by gathering a list of ideas spontaneously contributed by its members
   - [SCAMPER](https://en.wikipedia.org/wiki/SCAMPER) - A structured way of assisting students to think out of the box and enhance their knowledge
   - [How Might We (HMW)](https://ixdf.org/literature/topics/how-might-we) - A design thinking method that allows designers to reframe and open up their problem statements for efficient, targeted and innovative ideation sessions to help solve design challenges
+- Facilitation
+  - [Facilitation (organisational)](https://en.wikipedia.org/wiki/Facilitation_(organisational)) - The process of designing and running a meeting according to a previously agreed set of requirements
+  - [Lego Serious Play](https://en.wikipedia.org/wiki/Lego_Serious_Play) - A facilitation methodology developed at the Lego Group
+  - 🪙 [Miro](https://miro.com/) - An AI-powered visual platform that aligns teams from ideation to launch
+  - [Excalidraw](https://excalidraw.com/) - A virtual collaborative whiteboard tool that lets you easily sketch diagrams that have a hand-drawn feel to them
 
 ### Cognitive & Behavioral Psychology
 
@@ -394,6 +424,9 @@
   - [Affordance](https://en.wikipedia.org/wiki/Affordance) - A property of an object that indicates how it can be used
   - [Stroop effect](https://en.wikipedia.org/wiki/Stroop_effect) - A demonstration of interference in the reaction time of a task
   - [Fitts's law](https://en.wikipedia.org/wiki/Fitts%27s_law) - A predictive model of human movement primarily used in human–computer interaction and ergonomics
+  - [Hick's law](https://en.wikipedia.org/wiki/Hick%27s_law) - A law that describes the time it takes for a person to make a decision as a result of the possible choices
+  - [Principles of grouping](https://en.wikipedia.org/wiki/Principles_of_grouping) - A set of principles in psychology, first proposed by Gestalt psychologists to account for the observation that humans naturally perceive objects as organized patterns and objects
+  - [Laws of UX](https://lawsofux.com/) - A collection of best practices that designers can consider when building user interfaces
 
 ### Visual Design
 
@@ -431,6 +464,13 @@
 - Visual Design Tools
   - 💲 [Claude Design](https://claude.ai/design) - A visual design tool that lets users collaborate with Claude to create polished designs, prototypes, slides, and marketing materials through natural conversation and iterative refinement
   - 🪙 [Figma Design](https://www.figma.com/) - A powerful, collaborative design tool for teams
+  - 🪙 [Penpot](https://penpot.app/) - The open-source design platform for teams building digital products at scale
+- Graphics, 3D & Video Production Tools
+  - [Inkscape](https://inkscape.org/) - A professional vector graphics software which runs on Linux, macOS and Windows desktop computers
+  - [GIMP](https://www.gimp.org/) - The GNU Image Manipulation Program, a free and open source image editor
+  - [Krita](https://krita.org/) - A professional free and open source painting program
+  - [Blender](https://en.wikipedia.org/wiki/Blender_(software)) - A free and open-source 3D computer graphics software suite used for 3D modeling, animation, digital sculpting, visual effects, rendering, compositing, motion tracking, 2D animation and video editing
+  - 🪙 [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - A professional video editing, color correction, visual effects and audio post production application
 - AI Prototyping & App Builders
   - 💲 [Figma Make](https://www.figma.com/make/) - An AI-powered prompt-to-app tool that turns ideas into working prototypes, apps, and websites that can be polished directly on the Figma canvas
   - 💲 [Uizard](https://uizard.io/) - An AI-powered design tool that lets you generate prototypes, screens, and themes from text prompts
@@ -441,6 +481,9 @@
   - [Material Design](https://m3.material.io/) - Google's open-source design system for building beautiful, usable products
   - [Apple HIG](https://developer.apple.com/design/human-interface-guidelines) - A set of recommendations to help you create apps that look and behave consistently across all Apple platforms
   - [GNOME HIG](https://developer.gnome.org/hig/) - A guide for creating high-quality, consistent, and usable applications for the GNOME desktop
+  - [Atomic Design](https://atomicdesign.bradfrost.com/) - A methodology to create and maintain digital design systems, allowing your team to roll out higher quality, more consistent UIs faster than ever before
+  - [Design Tokens Community Group](https://www.designtokens.org/) - A W3C community group that provides standards upon which products and design tools can rely for sharing stylistic pieces of a design system at scale
+  - [Style guide](https://en.wikipedia.org/wiki/Style_guide) - A set of standards for the writing, formatting, and design of documents
 
 ## Economics, Game Theory & Finance
 
