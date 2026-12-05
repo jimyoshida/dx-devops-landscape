@@ -309,6 +309,7 @@
   - [MariaDB community Server](https://mariadb.com/products/community-server/) - MySQL からコミュニティによってフォークされたオープンソースのリレーショナルデータベースです
 - 分散 SQL
   - [TiDB](https://www.pingcap.com/tidb/) - トランザクション処理と分析処理を組み合わせたハイブリッドワークロード (HTAP) をサポートするオープンソースの分散 SQL データベースです
+  - [Vitess](https://vitess.io/) - 組み込みのシャーディングにより、アプリケーションにシャーディングロジックを追加することなくデータベースを拡張できる、スケーラブルで信頼性の高い MySQL 互換のクラウドネイティブデータベースです
 - 組み込み / インプロセス
   - [SQLite](https://www.sqlite.org/index.html) - 小型で高速、自己完結型、高信頼性、フル機能のデータベースエンジンを実装した C 言語ライブラリです
     - [Write-Ahead Logging](https://www.sqlite.org/wal.html) - アトミックなコミットとロールバックを実現する、デフォルトのロールバックジャーナルに代わる方式で、読み取りと書き込みを並行して進められます
@@ -357,6 +358,7 @@
   - [sqlpackage](https://learn.microsoft.com/en-us/sql/tools/sqlpackage/sqlpackage) - いくつかのデータベース開発タスクを自動化するコマンドラインユーティリティです
   - [DAC (Data-tier Applications)](https://learn.microsoft.com/en-us/sql/relational-databases/data-tier-applications/data-tier-applications) - ユーザーのデータベースに関連するすべての SQL Server オブジェクトを定義する論理的なデータベース管理概念です
   - [pgroll](https://pgroll.com/) - PostgreSQL 向けのゼロダウンタイムで可逆的なスキーママイグレーションツールです
+  - [SchemaHero](https://schemahero.io/) - スキーマ定義をあらゆる環境に適用可能なマイグレーションスクリプトに変換する、CLI ユーティリティと Kubernetes Operator の両方として実装されたオープンソースのデータベーススキーママイグレーションツールです
 - モニタリング & 分析
   - [pgBadger](https://pgbadger.darold.net/) - 速度を重視して構築された、詳細なレポートとプロフェッショナルな描画を備えた PostgreSQL のログアナライザーです
 - パフォーマンスベンチマーク
@@ -380,6 +382,7 @@
   - 🪙 [Cloud Firestore](https://firebase.google.com/docs/firestore) - Apple、Android、Web アプリからネイティブ SDK 経由で直接アクセスできるクラウドホスト型の NoSQL データベースです
 - キーバリューストア
   - [etcd](https://etcd.io/) - 分散システムにとって最も重要なデータのための、分散型で信頼性の高いキーバリューストアです
+  - [TiKV](https://tikv.org/) - Raw API と ACID 準拠のトランザクション API の両方のキーバリュー API を提供する、高いスケーラビリティと低レイテンシを備えた使いやすいキーバリューデータベースです
   - 🔒 [Redis](https://redis.io/) - キャッシュ、ベクトルデータベース、ドキュメントデータベース、ストリーミングエンジンとして何百万人もの開発者に使われているインメモリデータストアです
   - 🔒 [Dragonfly](https://www.dragonflydb.io/) - Redis のドロップイン代替品です
 - グラフデータベース

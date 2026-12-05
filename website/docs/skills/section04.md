@@ -360,6 +360,7 @@
     - 🪙 [GitLab Container Scanning](https://docs.gitlab.com/ee/user/application_security/container_scanning/) - A tool that checks your Docker images for known vulnerabilities
     - 💲 [JFrog Xray](https://jfrog.com/xray/) - An application security tool that identifies vulnerabilities and license compliance issues across the software supply chain
     - [OWASP Dependency-Track](https://dependencytrack.org/) - The open source platform that organizations use to inventory components, find vulnerabilities, and enforce policy across the software supply chain
+    - [Ortelius](https://ortelius.io/) - An open source software supply chain vulnerability management platform that connects the software inventory in your SBOMs with Helm and deployment metadata to show where vulnerable packages are running
   - License & Dependency Analysis
     - [Feluda](https://github.com/anistark/feluda) - A blazing fast dependency graph generator for Python projects
   - Automated Dependency Updates
@@ -396,6 +397,7 @@
   - 💲 [Amazon Inspector](https://aws.amazon.com/inspector/) - An automated security assessment service that helps improve the security and compliance of applications deployed on AWS
   - [Falco](https://falco.org/) - The cloud-native runtime security project
   - [Tracee](https://aquasecurity.github.io/tracee/latest/) - A powerful runtime security and forensics tool for Linux
+  - [KubeArmor](https://kubearmor.io/) - A cloud native runtime security enforcement engine that helps with workload hardening and sandboxing by leveraging eBPF and Linux Security Modules
 
 ### Security Operations & Monitoring (SecOps)
 

@@ -360,6 +360,7 @@
     - 🪙 [GitLab Container Scanning](https://docs.gitlab.com/ee/user/application_security/container_scanning/) - Docker イメージ内の既知の脆弱性をチェックするツールです
     - 💲 [JFrog Xray](https://jfrog.com/xray/) - ソフトウェアサプライチェーン全体にわたって脆弱性とライセンスコンプライアンスの問題を特定するアプリケーションセキュリティツールです
     - [OWASP Dependency-Track](https://dependencytrack.org/) - ソフトウェアサプライチェーン全体にわたってコンポーネントのインベントリ作成、脆弱性の発見、ポリシーの適用を行うために組織が利用するオープンソースプラットフォームです
+    - [Ortelius](https://ortelius.io/) - SBOM 内のソフトウェアインベントリを Helm やデプロイメントのメタデータと結び付け、脆弱なパッケージがどこで稼働しているかを示す、オープンソースのソフトウェアサプライチェーン脆弱性管理プラットフォームです
   - ライセンスと依存関係の分析
     - [Feluda](https://github.com/anistark/feluda) - Python プロジェクト向けの非常に高速な依存関係グラフ生成ツールです
   - 依存関係の自動更新
@@ -396,6 +397,7 @@
   - 💲 [Amazon Inspector](https://aws.amazon.com/inspector/) - AWS にデプロイされたアプリケーションのセキュリティとコンプライアンスの向上を支援する自動セキュリティ評価サービスです
   - [Falco](https://falco.org/) - クラウドネイティブランタイムセキュリティプロジェクトです
   - [Tracee](https://aquasecurity.github.io/tracee/latest/) - Linux 向けの強力なランタイムセキュリティ・フォレンジックツールです
+  - [KubeArmor](https://kubearmor.io/) - eBPF と Linux Security Modules を活用してワークロードの堅牢化とサンドボックス化を支援する、クラウドネイティブなランタイムセキュリティ強制エンジンです
 
 ### セキュリティ運用と監視 (SecOps)
 

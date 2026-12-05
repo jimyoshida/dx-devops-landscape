@@ -309,6 +309,7 @@
   - [MariaDB community Server](https://mariadb.com/products/community-server/) - The open source relational database that is a community-developed fork of MySQL
 - Distributed SQL
   - [TiDB](https://www.pingcap.com/tidb/) - An open-source distributed SQL database that supports Hybrid Transactional and Analytical Processing (HTAP) workloads
+  - [Vitess](https://vitess.io/) - A scalable, reliable, MySQL-compatible, cloud-native database whose built-in sharding lets you grow your database without adding sharding logic to your application
 - Embedded / In-Process
   - [SQLite](https://www.sqlite.org/index.html) - A C-language library that implements a small, fast, self-contained, high-reliability, and full-featured database engine
     - [Write-Ahead Logging](https://www.sqlite.org/wal.html) - An alternative to the default rollback journal for implementing atomic commit and rollback, letting readers and writers proceed concurrently
@@ -357,6 +358,7 @@
   - [sqlpackage](https://learn.microsoft.com/en-us/sql/tools/sqlpackage/sqlpackage) - A command-line utility that automates several database development tasks
   - [DAC (Data-tier Applications)](https://learn.microsoft.com/en-us/sql/relational-databases/data-tier-applications/data-tier-applications) - A logical database management concept that defines all of the SQL Server objects associated with a user's database
   - [pgroll](https://pgroll.com/) - A zero-downtime, reversible, schema migration tool for PostgreSQL
+  - [SchemaHero](https://schemahero.io/) - An open-source database schema migration tool that converts a schema definition into migration scripts that can be applied in any environment, written as both a CLI utility and a Kubernetes Operator
 - Monitoring & Analysis
   - [pgBadger](https://pgbadger.darold.net/) - A PostgreSQL log analyzer built for speed with fully detailed reports and professional rendering
 - Performance Benchmarks
@@ -380,6 +382,7 @@
   - 🪙 [Cloud Firestore](https://firebase.google.com/docs/firestore) - A cloud-hosted, NoSQL database that your Apple, Android, and web apps can access directly via native SDKs
 - Key-value Stores
   - [etcd](https://etcd.io/) - A distributed, reliable key-value store for the most critical data of a distributed system
+  - [TiKV](https://tikv.org/) - A highly scalable, low latency, and easy to use key-value database that provides both raw and ACID-compliant transactional key-value API
   - 🔒 [Redis](https://redis.io/) - An in-memory data store used by millions of developers as a cache, vector database, document database, streaming engine
   - 🔒 [Dragonfly](https://www.dragonflydb.io/) - A drop-in Redis replacement
 - Graph Databases

@@ -73,6 +73,8 @@
   - [Blue-Green Deployment](https://martinfowler.com/bliki/BlueGreenDeployment.html) - Blue と Green と呼ばれる 2 つの同一の本番環境を稼働させることで、ダウンタイムとリスクを削減するテクニックです
   - [Canary Release](https://martinfowler.com/bliki/CanaryRelease.html) - 変更を全インフラストラクチャに展開する前に、少数のユーザーサブセットに徐々に展開することで、本番環境に新しいソフトウェアバージョンを導入するリスクを削減するテクニックです
   - [Everything as code](https://docs.aws.amazon.com/wellarchitected/latest/devops-guidance/everything-as-code.html) - ネットワークインフラストラクチャ、ドキュメント、構成を含む開発ライフサイクルのあらゆる側面の保守性とスケーラビリティを向上させるために、バージョン管理、テスト、デプロイメントと同じ原則を適用しようとするソフトウェア開発プラクティスです
+- 内部開発者ポータル
+  - [Backstage](https://backstage.io/) - 一元化されたソフトウェアカタログを基盤とする、開発者ポータルを構築するためのオープンソースフレームワークです
 
 ## オープンエコシステム
 

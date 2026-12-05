@@ -267,6 +267,10 @@
     - [LLaVA](https://llava-vl.github.io/) - A novel end-to-end trained large multimodal model that combines a vision encoder and Vicuna for general-purpose visual and language understanding, achieving impressive chat capabilities mimicking spirits of the multimodal GPT-4 and setting a new state-of-the-art accuracy on Science QA
   - [Diffusion model](https://en.wikipedia.org/wiki/Diffusion_model) - A class of latent variable generative models in machine learning that learn to generate new data by reversing a gradual noising process
   - [Multimodal learning](https://en.wikipedia.org/wiki/Multimodal_learning) - A deep learning approach that combines and processes diverse data types such as text, audio, images, or video for a more holistic understanding of complex information
+- Learning Resources & Cookbooks
+  - [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) - A collection of notebooks, code, and guides showcasing effective ways to build with Claude
+  - [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) - A 21-lesson course from Microsoft teaching everything needed to start building generative AI applications
+  - [Generative AI on Google Cloud](https://github.com/GoogleCloudPlatform/generative-ai) - A repository of notebooks, code samples, and sample apps demonstrating how to use, develop, and manage generative AI workflows with the Gemini platform
 
 ### Model Providers & AI Gateways
 
@@ -305,6 +309,7 @@
 ### Prompt Engineering
 
 - [Prompt Engineering Guide](https://www.promptingguide.ai/) - A comprehensive resource for learning and applying prompt engineering techniques to effectively utilize large language models and build AI agents
+- [Anthropic's Prompt Engineering Interactive Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) - A step-by-step course providing a comprehensive understanding of how to engineer optimal prompts within Claude
 - [CRAFT framework](https://www.geeky-gadgets.com/ai-prompt-writing/) - A structured method for crafting clear and precise AI prompts by defining context, role, action, format, and tone
 
 ### Retrieval-Augmented Generation (RAG)
@@ -340,6 +345,10 @@
 - 2\. Data Preparation & Utilization > 2\.1 Strategic Utilization of Data and AI > AI Implementation and Operation
 
 :::
+
+- Learning Resources
+  - [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - An 18-lesson course from Microsoft teaching everything needed to start building AI agents
+  - [Hugging Face Agents Course](https://huggingface.co/learn/agents-course) - A free four-unit course taking learners from the basics of AI agents to a final assignment with a benchmark
 
 ### Agent Standards & Protocols
 
@@ -422,6 +431,7 @@
 - Pre-built Agents & Collections
   - [Hermes Agent](https://github.com/nousresearch/hermes-agent) - A self-improving AI agent with a built-in learning loop that creates skills from experience, improves them during use, maintains persistent memory, and builds a deepening model of users across sessions
   - [agency-agents](https://github.com/msitarzewski/agency-agents) - A growing collection of meticulously crafted AI agent personalities designed to act as specialized experts with unique voices, proven workflows, and measurable deliverables
+  - [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - A free, open-source collection of over 100 AI agents, agent skills, and RAG applications built to work across proprietary and open-source models
 - Search & Data Extraction
   - 🪙 [Firecrawl](https://www.firecrawl.dev/) - An API service that takes a URL, crawls it, and converts it into clean markdown or structured data
   - 🪙 [Tavily Search](https://tavily.com/) - A search engine optimized for LLMs, aimed at efficient, quick and persistent search results

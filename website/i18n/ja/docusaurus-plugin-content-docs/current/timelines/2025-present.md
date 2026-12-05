@@ -78,6 +78,8 @@ sidebar_position: 7
 
 🖥️ Cursor 2.0 は 2025 年 10 月 29 日にリリースされ、「Composer」を導入しました。これは、複数エージェントによるワークフローの統率と、コードベース全体にわたる高速なコード生成に最適化された AI ネイティブのコーディングインターフェースです。
 
+☁️ 2025 年 11 月 11 日、Kubernetes SIG Network と Security Response Committee は Ingress NGINX の廃止を発表しました。ベストエフォートのメンテナンスは 2026 年 3 月まで継続され、Ingress のモダンな後継である Gateway API への移行が推奨されました。
+
 ☁️ 2025 年 11 月 14 日、AWS Lambda は Rust によるサーバーレスアプリケーションの構築のサポートを追加しました。
 
 🧠 Google は 2025 年 11 月 18 日に Gemini 3 を正式に公開しました。強化された推論、マルチモーダルな理解、エージェント機能を Gemini アプリ、AI Search、Google AI Studio、Vertex AI などにもたらした大型のリリースです。
@@ -109,6 +111,8 @@ sidebar_position: 7
 🧠 2026 年 2 月 17 日、Figma は Anthropic と提携して Code to Canvas を発表しました。これは、Claude Code のような AI ツールが生成したコードを、完全に編集可能なネイティブの Figma レイヤー、コンポーネント、オートレイアウトのグループへ変換する機能です。
 
 🖥️ GitHub Copilot CLI は、利用者からのフィードバックに基づいて数百の改善が重ねられた 5 か月の公開プレビューを経て、2026 年 2 月 25 日にすべての Copilot 契約者に向けて一般提供となりました。
+
+☁️ Gateway API v1.5 は 2026 年 2 月 27 日に、プロジェクト史上最大のリリースとして公開され、ListenerSet、TLSRoute、HTTPRoute の CORS フィルター、クライアント証明書の検証、ReferenceGrant が Standard チャンネルに移行しました。
 
 🧠 Visual Studio Code の 2026 年 2 月のリリース (v1.110) は、「Agent Plugins」、実験的な「Agentic Browser Tools」、そして GitHub Copilot のエージェントが異なるセッションをまたいでメモリを共有できる機能を導入しました。
 

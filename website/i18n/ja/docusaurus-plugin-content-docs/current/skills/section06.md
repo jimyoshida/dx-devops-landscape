@@ -267,6 +267,10 @@
     - [LLaVA](https://llava-vl.github.io/) - ビジョンエンコーダと Vicuna を組み合わせ、汎用的な視覚・言語理解のためにエンドツーエンドで学習された新しい大規模マルチモーダルモデルで、マルチモーダル GPT-4 を彷彿とさせる優れたチャット能力を備え、Science QA で最先端の精度を達成しています
   - [Diffusion model](https://en.wikipedia.org/wiki/Diffusion_model) - 段階的なノイズプロセスを逆にして新しいデータを生成することを学習する機械学習の潜在変数生成モデルのクラスです
   - [Multimodal learning](https://en.wikipedia.org/wiki/Multimodal_learning) - テキスト、オーディオ、画像、またはビデオなどの多様なデータタイプを組み合わせて処理し、複雑な情報のより全体的な理解を実現する深層学習アプローチです
+- 学習リソースとクックブック
+  - [Claude Cookbooks](https://github.com/anthropics/claude-cookbooks) - Claude を活用した効果的な開発手法を紹介するノートブック、コード、ガイドのコレクションです
+  - [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) - 生成 AI アプリケーションの構築を始めるために必要な知識を網羅した、Microsoft による 21 レッスンのコースです
+  - [Generative AI on Google Cloud](https://github.com/GoogleCloudPlatform/generative-ai) - Gemini プラットフォームを用いて生成 AI ワークフローを利用・開発・管理する方法を示すノートブック、コードサンプル、サンプルアプリのリポジトリです
 
 ### モデルプロバイダーと AI ゲートウェイ
 
@@ -305,6 +309,7 @@
 ### プロンプトエンジニアリング
 
 - [Prompt Engineering Guide](https://www.promptingguide.ai/) - 大規模言語モデルを効果的に利用し、AI エージェントを構築するためのプロンプトエンジニアリング技法の学習と適用のための包括的なリソースです
+- [Anthropic's Prompt Engineering Interactive Tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) - Claude で最適なプロンプトを設計する方法を体系的に理解できるステップバイステップのコースです
 - [CRAFT framework](https://www.geeky-gadgets.com/ai-prompt-writing/) - コンテキスト、役割、アクション、形式、トーンを定義することで、明確で正確な AI プロンプトを作成するための構造化された方法です
 
 ### 検索拡張生成 (RAG)
@@ -340,6 +345,10 @@
 - 2\. データ整備・活用 > 2\.1 データ・AIの戦略的活用 > AI実装・運用
 
 :::
+
+- 学習リソース
+  - [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - AI エージェントの構築を始めるために必要な知識を網羅した、Microsoft による 18 レッスンのコースです
+  - [Hugging Face Agents Course](https://huggingface.co/learn/agents-course) - AI エージェントの基礎からベンチマークを用いた最終課題までを 4 つのユニットで学べる無料コースです
 
 ### エージェントの標準とプロトコル
 
@@ -422,6 +431,7 @@
 - 事前構築済みエージェント & コレクション
   - [Hermes Agent](https://github.com/nousresearch/hermes-agent) - 経験からスキルを作成して使用中に改善し、永続的なメモリを保持し、セッションを重ねるごとにユーザーへの理解を深める学習ループを組み込んだ、自己改善型の AI エージェントです
   - [agency-agents](https://github.com/msitarzewski/agency-agents) - 独自の語り口、実証済みのワークフロー、測定可能な成果物を備え、専門家として振る舞うよう緻密に作り込まれた AI エージェントのペルソナを集めた、成長を続けるコレクションです
+  - [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - プロプライエタリモデルおよびオープンソースモデル全体で動作するよう構築された、100 以上の AI エージェント、エージェントスキル、RAG アプリケーションを収めた無料のオープンソースコレクションです
 - 検索とデータ抽出
   - 🪙 [Firecrawl](https://www.firecrawl.dev/) - URL を受け取ってクロールし、クリーンな Markdown または構造化データに変換する API サービスです
   - 🪙 [Tavily Search](https://tavily.com/) - LLM 向けに最適化された検索エンジンで、効率的かつ迅速で永続的な検索結果の提供を目指しています

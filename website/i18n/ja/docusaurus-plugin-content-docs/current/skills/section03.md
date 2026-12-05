@@ -149,6 +149,7 @@
   - [podman build](https://docs.podman.io/en/latest/markdown/podman-build.1.html) - Containerfile または Dockerfile の指示を解釈し、内部処理に Buildah を活用して OCI 互換のコンテナイメージを構築するコマンドです
   - [Kaniko](https://github.com/GoogleContainerTools/kaniko) - コンテナまたは Kubernetes クラスター内で、Dockerfile からコンテナイメージを構築するツールです
   - [Cloud Native Buildpacks](https://buildpacks.io/) - Dockerfile を使わずに、アプリケーションのソースコードをあらゆるクラウドで実行できるイメージに変換するツールです
+  - [ko](https://ko.build/) - Go アプリケーション向けのシンプルで高速なコンテナイメージビルダーです
 - イメージ検査 & 管理ツール
   - [skopeo](https://github.com/containers/skopeo) - コンテナイメージとイメージリポジトリに対してさまざまな操作を実行するコマンドラインユーティリティです
   - [dive](https://github.com/wagoodman/dive) - Docker イメージとレイヤーの内容を調べ、Docker/OCI イメージのサイズを縮小する方法を見つけるためのツールです
@@ -266,6 +267,8 @@
   - 🔒 [Hashicorp Consul](https://www.consul.io/) - あらゆるランタイムプラットフォームおよびパブリック/プライベートクラウドにわたってサービスを接続・保護する、サービスネットワーキングソリューションです
 - エッジプロキシ & Ingress
   - [Envoy Proxy](https://www.envoyproxy.io/) - オープンソースのエッジ・サービスプロキシです
+    - [xDS REST and gRPC protocol](https://www.envoyproxy.io/docs/envoy/latest/api-docs/xds_protocol) - Envoy が 1 つ以上の管理サーバーに問い合わせて各種の動的リソースを検出するための、ディスカバリーサービス群とそれに対応する API です
+    - [Envoy Gateway](https://gateway.envoyproxy.io/) - Kubernetes Gateway API を実装・拡張する、スタンドアロンまたは Kubernetes ベースの API ゲートウェイです
   - [Traefik proxy](https://traefik.io/traefik/) - 主要なモダンオープンソースのリバースプロキシ兼 Ingress コントローラーです
   - [Contour](https://projectcontour.io/) - Envoy のエッジ・サービスプロキシのコントロールプレーンを提供する、Kubernetes 向けの高性能な Ingress コントローラーです
 - CNI プラグイン
@@ -279,6 +282,7 @@
 - [Kustomize](https://kustomize.io/) - kustomization ファイルを通じて Kubernetes オブジェクトをカスタマイズするスタンドアロンツールです
 - [Artifact Hub](https://artifacthub.io/) - クラウドネイティブなパッケージと構成の検索、インストール、公開を容易にするために設計された、ウェブベースのアプリケーションです
 - [Skaffold](https://skaffold.dev/) - コンテナベースアプリケーションの継続的な開発を容易にするコマンドラインツールです
+- [Carvel](https://carvel.dev/) - アプリケーションのビルド、設定、Kubernetes へのデプロイを支援する、信頼性が高く単一目的で組み合わせ可能なツール群です
 
 ### オペレーター & クラスター拡張
 
@@ -291,11 +295,13 @@
   - [Rook](https://rook.io/) - Kubernetes 向けのオープンソースのクラウドネイティブストレージオーケストレーターです
 - オペレーター & コントローラー開発
   - [Kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) - カスタムリソース定義 (CRD) を使って Kubernetes API を構築するためのフレームワークです
+  - [Operator Framework](https://operatorframework.io/) - Operator と呼ばれる Kubernetes ネイティブアプリケーションを、効果的かつ自動化されたスケーラブルな方法で管理するためのオープンソースツールキットです
 - クラウドリソース管理
   - [Crossplane](https://crossplane.io/) - ユーザーがコントロールプレーンを使って独自の API やサービスを構築できるようにする、プラットフォームエンジニアリング向けのクラウドネイティブフレームワークで、Kubernetes を拡張してあらゆる場所のあらゆるリソースを管理できるようにします
 - プラットフォーム拡張機能
   - [kube-fencing](https://github.com/kvaps/kube-fencing) - Kubernetes におけるステートフルアプリケーションのノードのフェンシングのためのソリューションです
   - [KubeVirt](https://kubevirt.io/) - Kubernetes 向けの仮想マシン管理アドオンです
+  - [Longhorn](https://longhorn.io/) - 使いやすく、100% オープンソースで、どこでも実行できる、Kubernetes 向けのクラウドネイティブな分散ブロックストレージです
 
 ### 運用 & 管理
 
@@ -304,6 +310,7 @@
   - [KDash](https://kdash.cli.rs/) - Rust で構築された、シンプルな Kubernetes ターミナルダッシュボードです
   - [Seabird](https://getseabird.github.io/) - Kubernetes の操作を簡素化するネイティブデスクトップアプリです
   - [Headlamp](https://headlamp.dev/) - 拡張性に重点を置いた、使いやすい Kubernetes UI です
+  - [Skooner](https://skooner.io/) - クラスターの理解と管理を支援する Kubernetes ダッシュボードです
 - リソース最適化
   - [Goldilocks](https://goldilocks.docs.fairwinds.com/) - リソースのリクエストとリミットの出発点を特定するのに役立つユーティリティです
 - マルチクラスター & フリート管理
@@ -402,6 +409,7 @@
     - [Pipeline Graph View](https://plugins.jenkins.io/pipeline-graph-view/) - Jenkins のパイプラインを視覚的に表現し、実行の各ステージを分かりやすいグラフ形式で表示するプラグインです
     - [Python Jenkins](https://opendev.org/jjb/python-jenkins) - Jenkins REST API の Python ラッパーです
     - [JenkinsPipelineUnit](https://github.com/jenkinsci/JenkinsPipelineUnit) - Groovy または Declarative で記述された Jenkins パイプラインをユニットテストするためのテストフレームワークです
+  - [Tekton](https://tekton.dev/) - 開発者がクラウドプロバイダーやオンプレミスシステムをまたいでビルド、テスト、デプロイできるようにする、CI/CD システムを構築するための強力で柔軟なオープンソースフレームワークです
   - 🪙 [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) - ソースコードのビルド、統合、検証を自動化するために使用できる、GitLab の一部です
   - 🪙 [GitHub Actions](https://github.com/features/actions) - あらゆるソフトウェアワークフローを簡単に自動化できるようにする機能です
     - [actionlint](https://github.com/rhysd/actionlint) - GitHub Actions のワークフローファイル向けの静的チェッカーです

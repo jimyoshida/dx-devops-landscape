@@ -191,6 +191,7 @@
   - [Next.js](https://nextjs.org/) - A React framework for building full-stack web applications
     - [App Router](https://nextjs.org/docs/app) - A file-system based router that uses React's latest features such as Server Components, Suspense, Server Functions, and more
   - [Modern.js](https://modernjs.dev/) - A progressive React framework for modern web development
+  - [Waku](https://waku.gg/) - A lightweight React server components framework with a fun developer experience
   - [Nuxt](https://nuxt.com/) - A free and open-source framework with an intuitive and extendable way to create type-safe, performant and production-grade full-stack web applications and websites with Vue.js
   - [Astro](https://astro.build/) - The web framework for content-driven websites
   - [Fresh](https://fresh.deno.dev/) - A next generation web framework, built for speed, reliability, and simplicity
@@ -315,6 +316,7 @@
   - [Apache HTTP Server](https://httpd.apache.org/) - A project to develop and maintain an open-source HTTP server for modern operating systems including UNIX and Windows
   - [Caddy](https://caddyserver.com/) - A powerful, extensible platform to serve your sites, services, and apps, written in Go
   - [HAProxy](https://www.haproxy.org/) - A free, very fast and reliable reverse-proxy offering high availability, load balancing, and proxying for TCP and HTTP-based applications
+    - [PROXY protocol](https://www.haproxy.org/download/3.2/doc/proxy-protocol.txt) - A convenient way to safely transport connection information such as a client's address across multiple layers of NAT or TCP proxies
 - Static File Servers
   - [nodejs http-server](https://github.com/http-party/http-server#readme) - A simple static HTTP server
 - Forward Proxy Servers

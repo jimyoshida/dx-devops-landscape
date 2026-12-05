@@ -149,6 +149,7 @@
   - [podman build](https://docs.podman.io/en/latest/markdown/podman-build.1.html) - A command that constructs OCI-compatible container images by interpreting instructions from a Containerfile or Dockerfile, leveraging Buildah for the underlying operations
   - [Kaniko](https://github.com/GoogleContainerTools/kaniko) - A tool to build container images from a Dockerfile, inside a container or Kubernetes cluster
   - [Cloud Native Buildpacks](https://buildpacks.io/) - A tool that transforms your application source code into images that can run on any cloud, without a Dockerfile
+  - [ko](https://ko.build/) - A simple, fast container image builder for Go applications
 - Image Inspection & Management Tools
   - [skopeo](https://github.com/containers/skopeo) - A command line utility that performs various operations on container images and image repositories
   - [dive](https://github.com/wagoodman/dive) - A tool for exploring a docker image, layer contents, and discovering ways to shrink the size of your Docker/OCI image
@@ -266,6 +267,8 @@
   - 🔒 [Hashicorp Consul](https://www.consul.io/) - A service networking solution to connect and secure services across any runtime platform and public or private cloud
 - Edge Proxies & Ingress
   - [Envoy Proxy](https://www.envoyproxy.io/) - An open source edge and service proxy
+    - [xDS REST and gRPC protocol](https://www.envoyproxy.io/docs/envoy/latest/api-docs/xds_protocol) - The discovery services and their corresponding APIs through which Envoy discovers its various dynamic resources by querying one or more management servers
+    - [Envoy Gateway](https://gateway.envoyproxy.io/) - A standalone or Kubernetes-based API Gateway implementing and extending the Kubernetes Gateway API
   - [Traefik proxy](https://traefik.io/traefik/) - A leading modern open source reverse proxy and ingress controller
   - [Contour](https://projectcontour.io/) - A high performance ingress controller for Kubernetes that provides the control plane for the Envoy edge and service proxy
 - CNI Plugins
@@ -279,6 +282,7 @@
 - [Kustomize](https://kustomize.io/) - A standalone tool to customize Kubernetes objects through a kustomization file
 - [Artifact Hub](https://artifacthub.io/) - A web-based application designed to facilitate the finding, installing, and publishing of Cloud Native packages and configurations
 - [Skaffold](https://skaffold.dev/) - A command line tool that facilitates continuous development for container-based applications
+- [Carvel](https://carvel.dev/) - A set of reliable, single-purpose, composable tools that aid in your application building, configuration, and deployment to Kubernetes
 
 ### Operators & Cluster Extensions
 
@@ -291,11 +295,13 @@
   - [Rook](https://rook.io/) - An open source cloud-native storage orchestrator for Kubernetes
 - Operator & Controller Development
   - [Kubebuilder](https://github.com/kubernetes-sigs/kubebuilder) - A framework for building Kubernetes APIs using custom resource definitions (CRDs)
+  - [Operator Framework](https://operatorframework.io/) - An open source toolkit to manage Kubernetes native applications, called Operators, in an effective, automated, and scalable way
 - Cloud Resource Management
   - [Crossplane](https://crossplane.io/) - A cloud-native framework for platform engineering that enables users to build their own APIs and services with control planes, extending Kubernetes to manage any resource anywhere
 - Platform Extensions
   - [kube-fencing](https://github.com/kvaps/kube-fencing) - A solution for fencing of stateful application's nodes in Kubernetes
   - [KubeVirt](https://kubevirt.io/) - A virtual machine management add-on for Kubernetes
+  - [Longhorn](https://longhorn.io/) - A cloud native distributed block storage for Kubernetes that is easy to use, 100% open source, and runs anywhere
 
 ### Operations & Management
 
@@ -304,6 +310,7 @@
   - [KDash](https://kdash.cli.rs/) - A simple terminal dashboard for Kubernetes built with Rust
   - [Seabird](https://getseabird.github.io/) - The native desktop app that simplifies working with Kubernetes
   - [Headlamp](https://headlamp.dev/) - A user-friendly Kubernetes UI focused on extensibility
+  - [Skooner](https://skooner.io/) - A Kubernetes dashboard that helps you understand & manage your cluster
 - Resource Optimization
   - [Goldilocks](https://goldilocks.docs.fairwinds.com/) - A utility that can help you identify a starting point for resource requests and limits
 - Multi-Cluster & Fleet Management
@@ -402,6 +409,7 @@
     - [Pipeline Graph View](https://plugins.jenkins.io/pipeline-graph-view/) - A plugin that adds a visual representation of Jenkins pipelines, showing each stage of a run in a clear and easy-to-follow graph format
     - [Python Jenkins](https://opendev.org/jjb/python-jenkins) - A Python wrapper for the Jenkins REST API
     - [JenkinsPipelineUnit](https://github.com/jenkinsci/JenkinsPipelineUnit) - A testing framework to unit test Jenkins pipelines written in Groovy or Declarative
+  - [Tekton](https://tekton.dev/) - A powerful and flexible open-source framework for creating CI/CD systems, allowing developers to build, test, and deploy across cloud providers and on-premise systems
   - 🪙 [GitLab CI/CD](https://docs.gitlab.com/ee/ci/) - A part of GitLab that you can use to automate the builds, integration, and verification of your source code
   - 🪙 [GitHub Actions](https://github.com/features/actions) - A feature that makes it easy to automate all your software workflows
     - [actionlint](https://github.com/rhysd/actionlint) - A static checker for GitHub Actions workflow files

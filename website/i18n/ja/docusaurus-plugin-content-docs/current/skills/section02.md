@@ -191,6 +191,7 @@
   - [Next.js](https://nextjs.org/) - フルスタックのウェブアプリケーションを構築するための React フレームワークです
     - [App Router](https://nextjs.org/docs/app) - Server Components、Suspense、Server Functions などの React の最新機能を活用する、ファイルシステムベースのルーターです
   - [Modern.js](https://modernjs.dev/) - モダンなウェブ開発のためのプログレッシブな React フレームワークです
+  - [Waku](https://waku.gg/) - 楽しい開発者体験を備えた軽量な React Server Components フレームワークです
   - [Nuxt](https://nuxt.com/) - Vue.js を使って型安全で高性能、本番運用に耐えるフルスタックウェブアプリケーションやウェブサイトを直感的かつ拡張可能な方法で作成できる、無料のオープンソースフレームワークです
   - [Astro](https://astro.build/) - コンテンツ主導のウェブサイトのためのウェブフレームワークです
   - [Fresh](https://fresh.deno.dev/) - 速度、信頼性、シンプルさのために構築された次世代ウェブフレームワークです
@@ -315,6 +316,7 @@
   - [Apache HTTP Server](https://httpd.apache.org/) - UNIX や Windows を含むモダンなオペレーティングシステム向けのオープンソース HTTP サーバーを開発・保守するプロジェクトです
   - [Caddy](https://caddyserver.com/) - サイトやサービス、アプリを配信するための強力で拡張可能なプラットフォームで、Go で書かれています
   - [HAProxy](https://www.haproxy.org/) - TCP や HTTP ベースのアプリケーションに高可用性、ロードバランシング、プロキシを提供する、無料で非常に高速かつ信頼性の高いリバースプロキシです
+    - [PROXY protocol](https://www.haproxy.org/download/3.2/doc/proxy-protocol.txt) - クライアントのアドレスなどの接続情報を、複数階層の NAT や TCP プロキシを越えて安全に伝達するための便利な方法です
 - 静的ファイルサーバー
   - [nodejs http-server](https://github.com/http-party/http-server#readme) - シンプルな静的 HTTP サーバーです
 - フォワードプロキシサーバー
