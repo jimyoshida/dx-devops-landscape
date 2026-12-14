@@ -496,6 +496,7 @@
     - [Loki ruler](https://grafana.com/docs/loki/latest/alert/) - The component that continually evaluates a set of configurable queries and performs an action based on the result
   - [Grafana Tempo](https://grafana.com/oss/tempo/) - An open source, easy-to-use and high-scale distributed tracing backend
     - [TraceQL](https://grafana.com/docs/tempo/latest/traceql/) - A query language designed for selecting traces
+  - [Grafana Pyroscope](https://grafana.com/oss/pyroscope/) - An open source continuous profiling database that provides fast, scalable, highly available, and efficient storage and querying
   - [Jaeger](https://www.jaegertracing.io/) - An open source, distributed tracing platform used to monitor and troubleshoot workflows in complex distributed systems
   - 🔒 [ElasticSearch](https://www.elastic.co/elasticsearch/) - An open source distributed, RESTful search and analytics engine, scalable data store, and vector database
     - [Elastic Common Schema](https://www.elastic.co/guide/en/ecs/current/index.html) - An open source specification, developed with support from the Elastic user community

@@ -172,6 +172,7 @@
   - [babel](https://babeljs.io/) - JavaScript コンパイラーです
 - ミニファイア
   - [JSMin](https://www.crockford.com/jsmin.html) - JavaScript ファイルからコメントと不要な空白を取り除くミニフィケーションツールです
+  - [Terser](https://terser.org/) - 変数名の短縮、空白やコメントの除去、未使用コードの削除を行う、業界標準の JavaScript ミニファイアです
 - リンターとフォーマッター
   - [Biome](https://biomejs.dev/) - JavaScript、TypeScript、JSX、TSX、JSON、HTML、CSS、GraphQL 向けの高速なフォーマッター兼リンターで、ウェブプロジェクトに一貫したツールチェーンを提供します
   - [Knip](https://knip.dev/) - JavaScript および TypeScript プロジェクトで使われていない依存関係、エクスポート、ファイルを見つけて修正するツールです

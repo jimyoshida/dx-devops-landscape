@@ -313,6 +313,7 @@
 ### Autonomous AI Workers
 
 - 💲 [Claude Cowork](https://claude.com/product/cowork) - An agentic AI system for knowledge work that autonomously plans and executes multi-step tasks across files, documents, and web applications directly on your computer
+- 💲 [Grok Bot](https://grok.com/product/bot) - An AI teammate that works right in Slack and Teams with your entire team, knows your business, takes initiative, and comes back with finished work using its own computer
 - [claw-empire](https://github.com/GreenSheep01201/claw-empire) - A local-first AI agent office simulator that orchestrates CLI, OAuth, and API-connected agents as a virtual autonomous company
 - 💲 [Sistava](https://sistava.com/en/) - An AI employee platform for managing teams of AI workers collaborating through structured sprints, OKRs, and KPIs with persistent memory and real tool access
 
@@ -471,6 +472,7 @@
   - [Krita](https://krita.org/) - A professional free and open source painting program
   - [Blender](https://en.wikipedia.org/wiki/Blender_(software)) - A free and open-source 3D computer graphics software suite used for 3D modeling, animation, digital sculpting, visual effects, rendering, compositing, motion tracking, 2D animation and video editing
   - 🪙 [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - A professional video editing, color correction, visual effects and audio post production application
+  - 🪙 [Higgsfield AI](https://higgsfield.ai/) - An AI-native creative suite for creating images, videos, and voice content from text prompts or references, editing and upscaling media, and automating creative workflows with its AI agent
 - AI Prototyping & App Builders
   - 💲 [Figma Make](https://www.figma.com/make/) - An AI-powered prompt-to-app tool that turns ideas into working prototypes, apps, and websites that can be polished directly on the Figma canvas
   - 💲 [Uizard](https://uizard.io/) - An AI-powered design tool that lets you generate prototypes, screens, and themes from text prompts

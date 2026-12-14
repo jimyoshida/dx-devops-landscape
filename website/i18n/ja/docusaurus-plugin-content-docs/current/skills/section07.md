@@ -514,10 +514,10 @@
   - 🪙 [Amazon Q Developer](https://aws.amazon.com/q/developer/) - ソフトウェア開発向けの、最も高性能な生成 AI 駆動のアシスタントです
   - [Cline](https://cline.bot/) - 最先端の AI モデルを VS Code エディターに直接もたらすオープンソースの AI コーディングエージェントです
 - AI 統合 IDE
-  - 🪙 [Cursor](https://www.cursor.com/) - プロプライエタリモデルおよび最先端モデルとのシームレスでエージェント的な統合のために設計された、VS Code の AI ネイティブなフォークです
+  - 🪙 [Grok Build](https://grok.com/product/build) - チームとエージェントが共同でソフトウェアを構築するために設計された、VS Code の AI ネイティブなフォークで、以前は Cursor として提供されており、Anysphere の SpaceX 傘下入りを経て 2026 年 11 月に改名されました
   - 🪙 [Devin Desktop](https://devin.ai/desktop) - AI ネイティブなコードエディタで、以前は Windsurf として提供されており、2026 年 6 月に Cognition の自律エージェントプラットフォームに統合されました
   - 🪙 [Zed](https://zed.dev/) - 人間と AI との高パフォーマンスな協業のために設計された次世代コードエディターです
-  - 🪙 [Antigravity](https://antigravity.google/) - エージェント的な開発プラットフォームです
+  - 🪙 [Antigravity IDE](https://antigravity.google/product/antigravity-ide/) - エージェントマネージャー、アーティファクト、コードベースへの深い理解を備えた、フル機能のエージェント型 IDE です
 
 ### CLI コーディングエージェント
 
@@ -532,7 +532,7 @@
 - 🪙 [Antigravity CLI](https://github.com/google-antigravity/antigravity-cli) - コードベースを理解し、許可を得て編集を行い、ターミナルから直接コマンドを実行する、ターミナルベースの AI コーディングエージェントです
   - [Conductor](https://github.com/gemini-cli-extensions/conductor) - 最新の AI コーディングエージェント全般に対応する、プロジェクト管理のためのエージェントプラグインです
 - 🪙 [GitHub Copilot CLI](https://github.com/github/copilot-cli) - Copilot コーディングエージェントの力を直接ターミナルにもたらすツールです
-- 🪙 [Cursor CLI](https://cursor.com/cli) - ターミナルから直接開発を進められるよう構築されたツールで、どの環境でも同じコマンドを使用できます
+- 🪙 [Grok Build CLI](https://docs.grok.com/build) - 以前は Cursor CLI として提供されていた、ターミナルから直接開発を進められるよう構築されたツールで、どの環境でも同じコマンドを使用できます
 - 🪙 [Amp](https://ampcode.com/) - あらゆる場所で動作するコーディングエージェント兼開発環境です
 - [Aider](https://aider.chat/) - 新しいプロジェクトを始めたり、既存のコードベース上に構築したりできる、ターミナル内の AI ペアプログラミングツールです
 - [Letta Code](https://docs.letta.com/letta-code) - ターミナルに常駐する、メモリファーストのコーディングエージェントです
@@ -555,6 +555,8 @@
   - [Open Interpreter](https://www.openinterpreter.com/) - コンピューター上でドキュメントを読み取り、編集し、作成できるエージェントと共に作業できるオープンソースのデスクトップエージェントです
   - [Agent Zero](https://www.agent-zero.ai/) - コードを書いて実行し、自身のコンピューター環境を管理し、自らの行動から学習することで複雑なタスクを解決する動的なツールセットを使用する、オープンソースの個人向け AI エージェントです
   - [AionUI](https://github.com/iOfficeAI/AionUi) - ドキュメント生成機能を備えた、AI コーディングエージェント向けの Cowork アプリです
+  - [Orca](https://orca.dev/) - Claude Code、Codex をはじめとするあらゆるコーディングエージェントをそれぞれ専用の worktree で並列実行し、レビュー、ブラウザー、リモートアクセスを 1 つのアプリにまとめたエージェント開発環境です
+  - 🪙 [Antigravity App](https://antigravity.google/product/antigravity-2/) - エージェントと協働するための専用デスクトッププラットフォームで、独立した複数のプロジェクトにまたがって複数の自律エージェントを並列にオーケストレーションし、サブエージェントやスケジュールタスクにも対応しています
 
 ### コーディングエージェントのプラットフォームとベンチマーク
 

@@ -514,10 +514,10 @@
   - 🪙 [Amazon Q Developer](https://aws.amazon.com/q/developer/) - The most capable generative AI-powered assistant for software development
   - [Cline](https://cline.bot/) - An open source AI coding agent that brings frontier AI models directly to your VS Code editor
 - AI-integrated IDEs
-  - 🪙 [Cursor](https://www.cursor.com/) - An AI-native fork of VS Code designed for seamless, agentic integration with proprietary and frontier models
+  - 🪙 [Grok Build](https://grok.com/product/build) - An AI-native fork of VS Code, formerly Cursor, designed for teams and agents to build software together, renamed in November 2026 after Anysphere joined SpaceX
   - 🪙 [Devin Desktop](https://devin.ai/desktop) - An AI-native code editor, formerly Windsurf, folded into Cognition's autonomous agent platform in June 2026
   - 🪙 [Zed](https://zed.dev/) - A next-generation code editor designed for high-performance collaboration with humans and AI
-  - 🪙 [Antigravity](https://antigravity.google/) - An agentic development platform
+  - 🪙 [Antigravity IDE](https://antigravity.google/product/antigravity-ide/) - The fully-featured, agentic IDE, complete with the agent manager, artifacts, and a deep understanding of your codebase
 
 ### CLI Coding Agents
 
@@ -532,7 +532,7 @@
 - 🪙 [Antigravity CLI](https://github.com/google-antigravity/antigravity-cli) - A terminal-based AI coding agent that understands codebases, makes edits with permission, and executes commands directly from the terminal
   - [Conductor](https://github.com/gemini-cli-extensions/conductor) - A project management agent plugin, compatible across modern AI coding agents
 - 🪙 [GitHub Copilot CLI](https://github.com/github/copilot-cli) - A tool that brings the power of Copilot coding agent directly to your terminal
-- 🪙 [Cursor CLI](https://cursor.com/cli) - A tool built to help you ship right from your terminal, with the same commands in any environment
+- 🪙 [Grok Build CLI](https://docs.grok.com/build) - A tool, formerly Cursor CLI, built to help you ship right from your terminal, with the same commands in any environment
 - 🪙 [Amp](https://ampcode.com/) - The coding agent and development environment that runs anywhere and everywhere
 - [Aider](https://aider.chat/) - An AI pair programming tool in your terminal that lets you start a new project or build on your existing codebase
 - [Letta Code](https://docs.letta.com/letta-code) - A memory-first coding agent that lives in your terminal
@@ -555,6 +555,8 @@
   - [Open Interpreter](https://www.openinterpreter.com/) - An open-source desktop agent that lets you work alongside agents that can read, edit, and create documents on your computer
   - [Agent Zero](https://www.agent-zero.ai/) - An open-source personal AI agent that uses a dynamic toolset to solve complex tasks by writing and executing code, managing its own computer environment, and learning from its actions
   - [AionUI](https://github.com/iOfficeAI/AionUi) - A Cowork app for AI coding agents with document generation capabilities
+  - [Orca](https://orca.dev/) - An agent development environment that runs Claude Code, Codex, and any other coding agent in parallel, each in its own worktree, with review, browser, and remote access in one app
+  - 🪙 [Antigravity App](https://antigravity.google/product/antigravity-2/) - A dedicated desktop platform to work with agents, orchestrating multiple autonomous agents in parallel across independent projects, with subagents and scheduled tasks
 
 ### Coding Agent Platforms & Benchmarks
 

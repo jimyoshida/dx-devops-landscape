@@ -96,9 +96,16 @@
   - [Three.js](https://threejs.org/) - A JavaScript 3D library that makes it easy to create and display animated 3D computer graphics in a web browser using WebGL
 - 2D Graphics
   - [PixiJS](https://pixijs.com/) - An advanced, open-source 2D rendering engine designed for creating stunning visual experiences on the web
+  - [p5.js](https://p5js.org/) - A free and open-source JavaScript library for learning to code and make art, built by an inclusive, nurturing community
   - [Skia](https://skia.org/) - An open source 2D graphics library which provides common APIs that work across a variety of hardware and software platforms
 - Animation
   - [GSAP](https://gsap.com/) - A wildly robust JavaScript animation library built for professionals
+- Programmatic Video
+  - 🪙 [Remotion](https://www.remotion.dev/) - A framework for creating videos and motion graphics programmatically with React
+  - [HyperFrames](https://hyperframes.heygen.com/) - A free, open-source framework for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos
+- Media Production Agent Skills
+  - 🔒 [Higgsfield Skills](https://higgsfield.ai/skills) - The AI agent skills for image and video generation and complete visual brand systems, working with Claude Code, Cursor, Codex, and other AI coding agents that load Markdown-based skills
+  - [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) - A toolbox of film styles made in code for Claude Code, each a style prompt plus a demo film made entirely in code with no video model
 
 ### Image & Media Formats
 
@@ -115,6 +122,7 @@
   - [exiftool](https://metacpan.org/dist/Image-ExifTool/view/exiftool) - A command-line application and Perl library for reading and writing meta information in files
   - [ImageMagick](https://imagemagick.org/index.php) - A free, open-source software suite, used for editing and manipulating digital images
   - [FFmpeg](https://www.ffmpeg.org/) - A complete, cross-platform solution to record, convert and stream audio and video
+  - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - A feature-rich command-line audio/video downloader
 - Libraries
   - [go-mp4](https://github.com/abema/go-mp4) - A Go library that provides low-level I/O interfaces for MP4
   - [Native WebP for Go](https://github.com/HugoSmits86/nativewebp) - A native WebP encoder written entirely in Go, with no dependencies on libwebp or other external libraries

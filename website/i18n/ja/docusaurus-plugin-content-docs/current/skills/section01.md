@@ -313,6 +313,7 @@
 ### 自律型 AI ワーカー
 
 - 💲 [Claude Cowork](https://claude.com/product/cowork) - コンピューター上で直接、ファイル、ドキュメント、Web アプリケーションにまたがる複数ステップのタスクを自律的に計画・実行する、ナレッジワーク向けのエージェント型 AI システムです
+- 💲 [Grok Bot](https://grok.com/product/bot) - Slack や Teams 上でチーム全体と協働し、ビジネスを理解し、自ら率先して動き、専用のコンピューターを使って完成した成果物を届ける AI チームメイトです
 - [claw-empire](https://github.com/GreenSheep01201/claw-empire) - CLI、OAuth、API 接続のエージェントを仮想の自律企業としてオーケストレーションする、ローカルファーストの AI エージェントオフィスシミュレーターです
 - 💲 [Sistava](https://sistava.com/en/) - 永続的なメモリと実際のツールアクセスを備え、構造化されたスプリント、OKR、KPI を通じて協働する AI ワーカーのチームを管理するための AI 従業員プラットフォームです
 
@@ -471,6 +472,7 @@
   - [Krita](https://krita.org/) - プロフェッショナル向けの、フリーでオープンソースのペイントプログラムです
   - [Blender](https://en.wikipedia.org/wiki/Blender_(software)) - 3D モデリング、アニメーション、デジタルスカルプト、視覚効果、レンダリング、コンポジット、モーショントラッキング、2D アニメーション、映像編集に使用される、フリーでオープンソースの 3D コンピュータグラフィックスソフトウェアスイートです
   - 🪙 [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) - 映像編集、カラーコレクション、視覚効果、オーディオポストプロダクションを備えたプロフェッショナル向けアプリケーションです
+  - 🪙 [Higgsfield AI](https://higgsfield.ai/) - テキストプロンプトや参照素材から画像、動画、音声コンテンツを作成し、メディアの編集とアップスケール、AI エージェントによるクリエイティブワークフローの自動化を行える、AI ネイティブなクリエイティブスイートです
 - AI プロトタイピング＆アプリビルダー
   - 💲 [Figma Make](https://www.figma.com/make/) - アイデアを動作するプロトタイプ、アプリ、Web サイトへと変え、Figma のキャンバス上で直接磨き上げられる、AI 駆動のプロンプトからアプリを生成するツールです
   - 💲 [Uizard](https://uizard.io/) - テキストプロンプトからプロトタイプ、画面、テーマを生成できる、AI 駆動のデザインツールです

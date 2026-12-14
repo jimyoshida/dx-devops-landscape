@@ -234,11 +234,13 @@
 - [DeepSpeech](https://github.com/mozilla/DeepSpeech) - An open source engine for speech-to-text powered by deep learning
 - [wav2vec 2.0](https://huggingface.co/docs/transformers/model_doc/wav2vec2) - A self-supervised learning approach for speech recognition pre-training
 - [Whisper](https://github.com/openai/whisper) - A robust speech recognition model trained via large-scale weak supervision
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper) - A reimplementation of OpenAI's Whisper model using CTranslate2, a fast inference engine for Transformer models, up to 4 times faster than openai/whisper for the same accuracy while using less memory
 
 ### Text-to-Speech (TTS) & Voice Synthesis
 
 - [gTTS (Google Text-to-Speech)](https://gtts.readthedocs.io/) - A Python library and CLI tool to interface with Google's Text-to-Speech API
 - [Tacotron 2](https://github.com/NVIDIA/tacotron2) - A neural network architecture for speech synthesis based on sequence-to-sequence models with attention
+- [Kokoro TTS](https://github.com/nazdridoy/kokoro-tts) - A CLI text-to-speech tool using the Kokoro model, supporting multiple languages, voices (with blending), and various input formats including EPUB books and PDF documents
 
 ### Audio Processing & Tools
 
@@ -291,6 +293,9 @@
   - [Olmo](https://allenai.org/olmo) - A state-of-the-art, truly open language model and framework to build and study the science of language models
   - [Kimi K3](https://github.com/MoonshotAI/Kimi-K3) - An open-weight, native multimodal agentic model with 2.8 trillion parameters and a 1-million-token context window
   - [DeepSeek V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) - A Mixture-of-Experts (MoE) language model with 1.6T parameters (49B activated), a 1-million-token context window, and MIT-licensed open weights
+- Image & Video Generation Models
+  - 🪙 [Nano Banana](https://deepmind.google/models/gemini-image/) - A family of state-of-the-art image generation and editing models, built on Gemini
+  - 💲 [Veo](https://deepmind.google/models/veo/) - The leading video generation model from Google DeepMind, designed to empower filmmakers and storytellers
 
 ### LLM Client SDKs & Structured Output
 

@@ -172,6 +172,7 @@
   - [babel](https://babeljs.io/) - A JavaScript compiler
 - Minifiers
   - [JSMin](https://www.crockford.com/jsmin.html) - A minification tool that removes comments and unnecessary whitespace from JavaScript files
+  - [Terser](https://terser.org/) - An industry-standard minifier for JavaScript code that shrinks variable names, removes whitespace and comments, and drops unused code
 - Linters & Formatters
   - [Biome](https://biomejs.dev/) - A fast formatter and linter for JavaScript, TypeScript, JSX, TSX, JSON, HTML, CSS and GraphQL that provides a cohesive toolchain for web projects
   - [Knip](https://knip.dev/) - A tool that finds and fixes unused dependencies, exports and files in JavaScript and TypeScript projects

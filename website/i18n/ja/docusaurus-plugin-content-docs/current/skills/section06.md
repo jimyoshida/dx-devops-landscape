@@ -234,11 +234,13 @@
 - [DeepSpeech](https://github.com/mozilla/DeepSpeech) - 深層学習で駆動されるスピーチテキスト変換のオープンソースエンジンです
 - [wav2vec 2.0](https://huggingface.co/docs/transformers/model_doc/wav2vec2) - 音声認識事前学習の自己教師あり学習アプローチです
 - [Whisper](https://github.com/openai/whisper) - 大規模な弱教師あり学習によって訓練された、頑健な音声認識モデルです
+- [faster-whisper](https://github.com/SYSTRAN/faster-whisper) - Transformer モデル向けの高速推論エンジンである CTranslate2 を使用した OpenAI の Whisper モデルの再実装で、同等の精度で openai/whisper より最大 4 倍高速かつ少ないメモリで動作します
 
 ### テキスト音声変換 (TTS) & 音声合成
 
 - [gTTS (Google Text-to-Speech)](https://gtts.readthedocs.io/) - Google のテキストから音声への API とインターフェイスする Python ライブラリおよび CLI ツールです
 - [Tacotron 2](https://github.com/NVIDIA/tacotron2) - 注意を持つシーケンスツーシーケンスモデルに基づいた音声合成用のニューラルネットワークアーキテクチャです
+- [Kokoro TTS](https://github.com/nazdridoy/kokoro-tts) - Kokoro モデルを使用した CLI のテキスト読み上げツールで、複数の言語、音声 (ブレンド対応)、EPUB 書籍や PDF 文書を含むさまざまな入力形式をサポートします
 
 ### オーディオ処理とツール
 
@@ -291,6 +293,9 @@
   - [Olmo](https://allenai.org/olmo) - 最先端で真にオープンな言語モデルであり、言語モデルの科学を構築・研究するためのフレームワークです
   - [Kimi K3](https://github.com/MoonshotAI/Kimi-K3) - 2.8 兆パラメータと 100 万トークンのコンテキストウィンドウを備えた、オープンウェイトのネイティブマルチモーダルエージェントモデルです
   - [DeepSeek V4-Pro](https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro) - 1.6 兆パラメータ (アクティブ 490 億) と 100 万トークンのコンテキストウィンドウを備えた、MIT ライセンスでオープンウェイトの Mixture-of-Experts (MoE) 言語モデルです
+- 画像・動画生成モデル
+  - 🪙 [Nano Banana](https://deepmind.google/models/gemini-image/) - Gemini をベースに構築された、最先端の画像生成・編集モデルのファミリーです
+  - 💲 [Veo](https://deepmind.google/models/veo/) - 映像制作者やストーリーテラーを支援するために設計された、Google DeepMind の主力動画生成モデルです
 
 ### LLM クライアント SDK と構造化出力
 

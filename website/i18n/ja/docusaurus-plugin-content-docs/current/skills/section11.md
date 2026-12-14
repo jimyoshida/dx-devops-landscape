@@ -96,9 +96,16 @@
   - [Three.js](https://threejs.org/) - WebGL を用いて Web ブラウザ上でアニメーション付きの 3D コンピュータグラフィックスを簡単に作成・表示できる JavaScript 製 3D ライブラリです
 - 2D グラフィックス
   - [PixiJS](https://pixijs.com/) - Web 上で素晴らしいビジュアル体験を作り出すために設計された、先進的なオープンソースの 2D レンダリングエンジンです
+  - [p5.js](https://p5js.org/) - コーディングの学習とアート制作のための、インクルーシブで育成的なコミュニティによって作られた、無料でオープンソースの JavaScript ライブラリです
   - [Skia](https://skia.org/) - さまざまなハードウェアおよびソフトウェアプラットフォームで動作する共通 API を提供する、オープンソースの 2D グラフィックスライブラリです
 - アニメーション
   - [GSAP](https://gsap.com/) - プロフェッショナル向けに作られた、非常に堅牢な JavaScript アニメーションライブラリです
+- プログラマティック動画
+  - 🪙 [Remotion](https://www.remotion.dev/) - React を用いて動画やモーショングラフィックスをプログラムで作成するためのフレームワークです
+  - [HyperFrames](https://hyperframes.heygen.com/) - HTML、CSS、JavaScript、メディア、シーク可能なアニメーションを決定論的な MP4 動画に変換する、無料でオープンソースのフレームワークです
+- メディア制作エージェントスキル
+  - 🔒 [Higgsfield Skills](https://higgsfield.ai/skills) - 画像・動画生成と包括的なビジュアルブランドシステムのための AI エージェントスキルで、Claude Code、Cursor、Codex など Markdown ベースのスキルを読み込む AI コーディングエージェントで動作します
+  - [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) - Claude Code 向けの、コードで作られた映像スタイルのツールボックスで、各スタイルはスタイルプロンプトと、動画モデルを使わずコードだけで作られたデモ映像で構成されます
 
 ### 画像・メディアフォーマット
 
@@ -115,6 +122,7 @@
   - [exiftool](https://metacpan.org/dist/Image-ExifTool/view/exiftool) - ファイル内のメタ情報を読み書きするためのコマンドラインアプリケーションおよび Perl ライブラリです
   - [ImageMagick](https://imagemagick.org/index.php) - デジタル画像の編集・加工に使われる、無料のオープンソースソフトウェアスイートです
   - [FFmpeg](https://www.ffmpeg.org/) - 音声・動画の記録、変換、ストリーミングを行う完全なクロスプラットフォームソリューションです
+  - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - 機能豊富なコマンドラインのオーディオ/ビデオダウンローダーです
 - ライブラリ
   - [go-mp4](https://github.com/abema/go-mp4) - MP4 用の低レベル I/O インターフェースを提供する Go ライブラリです
   - [Native WebP for Go](https://github.com/HugoSmits86/nativewebp) - libwebp などの外部ライブラリに依存しない、Go で完全にネイティブに書かれた WebP エンコーダーです

@@ -67,7 +67,7 @@ respectively. The repo is pushed to both remotes (see `/release` below).
 
 ## Branch Workflow
 
-Day-to-day work happens on the `draft` branch. Use the `/release` command to squash-merge `draft` onto `main` and push to remotes. The command also syncs `main` back into `draft` afterward.
+Day-to-day work happens on the `draft` branch. Use the `/release` skill to squash-merge `draft` onto `main` and push to remotes. The skill also syncs `main` back into `draft` afterward.
 
 ## Skill Files
 
@@ -207,9 +207,8 @@ The following model-invocable skills are available for maintaining this reposito
 - `research-timeline` — Research history and timeline events for a technology item
 - `docusaurus-i18n` — Handle i18n/translation workflow for the Docusaurus site
 
-## Project Commands (`.claude/commands/`)
-
-The following slash commands are user-invoked only (not auto-invoked by the model):
+The following skills, also under `.claude/skills/`, set `disable-model-invocation: true`,
+so they are user-invoked only as slash commands (not auto-invoked by the model):
 
 - `/release` — Merge `draft` onto `main` with squash commit and push to remotes
 - `/dss-p-coverage` — Evaluate how much this site's skill list covers each DSS-P skill category

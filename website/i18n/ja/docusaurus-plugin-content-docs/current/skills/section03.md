@@ -496,6 +496,7 @@
     - [Loki ruler](https://grafana.com/docs/loki/latest/alert/) - 設定可能な一連のクエリを継続的に評価し、その結果に基づいてアクションを実行するコンポーネントです
   - [Grafana Tempo](https://grafana.com/oss/tempo/) - オープンソースで使いやすく、大規模にスケールする分散トレーシングバックエンドです
     - [TraceQL](https://grafana.com/docs/tempo/latest/traceql/) - トレースを選択するために設計されたクエリ言語です
+  - [Grafana Pyroscope](https://grafana.com/oss/pyroscope/) - 高速でスケーラブル、高可用性かつ効率的なストレージとクエリを提供する、オープンソースの継続的プロファイリングデータベースです
   - [Jaeger](https://www.jaegertracing.io/) - 複雑な分散システムのワークフローを監視・トラブルシューティングするために使用される、オープンソースの分散トレーシングプラットフォームです
   - 🔒 [ElasticSearch](https://www.elastic.co/elasticsearch/) - オープンソースの分散型 RESTful 検索・分析エンジンであり、スケーラブルなデータストアかつベクターデータベースです
     - [Elastic Common Schema](https://www.elastic.co/guide/en/ecs/current/index.html) - Elastic ユーザーコミュニティのサポートを受けて開発された、オープンソースの仕様です
