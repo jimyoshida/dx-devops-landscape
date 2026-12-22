@@ -439,6 +439,7 @@
   - [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - プロプライエタリモデルおよびオープンソースモデル全体で動作するよう構築された、100 以上の AI エージェント、エージェントスキル、RAG アプリケーションを収めた無料のオープンソースコレクションです
 - 検索とデータ抽出
   - 🪙 [Firecrawl](https://www.firecrawl.dev/) - URL を受け取ってクロールし、クリーンな Markdown または構造化データに変換する API サービスです
+  - 🪙 [Crawl4AI](https://docs.crawl4ai.com/) - あらゆる Web サイトを LLM 対応の Markdown に変換する、オープンソースのクローラー兼ホスト型クローリング API です
   - 🪙 [Tavily Search](https://tavily.com/) - LLM 向けに最適化された検索エンジンで、効率的かつ迅速で永続的な検索結果の提供を目指しています
   - 🔒 [SWIRL AI Search](https://swirlaiconnect.com/) - 100 以上のエンタープライズプラットフォームに接続し、コストのかかるデータ変換や移行を必要とせずに、データおよびドキュメントサイロ全体でリアルタイムの可視性を提供するフェデレーション AI 検索ソリューションです
 

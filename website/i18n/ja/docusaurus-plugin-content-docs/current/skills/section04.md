@@ -305,14 +305,10 @@
 - 静的解析 (SAST)
   - 🔒 [SonarQube Server](https://www.sonarsource.com/products/sonarqube/) - クリーンなコードを体系的に提供できるよう支援する、セルフマネージドの自動コードレビューツールです
   - 🪙 [GitLab SAST](https://docs.gitlab.com/ee/user/application_security/sast/index.html) - ソースコード内の既知の脆弱性をチェックするツールです
-  - [Bandit](https://github.com/PyCQA/bandit) (for Python) - Python コード内の一般的なセキュリティ上の問題を見つけるよう設計されたツールです
+  - [Bandit](https://github.com/PyCQA/bandit) - Python コード内の一般的なセキュリティ上の問題を見つけるよう設計されたツールです
   - [Semgrep OSS](https://github.com/semgrep/semgrep) - バグを見つけコード標準を強制するための、高速でオープンソースの静的解析ツールです
   - 🪙 [Fluid attacks](https://docs.fluidattacks.com/tech/scanner/plans/foss/) - ソースコード、コンテナ、依存関係の脆弱性を発見できるセキュリティツールです
   - 🔒 [CodeQL](https://codeql.github.com/) - コードをデータであるかのようにクエリして脆弱性やその亜種を見つけられるセマンティックコード解析エンジンです
-- 動的解析 (DAST)
-  - [ZAP](https://zaproxy.org/) - 世界で最も広く使われている Web アプリスキャナーで、無料かつオープンソースであり、誰もが貢献できるコミュニティベースの GitHub Top 1000 プロジェクトでもあります
-  - [Nuclei](https://github.com/projectdiscovery/nuclei) - シンプルな YAML ベースの DSL 上に構築され、世界中のセキュリティコミュニティによって支えられている高速でカスタマイズ可能な脆弱性スキャナーです
-  - 🪙 [Burp Suite](https://portswigger.net/burp) - 業界最高水準の脆弱性スキャン、ペネトレーションテスト、Web アプリセキュリティプラットフォームです
 - シークレット検出
   - 🪙 [GitLab Secret Detection](https://docs.gitlab.com/ee/user/application_security/secret_detection/) - リポジトリの履歴をスキャンしてシークレットを検出するツールです
   - [Gitleaks](https://gitleaks.io/) - git リポジトリ内にハードコードされたパスワード、API キー、トークンなどのシークレットを検出・防止する SAST ツールです
@@ -320,18 +316,10 @@
   - [Talisman](https://thoughtworks.github.io/talisman/) - 潜在的なシークレットや機密情報がコミットされないようリポジトリにフックをインストールするツールです
   - [TruffleHog](https://github.com/trufflesecurity/trufflehog) - コミット履歴やブランチを深く掘り下げて環境内のシークレットをスキャンするツールです
   - [Whispers](https://github.com/Skyscanner/whispers) - ハードコードされた認証情報を探すために様々な一般的なデータ形式を解析するよう設計された静的コード解析ツールです
-- ペネトレーションテスト
-  - [Penetration test](https://en.wikipedia.org/wiki/Penetration_test) - システムのセキュリティを評価するために実施される、コンピュータシステムに対する承認済みの模擬サイバー攻撃です
-  - [Metasploit Framework](https://github.com/rapid7/metasploit-framework) - 世界で最も使われているペネトレーションテストフレームワークです
-  - [sqlmap](https://github.com/sqlmapproject/sqlmap) - SQL インジェクションの欠陥の検出・悪用とデータベースサーバーの乗っ取りを自動化するオープンソースのペネトレーションテストツールです
-  - AI オーケストレーションによるペネトレーションテスト
-    - [PentestGPT](https://github.com/GreyDGL/PentestGPT) - 大規模言語モデル (LLM) を活用した自動ペネトレーションテストフレームワークです
-    - [PentAGI](https://github.com/vxcontrol/pentagi) - 自動セキュリティテスト向けに設計された、オープンソースで完全自律型の AI エージェントシステムです
-    - [Strix](https://github.com/usestrix/strix) - 実際のハッカーのように振る舞い、コードを動的に実行し、脆弱性を発見して実際の概念実証によって検証する自律型 AI エージェント群です
-    - [CAI](https://github.com/aliasrobotics/cai) - セキュリティ専門家が AI 駆動の攻撃・防御自動化を構築・展開できるようにする軽量なオープンソースフレームワークです
-    - [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) - AI エージェントが自動ペネトレーションテスト、脆弱性発見、バグバウンティの自動化、セキュリティ研究のために 150 種類以上のサイバーセキュリティツールを自律的に実行できるようにする高度な MCP サーバーです
-    - [Zen AI Pentest](https://shadd0wtaka.github.io/Zen-Ai-Pentest/) - 最先端の言語モデルとプロフェッショナルなセキュリティツールを組み合わせた自律型 AI 駆動のペネトレーションテストフレームワークです
-    - [Project Glasswing](https://www.anthropic.com/glasswing) - 重要なソフトウェアインフラの脆弱性を自律的に発見できる、防御的サイバーセキュリティ向けの Anthropic の Claude Mythos Preview モデルへのアクセスを提供する取り組みです
+- 動的解析 (DAST)
+  - [ZAP](https://zaproxy.org/) - 世界で最も広く使われている Web アプリスキャナーで、無料かつオープンソースであり、誰もが貢献できるコミュニティベースの GitHub Top 1000 プロジェクトでもあります
+  - [Nuclei](https://github.com/projectdiscovery/nuclei) - シンプルな YAML ベースの DSL 上に構築され、世界中のセキュリティコミュニティによって支えられている高速でカスタマイズ可能な脆弱性スキャナーです
+  - 🪙 [Burp Suite](https://portswigger.net/burp) - 業界最高水準の脆弱性スキャン、ペネトレーションテスト、Web アプリセキュリティプラットフォームです
 
 ### Infrastructure as Code (IaC) セキュリティ
 
@@ -460,6 +448,22 @@
   - [OpenSCAP](https://www.open-scap.org/) - Security Content Automation Protocol (SCAP) のオープンソース実装です
   - [Lynis](https://cisofy.com/lynis/) - Linux、macOS、Unix ベースの OS で動作するシステム向けのセキュリティ監査ツールです
 
+### ペネトレーションテストとレッドチーミング
+
+- [Penetration test](https://en.wikipedia.org/wiki/Penetration_test) - システムのセキュリティを評価するために実施される、コンピュータシステムに対する承認済みの模擬サイバー攻撃です
+- エクスプロイトフレームワーク
+  - [Metasploit Framework](https://github.com/rapid7/metasploit-framework) - 世界で最も使われているペネトレーションテストフレームワークです
+  - [sqlmap](https://github.com/sqlmapproject/sqlmap) - SQL インジェクションの欠陥の検出・悪用とデータベースサーバーの乗っ取りを自動化するオープンソースのペネトレーションテストツールです
+- 自律型ペンテストエージェント
+  - [PentestGPT](https://github.com/GreyDGL/PentestGPT) - 大規模言語モデル (LLM) を活用した自動ペネトレーションテストフレームワークです
+  - [PentAGI](https://github.com/vxcontrol/pentagi) - 自動セキュリティテスト向けに設計された、オープンソースで完全自律型の AI エージェントシステムです
+  - [Strix](https://github.com/usestrix/strix) - 実際のハッカーのように振る舞い、コードを動的に実行し、脆弱性を発見して実際の概念実証によって検証する自律型 AI エージェント群です
+  - 🪙 [Shannon](https://github.com/KeygraphHQ/shannon) - ソースコードを解析して攻撃経路を特定し、実際のエクスプロイトを実行して本番環境に到達する前に脆弱性を実証する、Web アプリケーションと API 向けの自律型 AI ペンテスターです
+  - [Zen AI Pentest](https://shadd0wtaka.github.io/Zen-Ai-Pentest/) - 最先端の言語モデルとプロフェッショナルなセキュリティツールを組み合わせた自律型 AI 駆動のペネトレーションテストフレームワークです
+- エージェントフレームワークとツールサーバー
+  - [CAI](https://github.com/aliasrobotics/cai) - セキュリティ専門家が AI 駆動の攻撃・防御自動化を構築・展開できるようにする軽量なオープンソースフレームワークです
+  - [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) - AI エージェントが自動ペネトレーションテスト、脆弱性発見、バグバウンティの自動化、セキュリティ研究のために 150 種類以上のサイバーセキュリティツールを自律的に実行できるようにする高度な MCP サーバーです
+
 ## セキュアな通信とネットワーキング
 
 :::note[Relevant DSS-P Skills]
@@ -542,6 +546,7 @@
 - [ISO/IEC 42001](https://www.iso.org/standard/42001) - 組織内で AI マネジメントシステム (AIMS) を確立、実装、維持、継続的に改善するための要件を規定する、世界初の AI マネジメントシステム標準です
 - [METR](https://metr.org/) - AI システムが社会に破滅的な害をもたらす脅威となるかどうか、またそれがいつになるかを科学的に測定する研究非営利団体です
 - 💲 [Microsoft Agent 365](https://www.microsoft.com/en-us/microsoft-agent-365) - 企業環境内の自律型 AI エージェントを監督するために設計された集中型のガバナンス・管理プラットフォームです
+- [Project Glasswing](https://www.anthropic.com/glasswing) - 重要なソフトウェアインフラの脆弱性を自律的に発見できる、防御的サイバーセキュリティ向けの Anthropic の Claude Mythos Preview モデルへのアクセスを提供する取り組みです
 
 ### プライバシーエンジニアリング
 

@@ -439,6 +439,7 @@
   - [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - A free, open-source collection of over 100 AI agents, agent skills, and RAG applications built to work across proprietary and open-source models
 - Search & Data Extraction
   - 🪙 [Firecrawl](https://www.firecrawl.dev/) - An API service that takes a URL, crawls it, and converts it into clean markdown or structured data
+  - 🪙 [Crawl4AI](https://docs.crawl4ai.com/) - An open-source crawler and hosted crawling API that turns any website into LLM-ready Markdown
   - 🪙 [Tavily Search](https://tavily.com/) - A search engine optimized for LLMs, aimed at efficient, quick and persistent search results
   - 🔒 [SWIRL AI Search](https://swirlaiconnect.com/) - A Federated AI Search solution that connects to over 100 enterprise platforms, providing real-time visibility across data and document silos without requiring costly data transformations or migrations
 

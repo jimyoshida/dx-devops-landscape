@@ -120,7 +120,7 @@
 - Tools
   - [Swatchify](https://james-see.github.io/swatchify/) - A tool that uses k-means clustering to extract dominant colors from images
   - [exiftool](https://metacpan.org/dist/Image-ExifTool/view/exiftool) - A command-line application and Perl library for reading and writing meta information in files
-  - [ImageMagick](https://imagemagick.org/index.php) - A free, open-source software suite, used for editing and manipulating digital images
+  - [ImageMagick](https://imagemagick.org/) - A free, open-source software suite, used for editing and manipulating digital images
   - [FFmpeg](https://www.ffmpeg.org/) - A complete, cross-platform solution to record, convert and stream audio and video
   - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - A feature-rich command-line audio/video downloader
 - Libraries

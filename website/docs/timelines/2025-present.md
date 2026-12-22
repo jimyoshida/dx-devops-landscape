@@ -179,3 +179,5 @@ sidebar_position: 7
 🐛 Java4Shell (also called Java2Shell, CVE-2026-114938), a critical heap-based buffer overflow in the AVX-512 Base64 decoder of the OpenJDK HotSpot JIT compiler that could allow unauthenticated remote code execution on x86-64 systems, was disclosed on November 17, 2026, when Oracle and the OpenJDK project shipped fixes for Java 17, 21, 25, and 27.
 
 🐛 NGINX2Shell, a pair of critical vulnerabilities in the NGINX HTTP/2 implementation (CVE-2026-123007 and CVE-2026-123633) that could allow unauthenticated remote code execution, was disclosed on November 18, 2026, and fixed in NGINX 1.31.9 and 1.30.7. The main flaw, CVE-2026-123007, had been present in the open-source code since version 1.9.5.
+
+🧠 Google DeepMind released Gemini 4 Neon on November 18, 2026, a model sitting between Carbon and Hydrogen that brings frontier intelligence and fast task completion for complex software engineering, knowledge work, and science. It was made available the same day through the Gemini API, Google AI Studio, Android Studio, and Google Antigravity, and to Google AI Pro and Ultra subscribers in the Gemini app.

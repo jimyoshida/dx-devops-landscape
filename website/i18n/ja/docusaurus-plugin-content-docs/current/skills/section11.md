@@ -120,7 +120,7 @@
 - ツール
   - [Swatchify](https://james-see.github.io/swatchify/) - k-means クラスタリングを用いて画像から主要な色を抽出するツールです
   - [exiftool](https://metacpan.org/dist/Image-ExifTool/view/exiftool) - ファイル内のメタ情報を読み書きするためのコマンドラインアプリケーションおよび Perl ライブラリです
-  - [ImageMagick](https://imagemagick.org/index.php) - デジタル画像の編集・加工に使われる、無料のオープンソースソフトウェアスイートです
+  - [ImageMagick](https://imagemagick.org/) - デジタル画像の編集・加工に使われる、無料のオープンソースソフトウェアスイートです
   - [FFmpeg](https://www.ffmpeg.org/) - 音声・動画の記録、変換、ストリーミングを行う完全なクロスプラットフォームソリューションです
   - [yt-dlp](https://github.com/yt-dlp/yt-dlp) - 機能豊富なコマンドラインのオーディオ/ビデオダウンローダーです
 - ライブラリ

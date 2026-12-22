@@ -305,14 +305,10 @@
 - Static Analysis (SAST)
   - 🔒 [SonarQube Server](https://www.sonarsource.com/products/sonarqube/) - A self-managed, automatic code review tool that systematically helps you deliver clean code
   - 🪙 [GitLab SAST](https://docs.gitlab.com/ee/user/application_security/sast/index.html) - A tool that checks your source code for known vulnerabilities
-  - [Bandit](https://github.com/PyCQA/bandit) (for Python) - A tool designed to find common security issues in Python code
+  - [Bandit](https://github.com/PyCQA/bandit) - A tool designed to find common security issues in Python code
   - [Semgrep OSS](https://github.com/semgrep/semgrep) - A fast, open-source, static analysis tool for finding bugs and enforcing code standards
   - 🪙 [Fluid attacks](https://docs.fluidattacks.com/tech/scanner/plans/foss/) - A security tool that allows you to find vulnerabilities in your source code, containers and dependencies
   - 🔒 [CodeQL](https://codeql.github.com/) - A semantic code analysis engine that lets you query code as though it were data to find vulnerabilities and their variants
-- Dynamic Analysis (DAST)
-  - [ZAP](https://zaproxy.org/) - The world's most widely used web app scanner, free and open source, and a community based GitHub Top 1000 project that anyone can contribute to
-  - [Nuclei](https://github.com/projectdiscovery/nuclei) - A fast and customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL
-  - 🪙 [Burp Suite](https://portswigger.net/burp) - The class-leading vulnerability scanning, penetration testing, and web app security platform
 - Secret Detection
   - 🪙 [GitLab Secret Detection](https://docs.gitlab.com/ee/user/application_security/secret_detection/) - A tool that scans your repository's history for secrets
   - [Gitleaks](https://gitleaks.io/) - A SAST tool for detecting and preventing hardcoded secrets like passwords, api keys, and tokens in git repos
@@ -320,18 +316,10 @@
   - [Talisman](https://thoughtworks.github.io/talisman/) - A tool that installs a hook to your repository to ensure that potential secrets or sensitive information do not get committed
   - [TruffleHog](https://github.com/trufflesecurity/trufflehog) - A tool that scans your environment for secrets, digging deep into commit history and branches
   - [Whispers](https://github.com/Skyscanner/whispers) - A static code analysis tool designed for parsing various common data formats in search of hardcoded credentials
-- Penetration Testing
-  - [Penetration test](https://en.wikipedia.org/wiki/Penetration_test) - An authorized simulated cyberattack on a computer system, performed to evaluate the security of the system
-  - [Metasploit Framework](https://github.com/rapid7/metasploit-framework) - The world's most used penetration testing framework
-  - [sqlmap](https://github.com/sqlmapproject/sqlmap) - An open source penetration testing tool that automates the process of detecting and exploiting SQL injection flaws and taking over of database servers
-  - AI-orchestrated Penetration Testing
-    - [PentestGPT](https://github.com/GreyDGL/PentestGPT) - An automated penetration testing framework powered by Large Language Models (LLMs)
-    - [PentAGI](https://github.com/vxcontrol/pentagi) - An open-source, fully autonomous AI agent system designed for automated security testing
-    - [Strix](https://github.com/usestrix/strix) - A set of autonomous AI agents that act like real hackers to run code dynamically, find vulnerabilities, and validate them through actual proof-of-concepts
-    - [CAI](https://github.com/aliasrobotics/cai) - A lightweight, open-source framework that empowers security professionals to build and deploy AI-powered offensive and defensive automation
-    - [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) - An advanced MCP server that lets AI agents autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research
-    - [Zen AI Pentest](https://shadd0wtaka.github.io/Zen-Ai-Pentest/) - An autonomous, AI-powered penetration testing framework that combines cutting-edge language models with professional security tools
-    - [Project Glasswing](https://www.anthropic.com/glasswing) - An initiative providing access to Anthropic's Claude Mythos Preview model for defensive cybersecurity, capable of autonomously finding vulnerabilities in critical software infrastructure
+- Dynamic Analysis (DAST)
+  - [ZAP](https://zaproxy.org/) - The world's most widely used web app scanner, free and open source, and a community based GitHub Top 1000 project that anyone can contribute to
+  - [Nuclei](https://github.com/projectdiscovery/nuclei) - A fast and customizable vulnerability scanner powered by the global security community and built on a simple YAML-based DSL
+  - 🪙 [Burp Suite](https://portswigger.net/burp) - The class-leading vulnerability scanning, penetration testing, and web app security platform
 
 ### Infrastructure as Code (IaC) Security
 
@@ -460,6 +448,22 @@
   - [OpenSCAP](https://www.open-scap.org/) - An open source implementation of the Security Content Automation Protocol (SCAP)
   - [Lynis](https://cisofy.com/lynis/) - A security auditing tool for systems running Linux, macOS, or Unix-based operating system
 
+### Penetration Testing & Red Teaming
+
+- [Penetration test](https://en.wikipedia.org/wiki/Penetration_test) - An authorized simulated cyberattack on a computer system, performed to evaluate the security of the system
+- Exploitation Frameworks
+  - [Metasploit Framework](https://github.com/rapid7/metasploit-framework) - The world's most used penetration testing framework
+  - [sqlmap](https://github.com/sqlmapproject/sqlmap) - An open source penetration testing tool that automates the process of detecting and exploiting SQL injection flaws and taking over of database servers
+- Autonomous Pentest Agents
+  - [PentestGPT](https://github.com/GreyDGL/PentestGPT) - An automated penetration testing framework powered by Large Language Models (LLMs)
+  - [PentAGI](https://github.com/vxcontrol/pentagi) - An open-source, fully autonomous AI agent system designed for automated security testing
+  - [Strix](https://github.com/usestrix/strix) - A set of autonomous AI agents that act like real hackers to run code dynamically, find vulnerabilities, and validate them through actual proof-of-concepts
+  - 🪙 [Shannon](https://github.com/KeygraphHQ/shannon) - An autonomous AI pentester for web applications and APIs that analyzes your source code, identifies attack paths, and executes real exploits to prove vulnerabilities before they reach production
+  - [Zen AI Pentest](https://shadd0wtaka.github.io/Zen-Ai-Pentest/) - An autonomous, AI-powered penetration testing framework that combines cutting-edge language models with professional security tools
+- Agent Frameworks & Tool Servers
+  - [CAI](https://github.com/aliasrobotics/cai) - A lightweight, open-source framework that empowers security professionals to build and deploy AI-powered offensive and defensive automation
+  - [HexStrike AI](https://github.com/0x4m4/hexstrike-ai) - An advanced MCP server that lets AI agents autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research
+
 ## Secure Communications & Networking
 
 :::note[Relevant DSS-P Skills]
@@ -542,6 +546,7 @@
 - [ISO/IEC 42001](https://www.iso.org/standard/42001) - The world's first AI management system standard, specifying requirements for establishing, implementing, maintaining and continually improving an Artificial Intelligence Management System (AIMS) within organizations
 - [METR](https://metr.org/) - A research nonprofit that scientifically measures whether and when AI systems might threaten catastrophic harm to society
 - 💲 [Microsoft Agent 365](https://www.microsoft.com/en-us/microsoft-agent-365) - A centralized governance and management platform designed to oversee autonomous AI agents within an enterprise environment
+- [Project Glasswing](https://www.anthropic.com/glasswing) - An initiative providing access to Anthropic's Claude Mythos Preview model for defensive cybersecurity, capable of autonomously finding vulnerabilities in critical software infrastructure
 
 ### Privacy Engineering
 

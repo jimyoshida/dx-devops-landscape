@@ -530,17 +530,12 @@
   - [Awesome Claude](https://awesomeclaude.ai/) - A curated collection of the best Claude AI tools, integrations, and resources for developers
 - 💲 [OpenAI Codex](https://github.com/openai/codex) - A lightweight coding agent that runs in your terminal, providing a local coding assistant
 - 🪙 [Antigravity CLI](https://github.com/google-antigravity/antigravity-cli) - A terminal-based AI coding agent that understands codebases, makes edits with permission, and executes commands directly from the terminal
-  - [Conductor](https://github.com/gemini-cli-extensions/conductor) - A project management agent plugin, compatible across modern AI coding agents
 - 🪙 [GitHub Copilot CLI](https://github.com/github/copilot-cli) - A tool that brings the power of Copilot coding agent directly to your terminal
 - 🪙 [Grok Build CLI](https://docs.grok.com/build) - A tool, formerly Cursor CLI, built to help you ship right from your terminal, with the same commands in any environment
 - 🪙 [Amp](https://ampcode.com/) - The coding agent and development environment that runs anywhere and everywhere
-- [Aider](https://aider.chat/) - An AI pair programming tool in your terminal that lets you start a new project or build on your existing codebase
-- [Letta Code](https://docs.letta.com/letta-code) - A memory-first coding agent that lives in your terminal
 - [Deep Agents CLI](https://docs.langchain.com/oss/python/deepagents/cli/overview) - A terminal coding agent built on the Deep Agents SDK
 - [OpenCode](https://opencode.ai/) - An open-source AI coding agent for the terminal that provides an interactive TUI to help you understand, edit, and ship code within real repositories
-- 💲 [Kimi Code](https://www.kimi.com/code) - An AI coding agent by Moonshot AI available as a CLI, a VS Code extension, and a desktop client, supporting codebase analysis, file operations, web search, and parallel sub-agent task handling
 - [Crush](https://github.com/charmbracelet/crush) - The glamourous AI coding agent for your favourite terminal 💘
-- [ForgeCode](https://forgecode.dev/) - A ZSH-integrated coding harness with a multi-agent architecture for research, planning, and execution, supporting multiple LLM providers and ranking at the top of Terminal-Bench
 - [Pi](https://pi.dev/) - A minimal agent harness that you adapt to your workflows, not the other way around
 
 ### Autonomous & Desktop Coding Agents
@@ -549,12 +544,9 @@
   - [SWE-agent](https://swe-agent.com/latest/) - A tool for fixing bugs and issues in GitHub repositories, powered by a family of language models
   - [mini-swe-agent](https://mini-swe-agent.com/latest/) - A smaller, more accessible version of SWE-agent
   - 🪙 [Devin](https://devin.ai/) - An autonomous AI software engineer that can handle complex engineering tasks unassisted within its own sandboxed environment
-  - 🪙 [Jules](https://jules.google/) - An Autonomous Coding Agent
 - Desktop Coding Agents
-  - [goose](https://block.github.io/goose/) - A local AI agent that automates engineering tasks seamlessly
+  - [goose](https://goose-docs.ai/) - A local AI agent that automates engineering tasks seamlessly
   - [Open Interpreter](https://www.openinterpreter.com/) - An open-source desktop agent that lets you work alongside agents that can read, edit, and create documents on your computer
-  - [Agent Zero](https://www.agent-zero.ai/) - An open-source personal AI agent that uses a dynamic toolset to solve complex tasks by writing and executing code, managing its own computer environment, and learning from its actions
-  - [AionUI](https://github.com/iOfficeAI/AionUi) - A Cowork app for AI coding agents with document generation capabilities
   - [Orca](https://orca.dev/) - An agent development environment that runs Claude Code, Codex, and any other coding agent in parallel, each in its own worktree, with review, browser, and remote access in one app
   - 🪙 [Antigravity App](https://antigravity.google/product/antigravity-2/) - A dedicated desktop platform to work with agents, orchestrating multiple autonomous agents in parallel across independent projects, with subagents and scheduled tasks
 
@@ -568,6 +560,8 @@
     - 🪙 [Replit Agent](https://replit.com/products/agent) - The first developer agent that can learn and work alongside you in your IDE
 - Session Tracking
   - [Entire](https://entire.io/) - A CLI tool that hooks into your git workflow to capture AI agent sessions on every push, creating a searchable record of how code was written and the intent behind every commit
+- Configuration & Provider Management
+  - [CC Switch](https://ccswitch.io/) - A cross-platform desktop all-in-one manager for Claude Code, Codex, OpenCode, and other AI coding tools that switches API providers in one click and manages MCP, Skills, and Prompts in one place
 - Benchmarks
   - [SWE-bench](https://www.swebench.com/SWE-bench/) - A benchmark for evaluating large language models on real world software issues collected from GitHub
   - [Terminal-Bench](https://www.tbench.ai/) - A collection of harbor-native benchmark tasks for quantifying AI agents' terminal mastery, covering software engineering, machine learning, security, and data science

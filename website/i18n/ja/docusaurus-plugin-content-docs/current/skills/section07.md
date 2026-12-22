@@ -530,17 +530,12 @@
   - [Awesome Claude](https://awesomeclaude.ai/) - 開発者向けの優れた Claude AI ツール、インテグレーション、リソースを厳選したコレクションです
 - 💲 [OpenAI Codex](https://github.com/openai/codex) - ターミナルで動作する軽量なコーディングエージェントで、ローカルなコーディングアシスタントを提供します
 - 🪙 [Antigravity CLI](https://github.com/google-antigravity/antigravity-cli) - コードベースを理解し、許可を得て編集を行い、ターミナルから直接コマンドを実行する、ターミナルベースの AI コーディングエージェントです
-  - [Conductor](https://github.com/gemini-cli-extensions/conductor) - 最新の AI コーディングエージェント全般に対応する、プロジェクト管理のためのエージェントプラグインです
 - 🪙 [GitHub Copilot CLI](https://github.com/github/copilot-cli) - Copilot コーディングエージェントの力を直接ターミナルにもたらすツールです
 - 🪙 [Grok Build CLI](https://docs.grok.com/build) - 以前は Cursor CLI として提供されていた、ターミナルから直接開発を進められるよう構築されたツールで、どの環境でも同じコマンドを使用できます
 - 🪙 [Amp](https://ampcode.com/) - あらゆる場所で動作するコーディングエージェント兼開発環境です
-- [Aider](https://aider.chat/) - 新しいプロジェクトを始めたり、既存のコードベース上に構築したりできる、ターミナル内の AI ペアプログラミングツールです
-- [Letta Code](https://docs.letta.com/letta-code) - ターミナルに常駐する、メモリファーストのコーディングエージェントです
 - [Deep Agents CLI](https://docs.langchain.com/oss/python/deepagents/cli/overview) - Deep Agents SDK 上に構築されたターミナルコーディングエージェントです
 - [OpenCode](https://opencode.ai/) - 実際のリポジトリ内でコードの理解、編集、出荷を支援する対話的な TUI を提供する、ターミナル向けのオープンソース AI コーディングエージェントです
-- 💲 [Kimi Code](https://www.kimi.com/code) - CLI、VS Code 拡張機能、デスクトップクライアントとして提供される Moonshot AI 製の AI コーディングエージェントで、コードベース分析、ファイル操作、Web 検索、並列サブエージェントタスク処理をサポートしています
 - [Crush](https://github.com/charmbracelet/crush) - お気に入りのターミナル向けの華やかな AI コーディングエージェントです 💘
-- [ForgeCode](https://forgecode.dev/) - 調査、計画、実行のためのマルチエージェントアーキテクチャを備えた ZSH 統合コーディングハーネスで、複数の LLM プロバイダーをサポートし、Terminal-Bench で最上位にランクされています
 - [Pi](https://pi.dev/) - 自分のワークフローに合わせて適応させる、最小限のエージェントハーネスです
 
 ### 自律型とデスクトップのコーディングエージェント
@@ -549,12 +544,9 @@
   - [SWE-agent](https://swe-agent.com/latest/) - 一連の言語モデルを搭載した、GitHub リポジトリのバグや問題を修正するツールです
   - [mini-swe-agent](https://mini-swe-agent.com/latest/) - SWE-agent のより小型でアクセスしやすいバージョンです
   - 🪙 [Devin](https://devin.ai/) - 独自のサンドボックス環境内で複雑なエンジニアリングタスクを支援なしで処理できる自律型 AI ソフトウェアエンジニアです
-  - 🪙 [Jules](https://jules.google/) - 自律型コーディングエージェントです
 - デスクトップコーディングエージェント
-  - [goose](https://block.github.io/goose/) - エンジニアリングタスクをシームレスに自動化するローカル AI エージェントです
+  - [goose](https://goose-docs.ai/) - エンジニアリングタスクをシームレスに自動化するローカル AI エージェントです
   - [Open Interpreter](https://www.openinterpreter.com/) - コンピューター上でドキュメントを読み取り、編集し、作成できるエージェントと共に作業できるオープンソースのデスクトップエージェントです
-  - [Agent Zero](https://www.agent-zero.ai/) - コードを書いて実行し、自身のコンピューター環境を管理し、自らの行動から学習することで複雑なタスクを解決する動的なツールセットを使用する、オープンソースの個人向け AI エージェントです
-  - [AionUI](https://github.com/iOfficeAI/AionUi) - ドキュメント生成機能を備えた、AI コーディングエージェント向けの Cowork アプリです
   - [Orca](https://orca.dev/) - Claude Code、Codex をはじめとするあらゆるコーディングエージェントをそれぞれ専用の worktree で並列実行し、レビュー、ブラウザー、リモートアクセスを 1 つのアプリにまとめたエージェント開発環境です
   - 🪙 [Antigravity App](https://antigravity.google/product/antigravity-2/) - エージェントと協働するための専用デスクトッププラットフォームで、独立した複数のプロジェクトにまたがって複数の自律エージェントを並列にオーケストレーションし、サブエージェントやスケジュールタスクにも対応しています
 
@@ -568,6 +560,8 @@
     - 🪙 [Replit Agent](https://replit.com/products/agent) - IDE 内であなたと共に学習し作業できる最初の開発者エージェントです
 - セッショントラッキング
   - [Entire](https://entire.io/) - git ワークフローにフックし、プッシュのたびに AI エージェントセッションをキャプチャして、コードがどのように書かれたか、各コミットの背後にある意図の検索可能な記録を作成する CLI ツールです
+- 設定とプロバイダーの管理
+  - [CC Switch](https://ccswitch.io/) - Claude Code、Codex、OpenCode などの AI コーディングツール向けの、クロスプラットフォームのオールインワンデスクトップマネージャーで、API プロバイダーをワンクリックで切り替え、MCP、Skills、プロンプトを一元管理します
 - ベンチマーク
   - [SWE-bench](https://www.swebench.com/SWE-bench/) - GitHub から収集された実世界のソフトウェア問題で大規模言語モデルを評価するためのベンチマークです
   - [Terminal-Bench](https://www.tbench.ai/) - ソフトウェアエンジニアリング、機械学習、セキュリティ、データサイエンスをカバーする、AI エージェントのターミナル習熟度を定量化するための harbor ネイティブなベンチマークタスクのコレクションです
